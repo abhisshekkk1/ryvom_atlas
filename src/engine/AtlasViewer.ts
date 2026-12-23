@@ -140,10 +140,10 @@ export class AtlasViewer {
       0.02,
       50
     );
-    this.camera.position.set(0.95, 1.08, 2.55);
+    this.camera.position.set(isMobile ? 1.24 : 0.95, isMobile ? 1.22 : 1.08, isMobile ? 3.38 : 2.55);
 
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
-    this.controls.target.set(0, 0.88, 0);
+    this.controls.target.set(0, isMobile ? 0.93 : 0.88, 0);
     this.controls.enableDamping = true;
     this.controls.dampingFactor = 0.085;
     this.controls.minDistance = 0.14;
@@ -623,7 +623,7 @@ export class AtlasViewer {
 
   public setCameraPreset(view: CameraView, instant = false): void {
     const mobile = this.container.clientWidth < 768;
-    const distance = mobile ? 3.28 : 2.9;
+    const distance = mobile ? 3.58 : 2.9;
     const dir =
       view === 'front'
         ? new THREE.Vector3(0, 0.04, 1)
@@ -633,7 +633,7 @@ export class AtlasViewer {
             ? new THREE.Vector3(1, 0.04, 0)
             : new THREE.Vector3(0.36, 0.08, 0.92).normalize();
 
-    const target = new THREE.Vector3(0, mobile ? 0.78 : 0.82, 0);
+    const target = new THREE.Vector3(0, mobile ? 0.93 : 0.82, 0);
     const pos = target.clone().addScaledVector(dir, distance);
 
     if (instant) {

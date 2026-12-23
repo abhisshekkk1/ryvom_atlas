@@ -9,9 +9,12 @@ export default defineConfig({
     target: 'es2022',
     rollupOptions: {
       output: {
-        manualChunks: {
-          three: ['three'],
-          react: ['react', 'react-dom']
+        manualChunks(id) {
+          if (id.includes('node_modules/three/examples')) return 'three-addons';
+          if (id.includes('node_modules/three')) return 'three';
+          if (id.includes('node_modules/react')) return 'react';
+          if (id.includes('node_modules/lucide-react')) return 'icons';
+          if (id.includes('/src/data/') || id.includes('\\src\\data\\')) return 'anatomy-data';
         }
       }
     }

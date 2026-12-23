@@ -1,1 +1,236 @@
-[]
+[
+  {
+    "id": "quiz-tap-pectoralis-major",
+    "mode": "general",
+    "region": "chest",
+    "kind": "tap-3d",
+    "prompt": "Tap the large fan-shaped muscle across the upper front chest that brings your arms inward during bench presses and push-ups.",
+    "targetStructureId": "pectoralis-major",
+    "explanation": "Pectoralis major covers the anterior upper chest from sternum, clavicle, and costal cartilages to the humerus intertubercular sulcus, performing horizontal adduction and internal rotation."
+  },
+  {
+    "id": "quiz-tap-latissimus-dorsi",
+    "mode": "general",
+    "region": "back",
+    "kind": "tap-3d",
+    "prompt": "Tap the wide triangular back muscle ('lats') that pulls your arms down and back during pull-ups and rows.",
+    "targetStructureId": "latissimus-dorsi",
+    "explanation": "Latissimus dorsi spans the lower spine and iliac crest to the humerus, making it a primary mover in shoulder extension and adduction during pull-ups and pulldowns."
+  },
+  {
+    "id": "quiz-tap-rectus-femoris",
+    "mode": "trainer",
+    "region": "thigh",
+    "kind": "tap-3d",
+    "prompt": "Tap the central quadriceps head that crosses BOTH the hip and knee joints — limiting full peak contraction when hips stay deeply flexed.",
+    "targetStructureId": "rectus-femoris",
+    "explanation": "Rectus femoris arises from the anterior inferior iliac spine (AIIS) and crosses both the hip and knee, unlike the vasti muscles which originate strictly on the femur."
+  },
+  {
+    "id": "quiz-tap-deltoid",
+    "mode": "trainer",
+    "region": "shoulders",
+    "kind": "tap-3d",
+    "prompt": "Tap the three-headed shoulder cap muscle trained across overhead presses (anterior), lateral raises (lateral), and face pulls/reverse flies (posterior).",
+    "targetStructureId": "deltoid",
+    "explanation": "Deltoid wraps anteriorly, laterally, and posteriorly around the glenohumeral joint from clavicle and scapula to the deltoid tuberosity of the humerus."
+  },
+  {
+    "id": "quiz-tap-achilles-tendon",
+    "mode": "medical",
+    "region": "lower-leg",
+    "kind": "tap-3d",
+    "prompt": "Tap the body's thickest tendon uniting gastrocnemius, soleus, and plantaris onto the posterior calcaneus.",
+    "targetStructureId": "calcaneal-achilles-tendon",
+    "explanation": "The calcaneal (Achilles) tendon transmits combined triceps surae plantarflexion torque onto the calcaneal tuberosity and contains a relatively hypovascular watershed zone ~2–6 cm above its insertion."
+  },
+  {
+    "id": "quiz-tap-biceps-brachii",
+    "mode": "medical",
+    "region": "arms",
+    "kind": "tap-3d",
+    "prompt": "Tap the two-headed anterior arm flexor innervated by the musculocutaneous nerve that both flexes the elbow and strongly supinates the forearm.",
+    "targetStructureId": "biceps-brachii",
+    "explanation": "Biceps brachii inserts onto the radial tuberosity via its main tendon and forearm fascia via the bicipital aponeurosis, giving it powerful forearm supination leverage when the elbow is flexed."
+  },
+  {
+    "id": "quiz-mcq-gen-squat-vs-hip-thrust",
+    "mode": "general",
+    "region": "hips-glutes",
+    "kind": "mcq",
+    "prompt": "According to the randomized trial comparing barbell hip thrust and back squat (Plotkin et al. 2023), what did nine weeks of training show?",
+    "options": [
+      "Back squat caused zero glute growth compared with hip thrust",
+      "Both grew gluteus maximus similarly, while squats grew quadriceps and adductors markedly more",
+      "Hip thrust built larger quadriceps than full squats",
+      "Both exercises transferred identically to back-squat 1RM strength"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plotkin et al. (2023) found similar gluteus maximus hypertrophy between squat and hip thrust over 9 weeks, while back squats produced superior quadriceps and adductor growth plus higher squat 1RM gains."
+  },
+  {
+    "id": "quiz-mcq-gen-calf-position",
+    "mode": "general",
+    "region": "lower-leg",
+    "kind": "mcq",
+    "prompt": "Why does standing calf raise build more gastrocnemius size than seated calf raise?",
+    "options": [
+      "Soleus turns completely off whenever you sit down",
+      "Gastrocnemius crosses the knee and is stretched further when the knee is straight",
+      "Seated calf raises use ankle dorsiflexion instead of plantarflexion",
+      "Standing calf raises work mainly the tibialis anterior"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kinoshita et al. (2023) showed significantly greater gastrocnemius hypertrophy from standing straight-knee raises (~12.4% vs ~1.7% in seated) because the biarticular gastrocnemius is slackened when the knee is bent 90 degrees."
+  },
+  {
+    "id": "quiz-mcq-gen-serratus-pushup",
+    "mode": "general",
+    "region": "chest",
+    "kind": "mcq",
+    "prompt": "Which muscle protracts (glides forward) and upwardly rotates your shoulder blade so the arm can finish cleanly overhead?",
+    "options": [
+      "Rhomboid major",
+      "Serratus anterior",
+      "Subclavius",
+      "Pectoralis minor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Serratus anterior anchors the medial scapular border smoothly against the ribcage and upwardly rotates the glenoid during overhead presses, push-up plus, and scapular push-ups."
+  },
+  {
+    "id": "quiz-mcq-gen-bench-vs-fly",
+    "mode": "general",
+    "region": "chest",
+    "kind": "mcq",
+    "prompt": "In volume-matched 10-week resistance training (Solstad et al. 2020), how did dumbbell bench press compare with dumbbell chest fly for pec hypertrophy?",
+    "options": [
+      "Dumbbell fly tripled inner chest thickness",
+      "Bench press produced no chest hypertrophy at all",
+      "Both produced statistically similar pectoralis major thickness gains across regions",
+      "Dumbbell bench press only worked the triceps"
+    ],
+    "correctIndex": 2,
+    "explanation": "When weekly set volume was matched in trained men over 10 weeks, dumbbell bench press and dumbbell fly led to statistically similar increases across medial, middle, and lateral pec thickness."
+  },
+  {
+    "id": "quiz-mcq-trn-seated-vs-lying-curl",
+    "mode": "trainer",
+    "region": "thigh",
+    "kind": "mcq",
+    "prompt": "Why did seated leg curls outperform prone (lying) leg curls for biarticular hamstring growth in Maeo et al. (2021)?",
+    "options": [
+      "Seated curls flex the hip ~90°, stretching the biarticular hamstrings longer across hip and knee",
+      "Prone curls train only the rectus femoris",
+      "Seated curls eliminate all knee flexion",
+      "Lying curls train the adductors instead of semitendinosus"
+    ],
+    "correctIndex": 0,
+    "explanation": "With the hip flexed to ~90° in the seated machine, biceps femoris long head, semitendinosus, and semimembranosus train at longer muscle lengths (~14% vs ~9% whole-hamstring hypertrophy over 12 weeks)."
+  },
+  {
+    "id": "quiz-mcq-trn-volume-dose",
+    "mode": "trainer",
+    "region": "core",
+    "kind": "mcq",
+    "prompt": "What does the Schoenfeld et al. (2017) meta-analysis indicate about weekly set volume per muscle group for hypertrophy?",
+    "options": [
+      "One set per week already maximizes hypertrophy for everyone",
+      "Graded dose-response: 10+ weekly sets outperformed <5 weekly sets on average",
+      "Hypertrophy only happens above 35 weekly sets per muscle",
+      "Weekly set volume had zero relationship with muscle growth"
+    ],
+    "correctIndex": 1,
+    "explanation": "Across 15 studies (34 treatment groups), weekly set volume showed a graded dose-response relationship where >=10 weekly sets produced greater hypertrophy than <=4 weekly sets."
+  },
+  {
+    "id": "quiz-mcq-trn-load-magnitude",
+    "mode": "trainer",
+    "region": "arms",
+    "kind": "mcq",
+    "prompt": "According to Schoenfeld et al. (2017) on low vs high training loads, which outcome differs cleanly?",
+    "options": [
+      "Low-load sets build hypertrophy well near failure (~30–80% 1RM), whereas heavy loads (>60% 1RM) clearly maximize 1RM maximal strength",
+      "Light loads cannot trigger any muscle protein hypertrophy even near failure",
+      "Heavy loads only build slow-twitch endurance",
+      "Loads under 85% 1RM require zero proximity to failure"
+    ],
+    "correctIndex": 0,
+    "explanation": "Meta-analysis of 21 studies showed similar muscle hypertrophy across loads >=30% 1RM when sets approach failure, while heavy loads (>60% 1RM) yielded markedly larger 1RM strength gains."
+  },
+  {
+    "id": "quiz-mcq-trn-lat-grip",
+    "mode": "trainer",
+    "region": "back",
+    "kind": "mcq",
+    "prompt": "Comparing wide pronated, medium pronated, and medium supinated lat pulldowns (Andersen et al. 2014), what did 6RM EMG and force testing show?",
+    "options": [
+      "Wide behind-the-neck pronated was 3x stronger than every grip",
+      "Latissimus dorsi activation remained largely similar across widths, while medium grip handled slightly heavier 6RM load",
+      "Supinated grip eliminated biceps brachii activity completely",
+      "Wide pronated grip deactivated posterior deltoid and rhomboids"
+    ],
+    "correctIndex": 1,
+    "explanation": "Medium pronated ~1.5x biacromial width allowed slightly higher 6RM loads than wide grip, with broadly similar overall latissimus dorsi activation across widths."
+  },
+  {
+    "id": "quiz-mcq-med-rotator-cuff",
+    "mode": "medical",
+    "region": "shoulders",
+    "kind": "mcq",
+    "prompt": "Which rotator cuff muscle is innervated by the upper and lower subscapular nerves and INTERNALLY rotates the humerus?",
+    "options": [
+      "Supraspinatus",
+      "Infraspinatus",
+      "Teres minor",
+      "Subscapularis"
+    ],
+    "correctIndex": 3,
+    "explanation": "Subscapularis attaches from the subscapular fossa onto the lesser tubercle of the humerus to internally rotate and compress the humeral head (nerves: upper & lower subscapular C5–C6)."
+  },
+  {
+    "id": "quiz-mcq-med-winging",
+    "mode": "medical",
+    "region": "chest",
+    "kind": "mcq",
+    "prompt": "Medial scapular winging when pushing a hand forward against a wall typically reflects injury to which nerve and muscle?",
+    "options": [
+      "Axillary nerve — deltoid",
+      "Long thoracic nerve — serratus anterior",
+      "Thoracodorsal nerve — latissimus dorsi",
+      "Suprascapular nerve — infraspinatus"
+    ],
+    "correctIndex": 1,
+    "explanation": "Damage to the superficial long thoracic nerve (C5–C7) denervates serratus anterior, causing the medial scapular border to flare backward ('winging') during forward pushing."
+  },
+  {
+    "id": "quiz-mcq-med-fibular-nerve",
+    "mode": "medical",
+    "region": "lower-leg",
+    "kind": "mcq",
+    "prompt": "Compressing the common fibular (peroneal) nerve at the fibular neck weakens which compartment and action (causing foot drop)?",
+    "options": [
+      "Posterior superficial calf plantarflexion (gastrocnemius)",
+      "Anterior and lateral compartment dorsiflexion & eversion (tibialis anterior / fibularis muscles)",
+      "Medial thigh adduction (adductor magnus)",
+      "Deep hip external rotation (piriformis)"
+    ],
+    "correctIndex": 1,
+    "explanation": "The common fibular nerve divides into deep fibular (anterior dorsiflexors/toe extensors) and superficial fibular (lateral evertors) branches right around the neck of the fibula."
+  },
+  {
+    "id": "quiz-mcq-med-unhappy-triad",
+    "mode": "medical",
+    "region": "thigh",
+    "kind": "mcq",
+    "prompt": "Why does the tibial (medial) collateral ligament tear often associate with medial meniscus injury whereas the fibular (lateral) collateral ligament does not?",
+    "options": [
+      "Deep fibers of the MCL fuse tightly to the knee capsule and medial meniscus perimeter, while the LCL is an extracapsular cord separated by popliteus tendon",
+      "The LCL is actually an abdominal wall ligament",
+      "Medial meniscus sits outside the knee joint",
+      "MCL attaches only to the fibular head"
+    ],
+    "correctIndex": 0,
+    "explanation": "As OpenStax 9.6 describes, the deep MCL adheres directly to the medial meniscus, making lateral valgus blows prone to injuring ACL + MCL + meniscus together, whereas the round extracapsular LCL stays distinct from the lateral meniscus."
+  }
+]

@@ -5,6 +5,8 @@ import connectiveJson from '../data/connective.json';
 import jointsJson from '../data/joints.json';
 import evidenceJson from '../data/evidence.json';
 import exercisesJson from '../data/exercises.json';
+import quizJson from '../data/quiz.json';
+import hiJson from '../data/i18n/hi.json';
 import manifestJson from '../../public/models/manifest.json';
 import {
   buildPatternIndex,
@@ -151,6 +153,34 @@ describe('structureLookup', () => {
       const hits = indexed.filter(({ regexes }) => regexes.some((rx) => rx.test(node.nodeName)));
       expect(hits.length, `Expected exactly 1 structure matching "${node.nodeName}"`).toBe(1);
       expect(hits[0].record.layer).toBe(node.layer);
+    }
+  });
+
+  it('validates quiz questions and Hindi localization coverage', () => {
+    const allStructIds = new Set(
+      ([...musclesJson, ...bonesJson, ...connectiveJson] as Array<{ id: string }>).map((s) => s.id)
+    );
+    expect(quizJson.length).toBeGreaterThanOrEqual(16);
+    const tapQuestions = quizJson.filter((q) => q.kind === 'tap-3d');
+    const mcqQuestions = quizJson.filter((q) => q.kind === 'mcq');
+    expect(tapQuestions.length).toBeGreaterThanOrEqual(5);
+    expect(mcqQuestions.length).toBeGreaterThanOrEqual(10);
+
+    for (const q of tapQuestions) {
+      expect(allStructIds.has(q.targetStructureId ?? '')).toBe(true);
+    }
+    for (const q of mcqQuestions) {
+      expect(q.options?.length ?? 0).toBeGreaterThanOrEqual(3);
+      expect(q.correctIndex ?? -1).toBeGreaterThanOrEqual(0);
+      expect(q.correctIndex ?? 99).toBeLessThan(q.options?.length ?? 0);
+    }
+
+    expect(Object.keys(hiJson.structures).length).toBeGreaterThanOrEqual(60);
+    for (const j of jointsJson as Array<{ id: string }>) {
+      expect(Boolean(hiJson.structures[j.id as keyof typeof hiJson.structures])).toBe(true);
+    }
+    for (const e of exercisesJson as Array<{ id: string }>) {
+      expect(Boolean(hiJson.exercises[e.id as keyof typeof hiJson.exercises])).toBe(true);
     }
   });
 });

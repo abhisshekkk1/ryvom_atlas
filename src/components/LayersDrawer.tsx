@@ -1,9 +1,12 @@
 import { Layers, RotateCcw, X } from 'lucide-react';
+import { getLayerLabel, getPresetLabel } from '../i18n/localize';
+import type { LangCode } from '../i18n/strings';
 import { DEFAULT_LAYERS, type LayerToggleState } from '../utils/structureLookup';
 import type { LayerId, ModelManifest } from '../types/anatomy';
 
 interface Props {
   open: boolean;
+  lang: LangCode;
   layers: LayerToggleState;
   explode: number;
   hiddenCount: number;
@@ -35,6 +38,7 @@ const LAYER_ITEMS: Array<{
 
 export function LayersDrawer({
   open,
+  lang,
   layers,
   explode,
   hiddenCount,
@@ -54,7 +58,7 @@ export function LayersDrawer({
       <div className="drawer-header">
         <div className="drawer-title">
           <Layers size={16} />
-          <span>Anatomical Layers</span>
+          <span>{lang === 'hi' ? 'शरीर की परतें' : 'Anatomical Layers'}</span>
         </div>
         <button
           type="button"
@@ -72,7 +76,7 @@ export function LayersDrawer({
           className="preset-chip"
           onClick={() => onSetPreset(DEFAULT_LAYERS)}
         >
-          Athletic
+          {getPresetLabel('athletic', 'Athletic', lang)}
         </button>
         <button
           type="button"
@@ -91,7 +95,7 @@ export function LayersDrawer({
             })
           }
         >
-          Deep Core
+          {getPresetLabel('deepCore', 'Deep Core', lang)}
         </button>
         <button
           type="button"
@@ -110,7 +114,7 @@ export function LayersDrawer({
             })
           }
         >
-          Joints Lab
+          {getPresetLabel('jointsLab', 'Joints Lab', lang)}
         </button>
         <button
           type="button"
@@ -129,7 +133,7 @@ export function LayersDrawer({
             })
           }
         >
-          All
+          {getPresetLabel('all', 'All', lang)}
         </button>
       </div>
 
@@ -148,7 +152,7 @@ export function LayersDrawer({
             >
               <span className="layer-meta">
                 <span className="layer-dot" style={{ background: item.dot }} />
-                <span className="layer-label">{item.label}</span>
+                <span className="layer-label">{getLayerLabel(item.key, item.label, lang)}</span>
                 <span className="layer-size">{isLoading ? 'Loading…' : mb}</span>
               </span>
               <input

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import {
   AlertTriangle,
+  ArrowLeftRight,
   BookOpen,
   Check,
   ChevronRight,
@@ -12,6 +13,15 @@ import {
   Sparkles,
   X
 } from 'lucide-react';
+import {
+  getCategoryLabel,
+  getExerciseTitle,
+  getHiUiString,
+  getRegionLabel,
+  getStructureSummary,
+  getStructureTitle,
+  getStructureWhatItDoes
+} from '../i18n/localize';
 import { UI_STRINGS, type LangCode } from '../i18n/strings';
 import { formatMeshDisplayName } from '../utils/structureLookup';
 import type {
@@ -41,6 +51,7 @@ interface Props {
   onSelectStructureById: (id: string) => void;
   onSelectJointById: (id: string) => void;
   onOpenEvidenceId: (id: string) => void;
+  onOpenComparePair?: (firstExerciseId: string) => void;
   onCopyShareLink: () => void;
 }
 
@@ -63,6 +74,7 @@ export function DetailPanel({
   onSelectStructureById,
   onSelectJointById,
   onOpenEvidenceId,
+  onOpenComparePair,
   onCopyShareLink
 }: Props) {
   const [copied, setCopied] = useState(false);
@@ -95,16 +107,16 @@ export function DetailPanel({
         <div className="detail-title-group">
           <div className="eyebrow">
             {selection.kind === 'structure'
-              ? `${selection.structure.category.toUpperCase()} · ${selection.structure.region.toUpperCase()}`
+              ? `${getCategoryLabel(selection.structure.category, lang)} · ${getRegionLabel(selection.structure.region, lang)}`
               : selection.kind === 'joint'
-                ? `JOINT · ${selection.joint.jointType.toUpperCase()}`
-                : `3D STRUCTURE · ${selection.node.layer.toUpperCase()}`}
+                ? `${getCategoryLabel('joint', lang)} · ${selection.joint.jointType.toUpperCase()}`
+                : `3D · ${selection.node.layer.toUpperCase()}`}
           </div>
           <h2>
             {selection.kind === 'structure'
-              ? selection.structure.name
+              ? getStructureTitle(selection.structure.id, selection.structure.name, lang)
               : selection.kind === 'joint'
-                ? selection.joint.name
+                ? getStructureTitle(selection.joint.id, selection.joint.name, lang)
                 : formatMeshDisplayName(selection.node.nodeName).label}
           </h2>
           {selection.kind === 'structure' && selection.structure.latinName && (
@@ -203,10 +215,22 @@ export function DetailPanel({
 
             {mode === 'general' && (
               <div className="content-stack">
-                <p className="lead-copy">{selection.structure.general.summary}</p>
+                <p className="lead-copy">
+                  {getStructureSummary(
+                    selection.structure.id,
+                    selection.structure.general.summary,
+                    lang
+                  )}
+                </p>
                 <div className="info-card">
                   <h3>{t.whatItDoes}</h3>
-                  <p>{selection.structure.general.whatItDoes}</p>
+                  <p>
+                    {getStructureWhatItDoes(
+                      selection.structure.id,
+                      selection.structure.general.whatItDoes,
+                      lang
+                    )}
+                  </p>
                 </div>
 
                 {selection.structure.general.bestExercises.length > 0 && (
@@ -237,15 +261,15 @@ export function DetailPanel({
               <div className="content-stack">
                 <div className="metric-grid">
                   <div className="metric-box">
-                    <span>Sets</span>
+                    <span>{getHiUiString('setsLabel', 'Sets', lang)}</span>
                     <strong>{selection.structure.trainer.sets}</strong>
                   </div>
                   <div className="metric-box">
-                    <span>Reps</span>
+                    <span>{getHiUiString('repsLabel', 'Reps', lang)}</span>
                     <strong>{selection.structure.trainer.reps}</strong>
                   </div>
                   <div className="metric-box">
-                    <span>Frequency</span>
+                    <span>{getHiUiString('freqLabel', 'Frequency', lang)}</span>
                     <strong>{selection.structure.trainer.frequency}</strong>
                   </div>
                 </div>
@@ -369,14 +393,25 @@ export function DetailPanel({
 
             {(selection.structure.relatedExerciseIds?.length ?? 0) > 0 && (
               <div className="info-card">
-                <h3>Exercise Library Links</h3>
+                <div className="section-head-row">
+                  <h3>{getHiUiString('exerciseLinksTitle', 'Exercise Library Links', lang)}</h3>
+                  {onOpenComparePair && selection.structure.relatedExerciseIds?.[0] && (
+                    <button
+                      type="button"
+                      className="preset-chip"
+                      onClick={() => onOpenComparePair(selection.structure.relatedExerciseIds![0])}
+                    >
+                      <ArrowLeftRight size={12} /> {t.compareBtn}
+                    </button>
+                  )}
+                </div>
                 <div className="pill-links">
                   {selection.structure.relatedExerciseIds?.map((eid) => {
                     const ex = exerciseMap.get(eid);
                     if (!ex) return null;
                     return (
                       <div key={eid} className="exercise-mini">
-                        <strong>{ex.name}</strong>
+                        <strong>{getExerciseTitle(eid, ex.name, lang)}</strong>
                         <span>
                           {ex.equipment} · {ex.programming.sets} × {ex.programming.reps}
                         </span>
@@ -401,7 +436,7 @@ export function DetailPanel({
                         className="jump-btn"
                         onClick={() => onSelectJointById(jid)}
                       >
-                        <span>{j.name}</span>
+                        <span>{getStructureTitle(j.id, j.name, lang)}</span>
                         <ChevronRight size={14} />
                       </button>
                     );
@@ -413,7 +448,7 @@ export function DetailPanel({
             {(selection.structure.relatedEvidenceIds?.length ?? 0) > 0 && (
               <div className="info-card">
                 <h3>
-                  <Sparkles size={14} /> Evidence Cards
+                  <Sparkles size={14} /> {getHiUiString('evidenceSectionTitle', 'Evidence Cards', lang)}
                 </h3>
                 <div className="link-btns">
                   {selection.structure.relatedEvidenceIds?.map((cid) => {
@@ -456,21 +491,23 @@ export function DetailPanel({
       {selection.kind === 'joint' && (
         <div className="detail-scroll">
           <div className="badge-row">{renderBadge(selection.joint.reviewStatus)}</div>
-          <p className="lead-copy">{selection.joint.generalSummary}</p>
+          <p className="lead-copy">
+            {getStructureSummary(selection.joint.id, selection.joint.generalSummary, lang)}
+          </p>
 
           <div className="kv-list">
             <div>
-              <span>Joint type</span>
+              <span>{getHiUiString('jointTypeLabel', 'Joint type', lang)}</span>
               <strong>{selection.joint.jointType}</strong>
             </div>
             <div>
-              <span>Classification</span>
+              <span>{getHiUiString('classificationLabel', 'Classification', lang)}</span>
               <strong>{selection.joint.classification}</strong>
             </div>
           </div>
 
           <div className="info-card">
-            <h3>Normal Range of Motion</h3>
+            <h3>{getHiUiString('romLabel', 'Normal Range of Motion', lang)}</h3>
             <div className="rom-grid">
               {selection.joint.rangeOfMotion.map((r, i) => (
                 <div key={i} className="rom-item">
@@ -497,7 +534,7 @@ export function DetailPanel({
                       className="jump-btn"
                       onClick={() => onSelectStructureById(pm.structureId)}
                     >
-                      <span>{pm.name}</span>
+                      <span>{getStructureTitle(pm.structureId, pm.name, lang)}</span>
                       <ChevronRight size={14} />
                     </button>
                   ))}

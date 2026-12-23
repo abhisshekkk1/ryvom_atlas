@@ -1,10 +1,14 @@
 import { useMemo, useState } from 'react';
 import { ExternalLink, FlaskConical, X } from 'lucide-react';
-import type { EvidenceCardRecord } from '../types/anatomy';
+import { getHiUiString, getStrengthLabel, getStructureTitle } from '../i18n/localize';
+import type { LangCode } from '../i18n/strings';
+import type { EvidenceCardRecord, StructureRecord } from '../types/anatomy';
 
 interface Props {
   open: boolean;
+  lang: LangCode;
   evidence: EvidenceCardRecord[];
+  structures: StructureRecord[];
   activeEvidenceId: string | null;
   onClose: () => void;
   onSelectStructureById: (id: string) => void;
@@ -12,12 +16,15 @@ interface Props {
 
 export function EvidenceModal({
   open,
+  lang,
   evidence,
+  structures,
   activeEvidenceId,
   onClose,
   onSelectStructureById
 }: Props) {
   const [topicFilter, setTopicFilter] = useState<string>('All');
+  const structureMap = useMemo(() => new Map(structures.map((s) => [s.id, s])), [structures]);
 
   const topics = useMemo(
     () => ['All', ...Array.from(new Set(evidence.map((e) => e.topic)))],
@@ -42,7 +49,7 @@ export function EvidenceModal({
         <div className="modal-header">
           <div>
             <span className="eyebrow">PEER-REVIEWED TRAINING SCIENCE</span>
-            <h2 id="evidence-title">Evidence Cards</h2>
+            <h2 id="evidence-title">{getHiUiString('evidenceTitle', 'Evidence Cards', lang)}</h2>
           </div>
           <button type="button" className="icon-btn" onClick={onClose} aria-label="Close evidence cards">
             <X size={20} />
@@ -76,7 +83,7 @@ export function EvidenceModal({
                     <FlaskConical size={13} /> {card.topic} · {card.studyType}
                   </span>
                   <span className={`strength-badge is-${card.evidenceStrength.toLowerCase()}`}>
-                    {card.evidenceStrength} evidence
+                    {getStrengthLabel(card.evidenceStrength, lang)}
                   </span>
                 </div>
 
@@ -85,10 +92,10 @@ export function EvidenceModal({
 
                 <div className="evidence-meta">
                   <div>
-                    <strong>Who was studied:</strong> {card.whoWasStudied}
+                    <strong>{getHiUiString('whoStudied', 'Who was studied:', lang)}</strong> {card.whoWasStudied}
                   </div>
                   <div>
-                    <strong>Limits:</strong> {card.limits}
+                    <strong>{getHiUiString('limits', 'Limits:', lang)}</strong> {card.limits}
                   </div>
                 </div>
 
@@ -99,19 +106,23 @@ export function EvidenceModal({
                   </a>
                   {card.linkedStructureIds.length > 0 && (
                     <div className="evidence-links">
-                      {card.linkedStructureIds.map((sid) => (
-                        <button
-                          key={sid}
-                          type="button"
-                          className="mini-link-btn"
-                          onClick={() => {
-                            onSelectStructureById(sid);
-                            onClose();
-                          }}
-                        >
-                          View {sid.replace(/-/g, ' ')}
-                        </button>
-                      ))}
+                      {card.linkedStructureIds.map((sid) => {
+                        const st = structureMap.get(sid);
+                        const label = st ? getStructureTitle(st.id, st.name, lang) : sid.replace(/-/g, ' ');
+                        return (
+                          <button
+                            key={sid}
+                            type="button"
+                            className="mini-link-btn"
+                            onClick={() => {
+                              onSelectStructureById(sid);
+                              onClose();
+                            }}
+                          >
+                            {label}
+                          </button>
+                        );
+                      })}
                     </div>
                   )}
                 </div>

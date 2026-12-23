@@ -118,6 +118,20 @@ for (const ev of evidence) {
   }
 }
 
+for (const q of quiz) {
+  if (q.kind === 'tap-3d') {
+    if (!q.targetStructureId || !structureIds.has(q.targetStructureId)) {
+      errors.push(`Quiz ${q.id} (tap-3d) missing valid targetStructureId "${q.targetStructureId}"`);
+    }
+  } else if (q.kind === 'mcq') {
+    if (!Array.isArray(q.options) || q.options.length < 2) {
+      errors.push(`Quiz ${q.id} (mcq) must define at least 2 options`);
+    } else if (typeof q.correctIndex !== 'number' || q.correctIndex < 0 || q.correctIndex >= q.options.length) {
+      errors.push(`Quiz ${q.id} (mcq) has out-of-range correctIndex "${q.correctIndex}"`);
+    }
+  }
+}
+
 // Compare 3D model manifest against content coverage and update GAPS.md
 const manifest = loadJson('public/models/manifest.json', null);
 if (manifest) {
