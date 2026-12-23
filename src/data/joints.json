@@ -6,7 +6,7 @@
     "jointType": "Ball-and-socket synovial joint",
     "classification": "Multiaxial diarthrosis (3 degrees of freedom)",
     "region": "shoulders",
-    "anchor": [0.165, 1.385, -0.025],
+    "anchor": [0.163, 1.379, -0.028],
     "bones": ["Scapula (glenoid cavity)", "Humerus (humeral head)"],
     "keyLigaments": [
       "Glenoid labrum",
@@ -36,18 +36,39 @@
         "name": "Horizontal Adduction & Flexion",
         "plane": "Transverse / Sagittal",
         "primaryMuscles": [
-          { "name": "Pectoralis major", "structureId": "pectoralis-major" }
+          { "name": "Pectoralis major", "structureId": "pectoralis-major" },
+          { "name": "Deltoid (anterior/clavicular fibers)", "structureId": "deltoid" }
         ],
-        "secondaryMuscles": ["Anterior deltoid", "Coracobrachialis", "Biceps brachii (short head)"]
+        "secondaryMuscles": ["Coracobrachialis", "Biceps brachii (short head)"]
+      },
+      {
+        "name": "Abduction & External Rotation",
+        "plane": "Coronal / Transverse",
+        "primaryMuscles": [
+          { "name": "Deltoid", "structureId": "deltoid" },
+          { "name": "Supraspinatus", "structureId": "supraspinatus" },
+          { "name": "Infraspinatus", "structureId": "infraspinatus" }
+        ],
+        "secondaryMuscles": ["Teres minor", "Upper trapezius", "Serratus anterior"]
+      },
+      {
+        "name": "Extension & Adduction",
+        "plane": "Sagittal / Coronal",
+        "primaryMuscles": [
+          { "name": "Latissimus dorsi", "structureId": "latissimus-dorsi" },
+          { "name": "Teres major", "structureId": "teres-major" }
+        ],
+        "secondaryMuscles": ["Posterior deltoid", "Triceps brachii (long head)", "Pectoralis major (sternocostal)"]
       },
       {
         "name": "Scapular Protraction & Upward Rotation (Scapulothoracic companion)",
         "plane": "Thoracic glide",
         "primaryMuscles": [
           { "name": "Serratus anterior", "structureId": "serratus-anterior" },
+          { "name": "Trapezius", "structureId": "trapezius" },
           { "name": "Pectoralis minor", "structureId": "pectoralis-minor" }
         ],
-        "secondaryMuscles": ["Trapezius (upper & lower)", "Levator scapulae"]
+        "secondaryMuscles": ["Rhomboid major", "Rhomboid minor", "Levator scapulae"]
       }
     ],
     "liftForm": [
@@ -63,10 +84,23 @@
           "90° elbow flare increasing anterior capsule stress",
           "Allowing shoulders to roll forward (protract) off the bench at lockout or touch"
         ]
+      },
+      {
+        "liftName": "Overhead Barbell Press",
+        "exerciseId": "overhead-barbell-press",
+        "jointPositionCues": [
+          "Start with elbows slightly ahead of the bar in the scapular plane (~30° forward of coronal)",
+          "Press up in a close vertical path and push the torso/head slightly forward once the bar clears the forehead",
+          "Allow scapulae to rotate smoothly upward at the top rather than jamming shoulders straight forward"
+        ],
+        "commonFaults": [
+          "Hyperextending the lumbar spine to fake overhead shoulder flexion range",
+          "Flaring elbows wide behind the coronal plane under heavy load"
+        ]
       }
     ],
     "clinicalNotes": [
-      "The glenoid fossa covers only ~25–30% of the humeral head surface; the fibrocartilaginous glenoid labrum deepens the socket by ~50%.",
+      "The glenoid fossa covers only ~25–30% of the humeral head surface; the fibrocartilaginous glenoid labrum deepens the socket.",
       "Anterior instability/dislocation typically stresses the anteroinferior glenohumeral ligament and labrum (Bankart lesion) in abducted, externally rotated positions.",
       "Healthy overhead motion requires coordinated scapulothoracic upward rotation via serratus anterior and trapezius."
     ],
@@ -83,6 +117,513 @@
         "title": "Shoulder joint — Anatomy & ligaments",
         "publisher": "Wikipedia (citing Gray's Anatomy)",
         "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
+        "accessed": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "elbow-joint",
+    "name": "Elbow Joint (Humeroulnar & Humeroradial)",
+    "latinName": "Articulatio cubiti",
+    "jointType": "Synovial hinge joint (with pivot radioulnar articulation)",
+    "classification": "Uniaxial diarthrosis (flexion/extension) + proximal radioulnar pivot",
+    "region": "arms",
+    "anchor": [0.220, 1.107, -0.037],
+    "bones": ["Humerus (trochlea & capitulum)", "Ulna (trochlear notch)", "Radius (radial head)"],
+    "keyLigaments": [
+      "Ulnar (medial) collateral ligament",
+      "Radial (lateral) collateral ligament",
+      "Annular ligament of radius"
+    ],
+    "meshPatterns": [
+      "articular capsule of elbow joint",
+      "annular ligament of radius",
+      "ulnar collateral ligament\\.",
+      "radial collateral ligament\\."
+    ],
+    "generalSummary": "Connects the upper arm bone to both forearm bones, working like a hinged door for bending and straightening plus a pivot ring that lets the forearm turn palm-up or palm-down.",
+    "rangeOfMotion": [
+      { "movement": "Flexion", "degrees": "0–145°" },
+      { "movement": "Extension", "degrees": "0° (to −5°)" },
+      { "movement": "Pronation (proximal radioulnar)", "degrees": "0–80°" },
+      { "movement": "Supination (proximal radioulnar)", "degrees": "0–85°" }
+    ],
+    "movements": [
+      {
+        "name": "Elbow Flexion",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Brachialis", "structureId": "brachialis" },
+          { "name": "Biceps brachii", "structureId": "biceps-brachii" },
+          { "name": "Brachioradialis", "structureId": "brachioradialis" }
+        ],
+        "secondaryMuscles": ["Pronator teres"]
+      },
+      {
+        "name": "Elbow Extension",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Triceps brachii", "structureId": "triceps-brachii" }
+        ],
+        "secondaryMuscles": ["Anconeus"]
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Barbell Biceps Curl",
+        "exerciseId": "barbell-biceps-curl",
+        "jointPositionCues": [
+          "Keep upper arms pinned softly alongside the ribcage rather than swinging elbows forward early",
+          "Extend cleanly toward near-full straightening without snapping the elbow joint"
+        ],
+        "commonFaults": [
+          "Heaving the torso backward and driving elbows far forward to initiate the curl"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "Lateral epicondylalgia ('tennis elbow') and medial epicondylalgia ('golfer's elbow') reflect overload of the common extensor and common flexor origins.",
+      "Deep elbow joint details and collateral ligament mechanics will be expanded in Phase 4."
+    ],
+    "relatedEvidenceIds": [],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Elbow",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elbow",
+        "accessed": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "radiocarpal-joint",
+    "name": "Wrist Joint (Radiocarpal)",
+    "latinName": "Articulatio radiocarpalis",
+    "jointType": "Ellipsoid (condyloid) synovial joint",
+    "classification": "Biaxial diarthrosis (flexion/extension & radial/ulnar deviation)",
+    "region": "forearms",
+    "anchor": [0.266, 0.852, 0.021],
+    "bones": ["Radius (distal articular surface)", "Scaphoid", "Lunate", "Triquetrum"],
+    "keyLigaments": [
+      "Dorsal radiocarpal ligament",
+      "Palmar radiocarpal ligaments",
+      "Radial collateral ligament of wrist",
+      "Ulnar collateral ligament of wrist"
+    ],
+    "meshPatterns": [
+      "radiocarpal",
+      "collateral ligament of wrist"
+    ],
+    "generalSummary": "Connects the forearm radius and fibrocartilage disc to the proximal row of wrist bones, allowing the hand to bend forward, bend back, and tilt side to side while transferring pressing loads.",
+    "rangeOfMotion": [
+      { "movement": "Flexion", "degrees": "0–80°" },
+      { "movement": "Extension", "degrees": "0–70°" },
+      { "movement": "Radial Deviation", "degrees": "0–20°" },
+      { "movement": "Ulnar Deviation", "degrees": "0–30°" }
+    ],
+    "movements": [
+      {
+        "name": "Wrist Flexion & Radial/Ulnar Balance",
+        "plane": "Sagittal / Coronal",
+        "primaryMuscles": [
+          { "name": "Flexor carpi radialis", "structureId": "flexor-carpi-radialis" },
+          { "name": "Flexor carpi ulnaris", "structureId": "flexor-carpi-ulnaris" },
+          { "name": "Flexor digitorum superficialis", "structureId": "flexor-digitorum-superficialis" }
+        ],
+        "secondaryMuscles": ["Palmaris longus"]
+      },
+      {
+        "name": "Wrist Extension",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Extensor carpi radialis longus", "structureId": "extensor-carpi-radialis-longus" },
+          { "name": "Extensor carpi ulnaris", "structureId": "extensor-carpi-ulnaris" },
+          { "name": "Extensor digitorum", "structureId": "extensor-digitorum" }
+        ],
+        "secondaryMuscles": ["Extensor carpi radialis brevis"]
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Barbell Bench Press",
+        "exerciseId": "barbell-bench-press",
+        "jointPositionCues": [
+          "Seat the bar low across the heel of the palm over the radius/ulna rather than letting knuckles bend far backward"
+        ],
+        "commonFaults": [
+          "Excessive wrist extension creating painful dorsal impingement during heavy presses"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "The ulna does not directly articulate with the carpals at the radiocarpal joint; a triangular fibrocartilage complex (TFCC) cushions the ulnar wrist."
+    ],
+    "relatedEvidenceIds": [],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.1 & 9.5 Synovial Joints and Movements",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Wrist",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wrist",
+        "accessed": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "spine-vertebral",
+    "name": "Vertebral Column (Spinal Segments)",
+    "latinName": "Columna vertebralis",
+    "jointType": "Cartilaginous symphyses (discs) & plane synovial facet (zygapophyseal) joints",
+    "classification": "Composite multi-segmental column (flexion, extension, lateral flexion, axial rotation)",
+    "region": "spine-thorax",
+    "anchor": [0.000, 1.030, -0.005],
+    "bones": ["Cervical (C1–C7)", "Thoracic (T1–T12)", "Lumbar (L1–L5)", "Sacrum"],
+    "keyLigaments": [
+      "Intervertebral discs (annulus fibrosus & nucleus pulposus)",
+      "Anterior longitudinal ligament",
+      "Posterior longitudinal ligament",
+      "Ligamenta flava",
+      "Supraspinous & interspinous ligaments"
+    ],
+    "meshPatterns": [
+      "intervertebral disc",
+      "anterior longitudinal ligament",
+      "posterior longitudinal ligament",
+      "ligamentum flavum"
+    ],
+    "generalSummary": "The stacked column of vertebrae cushioned by fibrocartilage discs and guided by small facet joints. Core muscles stiffen the lumbar segments to transmit force safely from the hips during heavy lifts.",
+    "rangeOfMotion": [
+      { "movement": "Lumbar/Thoracic Flexion", "degrees": "0–80° combined" },
+      { "movement": "Lumbar/Thoracic Extension", "degrees": "0–30° combined" },
+      { "movement": "Lateral Flexion", "degrees": "0–35° per side" },
+      { "movement": "Cervical/Thoracic Rotation", "degrees": "0–45° per side" }
+    ],
+    "movements": [
+      {
+        "name": "Spinal Extension & Anti-Flexion Bracing",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Erector spinae", "structureId": "erector-spinae" },
+          { "name": "Multifidus", "structureId": "multifidus" }
+        ],
+        "secondaryMuscles": ["Quadratus lumborum"]
+      },
+      {
+        "name": "Spinal Flexion, Rotation & 360° Bracing",
+        "plane": "Sagittal / Transverse",
+        "primaryMuscles": [
+          { "name": "Rectus abdominis", "structureId": "rectus-abdominis" },
+          { "name": "External oblique", "structureId": "external-oblique" },
+          { "name": "Internal oblique", "structureId": "internal-oblique" },
+          { "name": "Transversus abdominis", "structureId": "transversus-abdominis" }
+        ],
+        "secondaryMuscles": ["Diaphragm"]
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Conventional Deadlift",
+        "exerciseId": "conventional-deadlift",
+        "jointPositionCues": [
+          "Take a 360° diaphragmatic breath and brace the abdominal wall before breaking the floor",
+          "Maintain consistent lumbar curvature from setup past the knee"
+        ],
+        "commonFaults": [
+          "Sudden lumbar rounding under heavy load before hips engage"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "The nucleus pulposus hydrates via osmotic imbibition and distributes axial compressive stress across the annulus fibrosus and vertebral endplates."
+    ],
+    "relatedEvidenceIds": [],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Vertebral column",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vertebral_column",
+        "accessed": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "hip-joint",
+    "name": "Hip Joint (Coxofemoral)",
+    "latinName": "Articulatio coxae",
+    "jointType": "Ball-and-socket synovial joint",
+    "classification": "Multiaxial diarthrosis (high congruence & weight-bearing stability)",
+    "region": "hips-glutes",
+    "anchor": [0.093, 0.850, -0.006],
+    "bones": ["Pelvis (acetabulum)", "Femur (femoral head)"],
+    "keyLigaments": [
+      "Iliofemoral ligament (Y-ligament of Bigelow)",
+      "Pubofemoral ligament",
+      "Ischiofemoral ligament",
+      "Acetabular labrum",
+      "Ligament of head of femur"
+    ],
+    "meshPatterns": [
+      "capsule of hip joint",
+      "iliofemoral",
+      "pubofemoral",
+      "ischiofemoral",
+      "acetabular labrum",
+      "ligament of head of femur"
+    ],
+    "generalSummary": "A deep, weight-bearing ball-and-socket joint where the thigh bone fits snugly inside the pelvic socket. Built to transfer huge forces during squatting, sprinting, deadlifting, and jumping.",
+    "rangeOfMotion": [
+      { "movement": "Flexion (knee bent)", "degrees": "0–120°" },
+      { "movement": "Extension", "degrees": "0–20°" },
+      { "movement": "Abduction", "degrees": "0–45°" },
+      { "movement": "Adduction", "degrees": "0–30°" },
+      { "movement": "Internal / External Rotation", "degrees": "0–35° / 0–45°" }
+    ],
+    "movements": [
+      {
+        "name": "Hip Extension",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Gluteus maximus", "structureId": "gluteus-maximus" },
+          { "name": "Adductor magnus", "structureId": "adductor-magnus" },
+          { "name": "Biceps femoris", "structureId": "biceps-femoris" },
+          { "name": "Semitendinosus", "structureId": "semitendinosus" },
+          { "name": "Semimembranosus", "structureId": "semimembranosus" }
+        ],
+        "secondaryMuscles": ["Gluteus medius (posterior fibers)"]
+      },
+      {
+        "name": "Hip Abduction & Pelvic Leveling",
+        "plane": "Coronal",
+        "primaryMuscles": [
+          { "name": "Gluteus medius", "structureId": "gluteus-medius" },
+          { "name": "Gluteus minimus", "structureId": "gluteus-minimus" },
+          { "name": "Tensor fasciae latae", "structureId": "tensor-fasciae-latae" }
+        ],
+        "secondaryMuscles": ["Piriformis", "Sartorius"]
+      },
+      {
+        "name": "Hip Flexion",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Iliopsoas", "structureId": "iliopsoas" },
+          { "name": "Rectus femoris", "structureId": "rectus-femoris" }
+        ],
+        "secondaryMuscles": ["Sartorius", "Pectineus", "Tensor fasciae latae"]
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Barbell Back Squat",
+        "exerciseId": "barbell-back-squat",
+        "jointPositionCues": [
+          "Set stance width and toe-out angle (typically 15–30°) to clear your femoral neck cleanly against the acetabular rim",
+          "Break at hips and knees smoothly while keeping knees tracking over the toes"
+        ],
+        "commonFaults": [
+          "Pinching anterior hip creases from forcing overly narrow/toes-forward stances despite deep acetabular retroversion"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "Femoroacetabular impingement (cam/pincer morphology) limits pain-free deep hip flexion combined with internal rotation."
+    ],
+    "relatedEvidenceIds": [],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Hip",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hip",
+        "accessed": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "knee-joint",
+    "name": "Knee Joint (Tibiofemoral & Patellofemoral)",
+    "latinName": "Articulatio genus",
+    "jointType": "Modified hinge synovial joint",
+    "classification": "Biaxial modified diarthrosis (flexion/extension + slight axial rotation when flexed)",
+    "region": "thigh",
+    "anchor": [0.077, 0.440, -0.028],
+    "bones": ["Femur (medial & lateral condyles)", "Tibia (tibial plateau)", "Patella"],
+    "keyLigaments": [
+      "Anterior cruciate ligament (ACL)",
+      "Posterior cruciate ligament (PCL)",
+      "Tibial (medial) collateral ligament (MCL)",
+      "Fibular (lateral) collateral ligament (LCL)",
+      "Medial & lateral menisci",
+      "Patellar ligament"
+    ],
+    "meshPatterns": [
+      "cruciate ligament",
+      "meniscus",
+      "tibial collateral ligament",
+      "fibular collateral ligament",
+      "patellar ligament",
+      "oblique popliteal ligament"
+    ],
+    "generalSummary": "The largest synovial joint in the body, joining the thigh bone, shin bone, and kneecap. Four major ligaments and two meniscal cushions keep it stable while flexing deeply under load.",
+    "rangeOfMotion": [
+      { "movement": "Flexion", "degrees": "0–140°" },
+      { "movement": "Extension", "degrees": "0°" },
+      { "movement": "Axial Rotation (at 90° flexion)", "degrees": "30° external / 10° internal" }
+    ],
+    "movements": [
+      {
+        "name": "Knee Extension",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Rectus femoris", "structureId": "rectus-femoris" },
+          { "name": "Vastus lateralis", "structureId": "vastus-lateralis" },
+          { "name": "Vastus medialis", "structureId": "vastus-medialis" },
+          { "name": "Vastus intermedius", "structureId": "vastus-intermedius" }
+        ],
+        "secondaryMuscles": []
+      },
+      {
+        "name": "Knee Flexion",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Biceps femoris", "structureId": "biceps-femoris" },
+          { "name": "Semitendinosus", "structureId": "semitendinosus" },
+          { "name": "Semimembranosus", "structureId": "semimembranosus" }
+        ],
+        "secondaryMuscles": ["Gastrocnemius", "Sartorius", "Gracilis", "Popliteus"]
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Barbell Back Squat",
+        "exerciseId": "barbell-back-squat",
+        "jointPositionCues": [
+          "Allow knees to travel naturally forward past the toes if ankle mobility permits so the torso stays balanced over midfoot",
+          "Track knees in line with the second/third toe without collapsing sharply inward"
+        ],
+        "commonFaults": [
+          "Dynamic knee valgus (caving inward) under fatigue during heavy ascents"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "The medial and lateral menisci increase tibiofemoral contact area and shock absorption; the patella acts as a biomechanical pulley lengthening the quadriceps moment arm."
+    ],
+    "relatedEvidenceIds": ["ev-full-rom-hypertrophy"],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Knee",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Knee",
+        "accessed": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ankle-joint",
+    "name": "Ankle Joint (Talocrural)",
+    "latinName": "Articulatio talocruralis",
+    "jointType": "Synovial hinge joint",
+    "classification": "Uniaxial diarthrosis (dorsiflexion & plantarflexion)",
+    "region": "lower-leg",
+    "anchor": [0.080, 0.068, -0.042],
+    "bones": ["Tibia (medial malleolus)", "Fibula (lateral malleolus)", "Talus (trochlea)"],
+    "keyLigaments": [
+      "Anterior talofibular ligament (ATFL)",
+      "Posterior talofibular ligament (PTFL)",
+      "Calcaneofibular ligament (CFL)",
+      "Medial (deltoid) collateral ligaments"
+    ],
+    "meshPatterns": [
+      "talofibular ligament",
+      "calcaneofibular ligament",
+      "tibiotalar ligament",
+      "tibiocalcaneal"
+    ],
+    "generalSummary": "A snug mortise hinge connecting the shin and fibula to the talus bone of the foot. Good ankle dorsiflexion lets your knees travel forward cleanly during squats and absorbs landing impact.",
+    "rangeOfMotion": [
+      { "movement": "Dorsiflexion", "degrees": "0–20°" },
+      { "movement": "Plantarflexion", "degrees": "0–50°" }
+    ],
+    "movements": [
+      {
+        "name": "Plantarflexion",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Gastrocnemius", "structureId": "gastrocnemius" },
+          { "name": "Soleus", "structureId": "soleus" }
+        ],
+        "secondaryMuscles": ["Tibialis posterior", "Fibularis longus", "Fibularis brevis"]
+      },
+      {
+        "name": "Dorsiflexion",
+        "plane": "Sagittal",
+        "primaryMuscles": [
+          { "name": "Tibialis anterior", "structureId": "tibialis-anterior" }
+        ],
+        "secondaryMuscles": []
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Standing Calf Raise",
+        "exerciseId": "standing-calf-raise",
+        "jointPositionCues": [
+          "Pause for 1–2 seconds at the bottom dorsiflexed stretch instead of bouncing through the Achilles tendon"
+        ],
+        "commonFaults": [
+          "Rushing quick shallow pulses and bending the knees"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "Lateral inversion ankle sprains injure the anterior talofibular ligament (ATFL) most frequently."
+    ],
+    "relatedEvidenceIds": [],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.5 & 9.6 Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Ankle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ankle",
         "accessed": "2026-12-23"
       }
     ]

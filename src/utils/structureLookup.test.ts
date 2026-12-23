@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest';
+import musclesJson from '../data/muscles.json';
+import manifestJson from '../../public/models/manifest.json';
 import {
+  buildPatternIndex,
   formatMeshDisplayName,
   searchAtlas,
   subLayerToToggleKey
 } from './structureLookup';
-import type { JointRecord, StructureRecord } from '../types/anatomy';
+import type { JointRecord, ModelManifest, StructureRecord } from '../types/anatomy';
 
 describe('structureLookup', () => {
   it('formats left and right Z-Anatomy mesh names cleanly', () => {
@@ -70,5 +73,30 @@ describe('structureLookup', () => {
     const jointHits = searchAtlas('shoulder', mockStructures, mockJoints, null);
     expect(jointHits).toHaveLength(1);
     expect(jointHits[0].kind).toBe('joint');
+  });
+
+  it('maps every curated muscle without missing meshes, layer mismatches, or regex collisions', () => {
+    const muscles = musclesJson as unknown as StructureRecord[];
+    const manifest = manifestJson as unknown as ModelManifest;
+    const selectable = manifest.nodes.filter((n) => n.layer !== 'attachments');
+    const indexed = buildPatternIndex(muscles);
+
+    expect(muscles.length).toBeGreaterThanOrEqual(60);
+
+    for (const { record, regexes } of indexed) {
+      const matched = selectable.filter((n) => regexes.some((rx) => rx.test(n.nodeName)));
+      expect(matched.length, `Expected >= 1 mesh match for ${record.id}`).toBeGreaterThan(0);
+      for (const node of matched) {
+        expect(node.layer, `Layer mismatch on ${node.nodeName} for ${record.id}`).toBe(record.layer);
+      }
+    }
+
+    for (const node of selectable) {
+      const hits = indexed.filter(({ regexes }) => regexes.some((rx) => rx.test(node.nodeName)));
+      expect(
+        hits.length,
+        `Collision on mesh "${node.nodeName}": matched by ${hits.map((h) => h.record.id).join(', ')}`
+      ).toBeLessThanOrEqual(1);
+    }
   });
 });

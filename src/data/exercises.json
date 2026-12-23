@@ -5,9 +5,9 @@
     "pattern": "Horizontal Push",
     "equipment": "Barbell + Flat Bench",
     "difficulty": "Intermediate",
-    "primaryMuscleIds": ["pectoralis-major"],
+    "primaryMuscleIds": ["pectoralis-major", "deltoid", "triceps-brachii"],
     "secondaryMuscleIds": ["serratus-anterior"],
-    "jointIds": ["glenohumeral-joint"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint", "radiocarpal-joint"],
     "generalSummary": "Foundational bilateral horizontal press targeting the sternocostal and clavicular pectoralis major, anterior deltoids, and triceps.",
     "cues": [
       "Plant feet firmly and maintain a natural, stable upper-back arch with shoulder blades retracted/depressed",
@@ -36,9 +36,9 @@
     "pattern": "Incline Horizontal/Diagonal Push",
     "equipment": "Dumbbells + Adjustable Bench",
     "difficulty": "Beginner",
-    "primaryMuscleIds": ["pectoralis-major"],
-    "secondaryMuscleIds": ["serratus-anterior"],
-    "jointIds": ["glenohumeral-joint"],
+    "primaryMuscleIds": ["pectoralis-major", "deltoid"],
+    "secondaryMuscleIds": ["serratus-anterior", "triceps-brachii"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint"],
     "generalSummary": "Pressing on a modest 15–30° bench angle increases clavicular (upper) pectoralis major alignment while allowing a deep, shoulder-friendly dumbbell arc.",
     "cues": [
       "Set bench to 15–30° (steep 45–60° benches shift more work onto anterior deltoids)",
@@ -67,10 +67,10 @@
     "pattern": "Horizontal Push (Closed-Chain)",
     "equipment": "Bodyweight (optional bands/plates)",
     "difficulty": "Beginner",
-    "primaryMuscleIds": ["pectoralis-major"],
-    "secondaryMuscleIds": ["serratus-anterior", "pectoralis-minor"],
-    "jointIds": ["glenohumeral-joint"],
-    "generalSummary": "Closed-chain horizontal push that trains the pectoralis major while letting the shoulder blades glide freely via the serratus anterior.",
+    "primaryMuscleIds": ["pectoralis-major", "triceps-brachii"],
+    "secondaryMuscleIds": ["serratus-anterior", "pectoralis-minor", "deltoid", "rectus-abdominis"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint", "spine-vertebral"],
+    "generalSummary": "Closed-chain horizontal push that trains the pectoralis major, anterior deltoids, and triceps while letting the shoulder blades glide freely via the serratus anterior.",
     "cues": [
       "Brace glutes and abs so head, ribcage, and hips move as one straight plank",
       "Point fingers slightly outward and screw palms gently into the floor, elbows ~45° back",
@@ -99,7 +99,7 @@
     "equipment": "Dumbbells + Flat or Low-Incline Bench",
     "difficulty": "Intermediate",
     "primaryMuscleIds": ["pectoralis-major"],
-    "secondaryMuscleIds": [],
+    "secondaryMuscleIds": ["deltoid", "coracobrachialis"],
     "jointIds": ["glenohumeral-joint"],
     "generalSummary": "Single-joint horizontal adduction exercise emphasizing maximal pectoralis major stretch in the bottom half of the arc.",
     "cues": [
@@ -112,7 +112,7 @@
       "Overstretching into painful anterior shoulder capsule tightness"
     ],
     "regressions": ["Pec-Deck Machine Fly", "Seated Cable Fly"],
-    "progressions": ["Low-Incline Paused Dumbbell Fly", "Cambered / Deep-Stretch Cable Fly"],
+    "progressions": ["Low-Incline Paused Dumbbell Fly", "Deep-Stretch Cable Fly"],
     "alternatives": ["Seated Cable Fly", "Machine Pec Deck"],
     "programming": {
       "sets": "2–4 sets",
@@ -143,13 +143,1066 @@
       "Bending the elbows or letting the pelvis drop toward the floor"
     ],
     "regressions": ["Wall Scapular Push-Up", "Quadruped Scapular Push-Up"],
-    "progressions": ["Plank Push-Up Plus", "Forearm Plank Plus", "Banded Serratus Push-Up Plus"],
-    "alternatives": ["Foam Roller Serratus Wall Slide", "Supine Dumbbell Serratus Punch"],
+    "progressions": ["Plank Push-Up Plus", "Banded Serratus Push-Up Plus"],
+    "alternatives": ["Foam Roller Serratus Wall Slide", "Supine Dumbbell Scapular Punch"],
     "programming": {
       "sets": "2–3 sets",
       "reps": "12–18 slow reps",
       "frequency": "2–3× / week",
       "tempoOrRpe": "2-1-2 control · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "overhead-barbell-press",
+    "name": "Standing Overhead Barbell Press",
+    "pattern": "Vertical Push",
+    "equipment": "Barbell + Squat Rack",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["deltoid", "triceps-brachii"],
+    "secondaryMuscleIds": ["trapezius", "serratus-anterior", "pectoralis-major", "rectus-abdominis"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint", "spine-vertebral"],
+    "generalSummary": "Strict vertical press from the upper chest overhead, loading the anterior and lateral deltoids, triceps, and scapular upward rotators.",
+    "cues": [
+      "Grip just outside shoulder width with stacked wrists and elbows tucked slightly ahead of the bar",
+      "Squeeze glutes and brace abs before pressing straight up past the chin",
+      "Nudge head gently forward once bar clears the forehead so load stacks over midfoot"
+    ],
+    "commonMistakes": [
+      "Leaning far backward into lumbar hyperextension as the bar sticks mid-range",
+      "Pressing the bar out in front instead of straight over the shoulder/ankle line"
+    ],
+    "regressions": ["Half-Kneeling Landmine Press", "Seated Dumbbell Overhead Press"],
+    "progressions": ["Pause Overhead Press at Forehead", "Push Press (power transition)"],
+    "alternatives": ["Seated Machine Shoulder Press", "Arnold Dumbbell Press"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "5–10 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-0-1 tempo · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "dumbbell-lateral-raise",
+    "name": "Dumbbell Lateral Raise (Scapular Plane)",
+    "pattern": "Shoulder Abduction",
+    "equipment": "Dumbbells (or Cables)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["deltoid", "supraspinatus"],
+    "secondaryMuscleIds": ["trapezius"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Direct isolation for the middle (acromial) deltoid fibers by raising the arms out in a 20–30° scapular plane rather than shrugging upward.",
+    "cues": [
+      "Sweep arms ~25° ahead of pure sideways (scapular plane) with soft elbows",
+      "Lead movement by pushing hands wide toward the walls rather than shrugging up toward ears",
+      "Stop just at or slightly above shoulder height and lower smoothly"
+    ],
+    "commonMistakes": [
+      "Using hips to swing heavy dumbbells upward or turning thumbs sharply downward ('pouring the pitcher')",
+      "Shrugging upper trapezius from set #1"
+    ],
+    "regressions": ["Seated Dumbbell Lateral Raise", "Machine Lateral Raise"],
+    "progressions": ["Cable Single-Arm Lateral Raise (cuff at wrist-height pulley)", "Lean-Away Cable Raise"],
+    "alternatives": ["Cable Lateral Raise", "Leaning Side Dumbbell Raise"],
+    "programming": {
+      "sets": "3–5 sets",
+      "reps": "10–20 reps",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-0-1-1 · RPE 8–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "face-pull",
+    "name": "Rope Face Pull (with External Rotation)",
+    "pattern": "Horizontal Pull + External Rotation",
+    "equipment": "Cable Stack + Double-Rope Attachment",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["infraspinatus", "teres-minor", "deltoid", "trapezius"],
+    "secondaryMuscleIds": ["rhomboid-major", "rhomboid-minor"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "High-value upper-back and external-rotator pull targeting posterior deltoids, mid/lower trapezius, rhomboids, and rotator cuff.",
+    "cues": [
+      "Set pulley near upper-chest to eye height with thumbs pointed backward/neutral grip",
+      "Pull handles apart toward the cheekbones/forehead while finishing in a double-biceps pose",
+      "Keep ribs stacked down without overarching the lower back"
+    ],
+    "commonMistakes": [
+      "Using heavy weight and pulling with momentum into rounded shoulders",
+      "Letting hands beat elbows forward (internal rotation) at the end position"
+    ],
+    "regressions": ["Seated Chest-Supported Band Pull-Apart", "Prone Y-T-W Raises"],
+    "progressions": ["Tall-Kneeling Cable Face Pull", "Half-Kneeling External-Rotation Face Pull"],
+    "alternatives": ["Band Pull-Apart", "Reverse Pec-Deck Machine"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "12–20 reps",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "side-lying-external-rotation",
+    "name": "Side-Lying Dumbbell External Rotation",
+    "pattern": "Glenohumeral External Rotation",
+    "equipment": "Light Dumbbell + Rolled Towel",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["infraspinatus", "teres-minor"],
+    "secondaryMuscleIds": ["deltoid"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Focused external-rotation drill that minimizes deltoid compensation using a small towel roll tucked under the elbow.",
+    "cues": [
+      "Lie on your non-working side with a rolled towel pinched lightly between upper arm and ribs",
+      "Keep elbow bent 90° and pivot forearm smoothly upward toward the ceiling",
+      "Lower smoothly under control until forearm approaches your torso"
+    ],
+    "commonMistakes": [
+      "Letting the elbow drift back and pull the upper arm into abduction/extension",
+      "Rolling the entire ribcage backward to lift a dumbbell that is too heavy"
+    ],
+    "regressions": ["Light Band Standing External Rotation", "Isometric Wall External Rotation"],
+    "progressions": ["90/90 Cable External Rotation", "Prone Cuban Rotation"],
+    "alternatives": ["Cable External Rotation at Waist Height"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "12–18 reps",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "3-1-1 · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "pull-up",
+    "name": "Pull-Up / Chin-Up",
+    "pattern": "Vertical Pull",
+    "equipment": "Pull-Up Bar / Gymnastic Rings",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["latissimus-dorsi", "biceps-brachii", "brachialis"],
+    "secondaryMuscleIds": ["trapezius", "rhomboid-major", "teres-major", "brachioradialis"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint"],
+    "generalSummary": "Closed-chain vertical pull overloading the latissimus dorsi, teres major, lower trapezius, and elbow flexors through a huge range of motion.",
+    "cues": [
+      "Begin from an active dead hang with shoulder blades gliding gently down from your ears",
+      "Drive elbows smoothly down toward your front hip pockets and lift chest toward the bar",
+      "Lower under control all the way back to a full overhead stretch on every rep"
+    ],
+    "commonMistakes": [
+      "Half-repping from a bent-arm hang or craned neck",
+      "Kipping violently with legs when strict strength gives out"
+    ],
+    "regressions": ["Band-Assisted Pull-Up", "Eccentric-Only Slow Negative Pull-Up", "Lat Pulldown"],
+    "progressions": ["Weighted Dip-Belt Pull-Up", "Chest-to-Bar Ring Pull-Up"],
+    "alternatives": ["Supinated Chin-Up (higher biceps bias)", "Neutral-Grip Pull-Up"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "5–12 reps",
+      "frequency": "2× / week",
+      "tempoOrRpe": "2-1-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Neutral or Pronated Lat Pulldown",
+    "pattern": "Vertical Pull",
+    "equipment": "Cable Lat Pulldown Stack",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["latissimus-dorsi", "teres-major"],
+    "secondaryMuscleIds": ["trapezius", "rhomboid-major", "biceps-brachii", "brachialis"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint"],
+    "generalSummary": "Thigh-anchored vertical pull allowing scalable loading of the latissimus dorsi, teres major, mid/lower traps, and arm flexors.",
+    "cues": [
+      "Lock thighs comfortably under the pad and allow shoulder blades to elevate smoothly at the top",
+      "Initiate each rep by depressing shoulders and drawing elbows down toward the ribcage to the collarbone",
+      "Keep torso only slightly leaned (~10–15°) rather than swinging parallel to the floor"
+    ],
+    "commonMistakes": [
+      "Pulling behind the neck or yanking the torso back into a horizontal row",
+      "Rounding shoulders forward at the bottom instead of lifting the chest slightly"
+    ],
+    "regressions": ["Light-Stack Straight-Arm Pulldown", "Single-Arm Half-Kneeling Cable Pulldown"],
+    "progressions": ["Single-Arm Iliac-Bias Cable Pulldown", "Heavy 3-Second Eccentric Lat Pulldown"],
+    "alternatives": ["Assisted Pull-Up Machine", "Band-Assisted Pull-Up"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "chest-supported-row",
+    "name": "Chest-Supported Dumbbell Row",
+    "pattern": "Horizontal Pull",
+    "equipment": "Dumbbells + Incline Bench (30–45°)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["trapezius", "rhomboid-major", "latissimus-dorsi", "deltoid"],
+    "secondaryMuscleIds": ["rhomboid-minor", "biceps-brachii", "brachialis", "teres-major"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint"],
+    "generalSummary": "Supported horizontal row eliminating lower-back fatigue while loading mid-back thickness (trapezius, rhomboids), posterior deltoids, and lats.",
+    "cues": [
+      "Set upper chest atop a 30–45° bench and let shoulder blades protract naturally at bottom hang",
+      "Drive elbows upward and slightly back while squeezing shoulder blades smoothly together",
+      "Choose arm angle (~30° for lats, ~60–75° for mid-traps/rhomboids/rear delts)"
+    ],
+    "commonMistakes": [
+      "Curling wrists sharply upward and letting shoulders roll forward at top contraction",
+      "Lifting chest clean off the pad on every heave"
+    ],
+    "regressions": ["Seated Cable Row", "Machine Chest-Supported Row"],
+    "progressions": ["Paused 2-Second Squeeze Row", "Heavy Seal Barbell Row"],
+    "alternatives": ["Inverted Bodyweight Row", "Cable Wide-Grip Row"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "barbell-bent-over-row",
+    "name": "Barbell Bent-Over Row",
+    "pattern": "Horizontal Pull (Hip-Hinge Supported)",
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["latissimus-dorsi", "trapezius", "rhomboid-major", "erector-spinae"],
+    "secondaryMuscleIds": ["deltoid", "biceps-brachii", "brachioradialis", "multifidus"],
+    "jointIds": ["glenohumeral-joint", "elbow-joint", "spine-vertebral", "hip-joint"],
+    "generalSummary": "Free-weight horizontal pull combining high upper-back and lat demand with strong isometric endurance work for the spinal erectors and hamstrings.",
+    "cues": [
+      "Hinge back into a sturdy ~30–45° torso angle with braced core and slight knee bend",
+      "Pull bar cleanly toward the lower sternum or navel rather than up into the neck",
+      "Hold the torso angle steady between bottom stretch and top squeeze"
+    ],
+    "commonMistakes": [
+      "Standing nearly upright and jerking the bar up with hip thrust",
+      "Rounding the lumbar spine as lower-back muscles fatigue"
+    ],
+    "regressions": ["Single-Arm Bench-Supported Dumbbell Row", "Chest-Supported Machine Row"],
+    "progressions": ["Pendlay Row (dead-stop from floor)", "Tempo Eccentric Barbell Row"],
+    "alternatives": ["T-Bar Row", "Cable Row"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "6–12 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-0-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "back-extension",
+    "name": "45° Back Extension",
+    "pattern": "Spinal & Hip Extension",
+    "equipment": "45° Roman Chair / GHD",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["erector-spinae", "multifidus", "gluteus-maximus"],
+    "secondaryMuscleIds": ["biceps-femoris", "semitendinosus", "quadratus-lumborum"],
+    "jointIds": ["spine-vertebral", "hip-joint"],
+    "generalSummary": "Controlled posterior-chain exercise strengthening either lumbar erectors/multifidus (controlled segmental flexion-extension) or glutes/hamstrings (neutral-spine hinge).",
+    "cues": [
+      "Set top pad right below hip crease (ASIS) so the pelvis can pivot freely",
+      "Lower under smooth control without dropping into end-range snap",
+      "Stop aligned with legs rather than arching steeply backward above parallel"
+    ],
+    "commonMistakes": [
+      "Swinging torso high past neutral into painful lumbar facet compression",
+      "Setting the thigh pad too high so the lower back hinges alone"
+    ],
+    "regressions": ["Floor Prone Superman Hold (brief intervals)", "Bodyweight Short-Range 45° Extension"],
+    "progressions": ["Plate-Hugged or Barbell-Held 45° Extension", "GHD Back Extension"],
+    "alternatives": ["Good Morning", "Romanian Deadlift"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "10–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "bird-dog",
+    "name": "Quadruped Bird-Dog (with Pause)",
+    "pattern": "Anti-Rotation & Deep Spinal Stabilization",
+    "equipment": "Bodyweight / Mat",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["multifidus", "erector-spinae", "transversus-abdominis"],
+    "secondaryMuscleIds": ["gluteus-maximus", "quadratus-lumborum", "deltoid"],
+    "jointIds": ["spine-vertebral", "hip-joint", "glenohumeral-joint"],
+    "generalSummary": "Low-load motor-control drill recruiting deep lumbar multifidus, transverse abdominis, and glutes while preventing pelvic tilt or rotation.",
+    "cues": [
+      "Imagine balancing a glass of water on the lower back while bracing gently at 20–30%",
+      "Reach opposite thumb forward and heel back smoothly — aim long, not high",
+      "Hold the extended line steady for 2–3 seconds while breathing softly"
+    ],
+    "commonMistakes": [
+      "Kicking the back leg high up by arching the lower back",
+      "Rushing fast alternating reps with wobbling hips"
+    ],
+    "regressions": ["Single-Leg Slide Only", "Single-Arm Reach Only"],
+    "progressions": ["Sweeping Elbow-to-Knee (neutral spine)", "Banded Bird-Dog"],
+    "alternatives": ["Dead Bug", "Side Plank with Top-Leg Lift"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "6–10 slow pauses per side",
+      "frequency": "2–4× / week",
+      "tempoOrRpe": "3s hold per rep · RPE 6–7"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "cervical-chin-tuck",
+    "name": "Supine Cervical Chin Tuck (Deep Neck Stabilizer Drill)",
+    "pattern": "Upper-Cervical Flexion / Postural Control",
+    "equipment": "Bodyweight / Light Wall or Mat Support",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["sternocleidomastoid", "scalenes", "splenius-capitis"],
+    "secondaryMuscleIds": ["levator-scapulae", "trapezius"],
+    "jointIds": ["spine-vertebral"],
+    "generalSummary": "Gentle cervical alignment drill balancing overactive superficial neck flexors (SCM/scalenes) and fatigued deep/posterior stabilizers (upper traps, levator scapulae, splenius capitis).",
+    "cues": [
+      "Rest head on a flat mat/folded towel and nod slightly as if making a gentle double chin",
+      "Keep jaw relaxed and avoid aggressively mashing the head into the floor",
+      "Hold 5 seconds with calm nasal breathing, then relax completely"
+    ],
+    "commonMistakes": [
+      "Muscling through with sternocleidomastoid neck strain or breath-holding",
+      "Shoving chin up instead of sliding head gently back/axial-tall"
+    ],
+    "regressions": ["Seated Wall Chin Nod"],
+    "progressions": ["5-Second Isometric Cervical Hold with 1 cm Head Hover (only if pain-free)"],
+    "alternatives": ["Thoracic Extension over Foam Roller", "Prone Scapular Retraction"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "8–12 gentle 5-second holds",
+      "frequency": "Daily posture drill or 3× / week",
+      "tempoOrRpe": "Submaximal control · RPE 4–5"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "barbell-biceps-curl",
+    "name": "Standing Barbell / EZ-Bar Biceps Curl",
+    "pattern": "Elbow Flexion + Supination",
+    "equipment": "Barbell or EZ-Bar",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["biceps-brachii", "brachialis"],
+    "secondaryMuscleIds": ["brachioradialis", "flexor-carpi-radialis"],
+    "jointIds": ["elbow-joint", "radiocarpal-joint"],
+    "generalSummary": "Bilateral free-weight curl challenging biceps brachii and brachialis through mid-range torque while demanding wrist/forearm stability.",
+    "cues": [
+      "Stand tall with abs and glutes braced; start with arms straight at the thighs",
+      "Curl up smoothly with upper arms resting comfortably alongside your ribs",
+      "Keep wrists flat/neutral and lower the bar cleanly on a 2–3 second eccentric"
+    ],
+    "commonMistakes": [
+      "Swinging backward with lumbar momentum to initiate heavy reps",
+      "Allowing wrists to fold far back into extension under load"
+    ],
+    "regressions": ["Preacher Curl Machine", "Light Dumbbell Alternating Curl"],
+    "progressions": ["Strict Back-Against-Wall EZ Curl", "Slow 3-Second Eccentric Barbell Curl"],
+    "alternatives": ["Cable Straight-Bar Curl", "Dumbbell Supinating Curl"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "2× / week",
+      "tempoOrRpe": "2-0-1-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "incline-dumbbell-curl",
+    "name": "45° Incline Dumbbell Curl",
+    "pattern": "Extended-Shoulder Elbow Flexion",
+    "equipment": "Dumbbells + 45–60° Incline Bench",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["biceps-brachii"],
+    "secondaryMuscleIds": ["brachialis", "coracobrachialis", "brachioradialis"],
+    "jointIds": ["elbow-joint", "glenohumeral-joint"],
+    "generalSummary": "Hangs the upper arm behind the torso to place extra stretch across the shoulder-crossing long head of biceps brachii while flexing and supinating the elbow.",
+    "cues": [
+      "Set bench 45–60°, pin upper back to pad, and let arms hang vertically down behind your ribs",
+      "Supinate palms upward as you curl smoothly without swinging elbows sharply forward",
+      "Control the descent until triceps lightly engage at bottom extension"
+    ],
+    "commonMistakes": [
+      "Dropping shoulders forward off the pad under fatigue",
+      "Turning the exercise into a swinging front shoulder raise"
+    ],
+    "regressions": ["Seated Vertical Dumbbell Curl", "Bayesian Behind-Body Cable Curl"],
+    "progressions": ["Paused Bottom-Stretch Incline Curl", "Tempo 3-1-1 Incline Curl"],
+    "alternatives": ["Single-Arm Behind-the-Back Cable Curl"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "3-1-1 · RPE 8–9"
+    },
+    "evidenceIds": ["ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "hammer-curl",
+    "name": "Dumbbell Hammer Curl (Neutral Grip)",
+    "pattern": "Neutral-Grip Elbow Flexion",
+    "equipment": "Dumbbells (or Cable Rope)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["brachialis", "brachioradialis", "biceps-brachii"],
+    "secondaryMuscleIds": ["extensor-carpi-radialis-longus", "pronator-teres"],
+    "jointIds": ["elbow-joint", "radiocarpal-joint"],
+    "generalSummary": "Thumbs-up neutral forearm position giving brachioradialis its highest mechanical line of pull alongside brachialis and biceps brachii.",
+    "cues": [
+      "Hold dumbbells with palms facing inward (neutral thumbs-up position) throughout the rep",
+      "Keep elbows tucked softly beside your torso and prevent wrists from sagging downward",
+      "Control the lowering phase all the way to straight arms"
+    ],
+    "commonMistakes": [
+      "Supinating halfway up or swinging dumbbells across the chest using torso lean"
+    ],
+    "regressions": ["Cable Rope Hammer Curl", "Seated Alternating Hammer Curl"],
+    "progressions": ["Preacher Dumbbell Hammer Curl", "Cross-Body Pinwheel Curl"],
+    "alternatives": ["Reverse-Grip EZ-Bar Curl", "Fat-Grip Dumbbell Hold/Curl"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-0-1-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "overhead-triceps-extension",
+    "name": "Overhead Cable or Dumbbell Triceps Extension",
+    "pattern": "Overhead Elbow Extension",
+    "equipment": "Cable Rope / EZ-Bar / Dumbbell",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["triceps-brachii"],
+    "secondaryMuscleIds": ["anconeus"],
+    "jointIds": ["elbow-joint", "glenohumeral-joint"],
+    "generalSummary": "Places the shoulder in overhead flexion, lengthening the biarticular long head of triceps brachii for strong distal-stretch triceps stimulus.",
+    "cues": [
+      "Point elbows comfortably upward/slightly forward rather than painfully flared wide",
+      "Lower weight behind the head into a full elbow flexion stretch",
+      "Extend forearms cleanly until near full lockout while bracing abs so ribs don't flare"
+    ],
+    "commonMistakes": [
+      "Dropping elbows down into a pressing motion instead of keeping upper arms stable",
+      "Excessive lumbar arch to counterbalance heavy weight"
+    ],
+    "regressions": ["Supine Skullcrusher (EZ-Bar)", "Assisted Overhead Cable Rope Extension"],
+    "progressions": ["Katana Two-Cable Overhead Extension", "Paused Deep-Stretch Overhead EZ Extension"],
+    "alternatives": ["Incline EZ-Bar Skullcrusher", "French Press Machine"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-1 · RPE 8–9"
+    },
+    "evidenceIds": ["ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "cable-triceps-pushdown",
+    "name": "Cable Triceps Pushdown",
+    "pattern": "Neutral-Shoulder Elbow Extension",
+    "equipment": "High Cable Pulley (Rope, V-Bar, or Straight Bar)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["triceps-brachii", "anconeus"],
+    "secondaryMuscleIds": ["latissimus-dorsi", "flexor-carpi-ulnaris"],
+    "jointIds": ["elbow-joint"],
+    "generalSummary": "Joint-friendly cable elbow extension training lateral, medial, and long heads of triceps brachii plus anconeus lockout stability.",
+    "cues": [
+      "Hinge slightly forward over the rope/bar and anchor upper arms calmly beside your ribs",
+      "Let forearms fold cleanly upward above 90° elbow flexion before pressing straight down",
+      "Keep wrists stiff/neutral rather than collapsing downward at lockout"
+    ],
+    "commonMistakes": [
+      "Shoving elbows far forward/backward on each rep like a pullover",
+      "Leaning whole bodyweight over the bar to press excessive weight"
+    ],
+    "regressions": ["Band Triceps Pushdown", "Light Seated Machine Dip/Pushdown"],
+    "progressions": ["Dual-Rope Long-Line Pushdown", "Single-Arm Cross-Body Cable Pushdown"],
+    "alternatives": ["Dip Machine", "Close-Grip Bench Press"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "10–15 reps",
+      "frequency": "2× / week",
+      "tempoOrRpe": "2-0-1-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "wrist-curl",
+    "name": "Seated Forearm Wrist Curl & Finger Curl",
+    "pattern": "Wrist & Finger Flexion",
+    "equipment": "Dumbbells or Barbell + Bench",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["flexor-carpi-radialis", "flexor-carpi-ulnaris", "flexor-digitorum-superficialis", "palmaris-longus"],
+    "secondaryMuscleIds": ["pronator-teres"],
+    "jointIds": ["radiocarpal-joint"],
+    "generalSummary": "Targets the anterior forearm flexors (flexor carpi radialis/ulnaris, palmaris longus, and finger flexors) important for grip strength and elbow resilience.",
+    "cues": [
+      "Rest forearms flat across thighs or a padded bench with wrists just past the edge",
+      "Allow weight to roll gently toward finger tips before curling fingers and wrist up",
+      "Move through smooth, painless wrist range without jerking shoulders"
+    ],
+    "commonMistakes": [
+      "Loading heavy barbell weights into painful carpal tunnel pinch",
+      "Bouncing wrists rapidly through tiny partial pulses"
+    ],
+    "regressions": ["Rice-Bucket Squeeze/Flexion", "Light Dumbbell Wrist Curl"],
+    "progressions": ["Behind-the-Back Cable Wrist Curl", "Controlled Supination/Pronation Hammer-Twist Drill"],
+    "alternatives": ["Farmer's Carry", "Dead-Hang Grip Hold"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "12–20 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "wrist-extension",
+    "name": "Reverse Wrist Extension (Supported Forearm)",
+    "pattern": "Wrist Extension",
+    "equipment": "Light Dumbbell + Bench",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["extensor-carpi-radialis-longus", "extensor-carpi-radialis-brevis", "extensor-carpi-ulnaris", "extensor-digitorum"],
+    "secondaryMuscleIds": ["supinator", "brachioradialis"],
+    "jointIds": ["radiocarpal-joint"],
+    "generalSummary": "Balances dominant gripping flexors by strengthening the common posterior forearm extensors to support wrist alignment in pressing and tendon health.",
+    "cues": [
+      "Support forearm palm-down across thigh or bench edge",
+      "Lower knuckles smoothly under control, then lift knuckles up toward the forearm",
+      "Start very light — eccentric extensor overload flares up easily if rushed"
+    ],
+    "commonMistakes": [
+      "Using heavy dumbbells that stress the lateral epicondyle",
+      "Letting elbows lift off the support pad"
+    ],
+    "regressions": ["Elastic Finger-Band Extensions", "Isometric Wrist Extension Hold"],
+    "progressions": ["Slow-Eccentric Dumbbell Reverse Curl", "Tyler Twist FlexBar Protocol"],
+    "alternatives": ["Reverse Barbell Curl", "Supinator Dumbbell Rotation"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "15–20 controlled reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "3-1-1 · RPE 6–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug (Contralateral Control)",
+    "pattern": "Anti-Extension Core Stabilization",
+    "equipment": "Bodyweight / Light Band",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["transversus-abdominis", "rectus-abdominis", "internal-oblique"],
+    "secondaryMuscleIds": ["external-oblique", "diaphragm", "iliopsoas"],
+    "jointIds": ["spine-vertebral", "hip-joint"],
+    "generalSummary": "Teaching drill connecting diaphragmatic breathing, deep abdominal wall tension, and hip-flexor dissociation without arching the lower back.",
+    "cues": [
+      "Press lower back gently flat against the floor by tucking the tailbone slightly — keep it pinned throughout",
+      "Exhale calmly through pursed lips as opposite arm and straight leg reach near the floor",
+      "Stop lowering the heel the instant you feel your lumbar spine begin to peel up"
+    ],
+    "commonMistakes": [
+      "Holding breath tight or allowing a big arch under the low back",
+      "Rushing fast alternating leg drops with hip flexors alone"
+    ],
+    "regressions": ["Bent-Knee Heel Tap", "Wall-Press Dead Bug"],
+    "progressions": ["Weighted Plate Dead Bug", "Long-Lever Straight-Leg Lowering"],
+    "alternatives": ["Hollow-Body Hold (bent knee)", "Forearm Front Plank"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "6–10 slow reps per side",
+      "frequency": "2–4× / week",
+      "tempoOrRpe": "3s reach + exhale · RPE 6–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "pallof-press",
+    "name": "Cable / Band Pallof Press",
+    "pattern": "Anti-Rotation & Lateral Core Stability",
+    "equipment": "Cable Stack or Resistance Band",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["external-oblique", "internal-oblique", "transversus-abdominis"],
+    "secondaryMuscleIds": ["quadratus-lumborum", "rectus-abdominis", "gluteus-medius"],
+    "jointIds": ["spine-vertebral"],
+    "generalSummary": "Trains the obliques, quadratus lumborum, and deep core wall to resist twisting and lateral pull rather than flexing repeatedly under heavy side shear.",
+    "cues": [
+      "Stand sideways to the anchor with knees softly unlocked and handle at mid-sternum",
+      "Press handle straight ahead until arms lock without letting torso twist an inch toward the pulley",
+      "Pause 2 seconds at full reach, exhale calmly, and return under control"
+    ],
+    "commonMistakes": [
+      "Leaning hips sideways away from the band or shrugging shoulders up",
+      "Stepping too narrow/sloppy and twisting with the ribcage"
+    ],
+    "regressions": ["Tall-Kneeling Pallof Press", "Half-Kneeling Short-Hold Pallof Press"],
+    "progressions": ["Overhead Reach Pallof Press", "Split-Stance Heavy Cable Pallof Hold"],
+    "alternatives": ["Suitcase Farmer's Carry (single hand)", "Side Plank"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "8–12 slow presses per side",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-2-2 · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "ab-wheel-rollout",
+    "name": "Kneeling Ab Wheel Rollout",
+    "pattern": "Dynamic Anti-Extension Spinal Stability",
+    "equipment": "Ab Wheel (or Barbell / Stability Ball)",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["rectus-abdominis", "external-oblique", "internal-oblique"],
+    "secondaryMuscleIds": ["transversus-abdominis", "latissimus-dorsi", "serratus-anterior"],
+    "jointIds": ["spine-vertebral", "glenohumeral-joint"],
+    "generalSummary": "High-tension anti-extension core builder loading the rectus abdominis and obliques eccentrically as arms reach overhead.",
+    "cues": [
+      "Start with ribs tucked slightly toward pelvis ('posterior pelvic tilt / hollow cat') BEFORE rolling forward",
+      "Roll hips and arms forward together — do not leave hips parked back over knees",
+      "Only extend as far as you can hold a flat/slightly flexed lumbar brace, then pull back with lats and abs"
+    ],
+    "commonMistakes": [
+      "Dropping hips into a hanging lower-back sag at full extension",
+      "Pushing only arms forward while butt stays over heels"
+    ],
+    "regressions": ["Stability Ball Rollout", "Short-Range Wall-Stopped Wheel Rollout"],
+    "progressions": ["Full Floor-Length Kneeling Rollout", "Standing Ab Wheel Rollout"],
+    "alternatives": ["TRX Body Saw", "Hanging Leg / Knee Raise"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "6–12 strict reps",
+      "frequency": "2× / week",
+      "tempoOrRpe": "3-1-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "diaphragmatic-bracing",
+    "name": "360° Diaphragmatic Breath & Abdominal Brace Drill",
+    "pattern": "Intra-Abdominal Pressure Control",
+    "equipment": "Bodyweight / Optional Lifting Belt Feedback",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["diaphragm", "transversus-abdominis", "internal-oblique"],
+    "secondaryMuscleIds": ["external-oblique", "rectus-abdominis", "multifidus"],
+    "jointIds": ["spine-vertebral"],
+    "generalSummary": "Coordinates diaphragm descent with circumferential abdominal wall contraction (external/internal obliques, transversus abdominis) to create spinal stiffness before squats and deadlifts.",
+    "cues": [
+      "Rest fingers gently on sides of lower abdomen above iliac crests; inhale downward into flanks and low back rather than shrugging chest/collarbones upward",
+      "Hold ribs stacked level over pelvis and brace outward against fingers/belt 360° as if preparing for a light punch",
+      "Practice maintaining flank tension while taking small sips of air or slow exhalations"
+    ],
+    "commonMistakes": [
+      "High-chest shallow breathing that elevates collarbones/scalenes and flares front ribs",
+      "Sucking stomach inward ('hollowing') instead of bracing wide/360° under barbell loads"
+    ],
+    "regressions": ["90/90 Supine Balloon Breathing", "Seated Side-Flank Tactile Cueing"],
+    "progressions": ["Goblet Squat Paused Brace", "Heavy Belt-Assisted Barbell Squat Setup"],
+    "alternatives": ["Crook-Lying Rib-Stack Breathwork"],
+    "programming": {
+      "sets": "2–3 warm-up sets",
+      "reps": "5–8 deep 360° brace cycles",
+      "frequency": "Warm-up before heavy compound sessions",
+      "tempoOrRpe": "Submaximal warm-up drill · RPE 4–6"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "barbell-back-squat",
+    "name": "Barbell Back Squat (High-Bar / Hybrid)",
+    "pattern": "Bilateral Squat (Knee + Hip Dominant)",
+    "equipment": "Barbell + Squat Rack",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["rectus-femoris", "vastus-lateralis", "vastus-medialis", "vastus-intermedius", "gluteus-maximus", "adductor-magnus"],
+    "secondaryMuscleIds": ["erector-spinae", "rectus-abdominis", "soleus", "gluteus-medius"],
+    "jointIds": ["knee-joint", "hip-joint", "ankle-joint", "spine-vertebral"],
+    "generalSummary": "Compound lower-body pillar loading quadriceps, gluteus maximus, adductor magnus (at deep hip flexion), spinal erectors, and ankles through deep multi-joint flexion.",
+    "cues": [
+      "Screw whole foot (heel + big toe + little toe tripod) evenly into the floor before descending",
+      "Brace 360°, then unlock hips and knees smoothly together so knees track over toes",
+      "Reach full comfortable depth (hip crease at or below knee top), then drive straight up smoothly"
+    ],
+    "commonMistakes": [
+      "Knees diving steeply inward during the sticking point out of the bottom",
+      "Heels lifting forward off the floor or shooting hips up faster than the chest ('stripper squat')"
+    ],
+    "regressions": ["Goblet Squat", "Heel-Elevated Dumbbell Squat", "Box Squat"],
+    "progressions": ["Paused 2-Second Bottom Back Squat", "Tempo 3-1-0 High-Bar Squat"],
+    "alternatives": ["Hack Squat Machine", "Front Barbell Squat", "Leg Press (full depth)"],
+    "programming": {
+      "sets": "3–5 sets",
+      "reps": "5–10 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-1 · RPE 7–9"
+    },
+    "evidenceIds": ["ev-full-rom-hypertrophy"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat (Rear-Foot Elevated)",
+    "pattern": "Unilateral Squat / Lunge",
+    "equipment": "Dumbbells (or Barbell) + Bench/Roller",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["vastus-lateralis", "vastus-medialis", "rectus-femoris", "gluteus-maximus", "gluteus-medius"],
+    "secondaryMuscleIds": ["adductor-magnus", "adductor-longus", "vastus-intermedius"],
+    "jointIds": ["knee-joint", "hip-joint", "ankle-joint"],
+    "generalSummary": "Single-leg lower-body powerhouse loading the front-leg quads, glutes, and hip abductors (gluteus medius/minimus) while stretching the rear-leg rectus femoris and iliopsoas.",
+    "cues": [
+      "Pick a moderate stance where front shin can track comfortably forward without cramping the back ankle",
+      "Choose mild upright torso for greater quad focus or slight ~20° forward torso lean for deep glute stretch",
+      "Keep front knee tracking steadily over the middle toes rather than wobbling inward"
+    ],
+    "commonMistakes": [
+      "Setting the rear bench too high, jamming the lumbar back into extension",
+      "Stepping on a tightrope balance beam instead of keeping hip-width lateral spacing"
+    ],
+    "regressions": ["TRX Assisted Split Squat", "Flat-Floor Static Split Squat"],
+    "progressions": ["Deficit Front-Foot Elevated Split Squat", "Paused Heavy Dumbbell Split Squat"],
+    "alternatives": ["Walking Dumbbell Lunge", "Step-Up (slow eccentric)"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–12 reps per leg",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-1 · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "barbell-hip-thrust",
+    "name": "Barbell Hip Thrust",
+    "pattern": "Bent-Knee Horizontal Hip Extension",
+    "equipment": "Barbell + Pad + Hip-Thrust Bench",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["gluteus-maximus"],
+    "secondaryMuscleIds": ["adductor-magnus", "biceps-femoris", "vastus-lateralis"],
+    "jointIds": ["hip-joint", "spine-vertebral"],
+    "generalSummary": "Bench-supported hip extension peaking torque near full hip lockout, where gluteus maximus has huge mechanical leverage with modest knee-bent hamstring involvement.",
+    "cues": [
+      "Anchor bottom tips of shoulder blades snugly across the bench and set shins vertical at lockout",
+      "Tuck chin gently forward toward sternum and keep ribs pinned down as hips rise",
+      "Posteriorly tilt pelvis slightly at top lockout rather than cranking the lower back"
+    ],
+    "commonMistakes": [
+      "Sliding backward off the bench or hyperextending lumbar spine at top lockout",
+      "Setting feet way too far forward (turning it into hamstring cramps) or too close (quad takeover)"
+    ],
+    "regressions": ["Floor Glute Bridge", "Single-Leg Bodyweight Hip Thrust"],
+    "progressions": ["Paused 2-Second Lockout Barbell Hip Thrust", "B-Stance Single-Bias Hip Thrust"],
+    "alternatives": ["Hip Thrust Machine", "45° Glute-Bias Back Extension", "Cable Pull-Through"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-1 · RPE 8–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "romanian-deadlift",
+    "name": "Barbell or Dumbbell Romanian Deadlift (RDL)",
+    "pattern": "Hip Hinge (Long-Length Posterior Chain)",
+    "equipment": "Barbell or Dumbbells",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["biceps-femoris", "semitendinosus", "semimembranosus", "gluteus-maximus", "adductor-magnus"],
+    "secondaryMuscleIds": ["erector-spinae", "multifidus", "trapezius"],
+    "jointIds": ["hip-joint", "spine-vertebral", "knee-joint"],
+    "generalSummary": "Top-down eccentric hip hinge training hamstrings (biceps femoris, semitendinosus, semimembranosus), glutes, and adductor magnus at high muscle length.",
+    "cues": [
+      "Unlock knees slightly (~15°) and freeze that knee bend throughout the descent",
+      "Push hips straight backward toward the wall behind you while grazing weights gently down your thighs/shins",
+      "Stop the moment your hips stop moving backward (usually mid-shin) — don't reach lower by rounding the back"
+    ],
+    "commonMistakes": [
+      "Turning the movement into a squat by bending knees progressively deeper",
+      "Reaching weights way out ahead of shins or chasing floor touch with a rounded lumbar spine"
+    ],
+    "regressions": ["Dumbbell Hip Hinge Against Wall", "Kettlebell RDL"],
+    "progressions": ["Paused Mid-Shin RDL", "Deficit / Snatch-Grip RDL", "Single-Leg Supported RDL"],
+    "alternatives": ["Good Morning", "Cable Pull-Through", "45° Hip-Bias Back Extension"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "6–12 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "3-1-1 · RPE 7–9"
+    },
+    "evidenceIds": ["ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "conventional-deadlift",
+    "name": "Conventional Barbell Deadlift",
+    "pattern": "Hip Hinge (Floor Pull)",
+    "equipment": "Barbell + Standard Plates",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["gluteus-maximus", "erector-spinae", "biceps-femoris", "semitendinosus", "semimembranosus", "adductor-magnus"],
+    "secondaryMuscleIds": ["vastus-lateralis", "vastus-medialis", "trapezius", "latissimus-dorsi", "flexor-digitorum-superficialis", "multifidus"],
+    "jointIds": ["hip-joint", "knee-joint", "spine-vertebral", "ankle-joint"],
+    "generalSummary": "Full-body floor pull generating high hip, spinal, hamstring, quad drive, and forearm/upper-back isometric demand.",
+    "cues": [
+      "Stand with bar directly over midfoot (~2–3 cm ahead of shins) and grip right outside knees",
+      "Pull slack cleanly out of the barbell by engaging lats ('squeeze oranges in armpits') and bracing 360°",
+      "Push the floor straight away with legs until knees clear, then drive hips cleanly into full lockout"
+    ],
+    "commonMistakes": [
+      "Yanking abruptly off the floor with loose shoulders and rounding lower back",
+      "Rolling bar away from shins before breaking the floor or leaning aggressively backward at top lockout"
+    ],
+    "regressions": ["Trap-Bar (Hex Bar) Deadlift", "Elevated Block / Rack Pull", "Dumbbell RDL"],
+    "progressions": ["Paused 1-Inch Off-Floor Deadlift", "Deficit Deadlift"],
+    "alternatives": ["Trap-Bar Deadlift", "Sumo Deadlift (higher adductor/quad leverage)"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "3–8 reps",
+      "frequency": "1× / week (heavy) + optional light speed/technique",
+      "tempoOrRpe": "1-0-1 reset reps · RPE 7–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "leg-extension",
+    "name": "Seated Leg Extension Machine",
+    "pattern": "Isolated Knee Extension",
+    "equipment": "Leg Extension Machine",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["rectus-femoris", "vastus-lateralis", "vastus-medialis", "vastus-intermedius"],
+    "secondaryMuscleIds": [],
+    "jointIds": ["knee-joint"],
+    "generalSummary": "Single-joint machine uniquely training all four quadriceps heads — especially the biarticular rectus femoris, which gets shorted/under-loaded in multi-joint squats because the hip flexes simultaneously.",
+    "cues": [
+      "Align knee joint axis directly with the machine's pivot cam and set shin pad comfortably above ankles",
+      "Slightly reclined backrest opens the hip slightly to give rectus femoris extra stretch",
+      "Drive smoothly up to full comfortable extension and lower controlled back to deep knee bend"
+    ],
+    "commonMistakes": [
+      "Lifting hips off the seat or swinging torso forward/backward to throw weight",
+      "Cutting the stretched bottom 30° short"
+    ],
+    "regressions": ["Short-Arc Quad Extension (rehab range)", "Terminal Knee Extension (band)"],
+    "progressions": ["Single-Leg Extension", "Lengthened Partial Superset / Drop Set"],
+    "alternatives": ["Sissy Squat (bodyweight/assisted)", "Reverse Nordic Curl"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "10–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 8–9"
+    },
+    "evidenceIds": ["ev-full-rom-hypertrophy", "ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "seated-leg-curl",
+    "name": "Seated Leg Curl Machine",
+    "pattern": "Hip-Flexed Knee Flexion",
+    "equipment": "Seated Leg Curl Machine",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["biceps-femoris", "semitendinosus", "semimembranosus"],
+    "secondaryMuscleIds": ["gastrocnemius", "sartorius", "gracilis", "popliteus"],
+    "jointIds": ["knee-joint"],
+    "generalSummary": "Flexing the hip while curling places the biarticular hamstrings (long head biceps femoris, semitendinosus, semimembranosus) at a much greater stretch than prone lying curls.",
+    "cues": [
+      "Lock thigh pad snugly just above the knees and align knee joint axis with machine cam",
+      "Keep hips seated deep against the backrest and toes dorsiflexed or neutral",
+      "Curl heels all the way under the seat and control a smooth 2–3 second ascent back to straight knees"
+    ],
+    "commonMistakes": [
+      "Leaning far backward or lifting knees off the thigh pad to shorten the stretch",
+      "Slamming weights at the bottom or cutting off the last 20° of extension"
+    ],
+    "regressions": ["Supine Swiss-Ball Hamstring Curl", "Light Lying Leg Curl"],
+    "progressions": ["Single-Leg Seated Curl", "Nordic Hamstring Eccentric"],
+    "alternatives": ["Prone Lying Leg Curl", "Standing Single-Leg Curl Machine"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 8–9"
+    },
+    "evidenceIds": ["ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "copenhagen-adductor-plank",
+    "name": "Copenhagen Adductor Plank (Short or Long Lever)",
+    "pattern": "Hip Adduction Isometric / Dynamic",
+    "equipment": "Flat Bench + Mat",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["adductor-longus", "adductor-magnus", "adductor-brevis", "gracilis"],
+    "secondaryMuscleIds": ["pectineus", "external-oblique", "internal-oblique"],
+    "jointIds": ["hip-joint", "spine-vertebral"],
+    "generalSummary": "Proven groin/adductor strength builder training the medial thigh adductors (longus, brevis, magnus, gracilis, pectineus) in closed-chain pelvic stabilization.",
+    "cues": [
+      "Start in a side forearm plank with the top knee/shin (easier) or top ankle (harder) braced atop a low bench",
+      "Lift hips into a straight side plank line, squeezing the bottom leg smoothly up to kiss the bench underside",
+      "Keep hips stacked vertically without rotating chest toward the floor"
+    ],
+    "commonMistakes": [
+      "Using the straight-ankle long lever prematurely and irritating the medial knee/groin",
+      "Dropping hips down and sagging the side torso"
+    ],
+    "regressions": ["Bent-Knee Short-Lever Copenhagen Hold (10–20s)", "Supine Ball-Squeeze Bridge"],
+    "progressions": ["Long-Lever Straight-Leg Copenhagen Reps (slow hip dip + raise)"],
+    "alternatives": ["Seated Hip Adduction Machine", "Cable Standing Hip Adduction"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "6–10 slow reps or 15–30s holds / side",
+      "frequency": "2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "clamshell-band-walk",
+    "name": "Side Plank Clamshell & Lateral Mini-Band Walk",
+    "pattern": "Hip Abduction & External Rotation",
+    "equipment": "Mini Resistance Band",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["gluteus-medius", "gluteus-minimus", "piriformis"],
+    "secondaryMuscleIds": ["tensor-fasciae-latae", "gluteus-maximus"],
+    "jointIds": ["hip-joint"],
+    "generalSummary": "Targets hip abductors and deep lateral rotators (gluteus medius, minimus, piriformis) to stabilize single-leg pelvic alignment while keeping TFL takeover in check.",
+    "cues": [
+      "Stack hips vertically — don't roll pelvis backward to fake extra knee opening",
+      "During mini-band lateral walks, maintain mild hip hinge with toes facing straight ahead (avoids TFL dominance)",
+      "Push through the stance heel while stepping cleanly without dragging feet together"
+    ],
+    "commonMistakes": [
+      "Turning toes far outward during walks (shifts load toward TFL instead of posterior gluteus medius)",
+      "Twisting the lower back backward on every clamshell"
+    ],
+    "regressions": ["Unbanded Side-Lying Clamshell", "Standing Wall Single-Leg Pelvic Drop Drill"],
+    "progressions": ["Side-Plank Hip Abduction Lift", "Weighted Cable Hip Abduction"],
+    "alternatives": ["Hip Abduction Machine (upright torso)", "Single-Leg Step-Down Control"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "12–20 reps / side",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "standing-calf-raise",
+    "name": "Standing Straight-Knee Calf Raise",
+    "pattern": "Straight-Knee Ankle Plantarflexion",
+    "equipment": "Standing Calf Machine / Smith Machine + Step",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["gastrocnemius", "soleus", "plantaris"],
+    "secondaryMuscleIds": ["tibialis-posterior", "fibularis-longus", "fibularis-brevis"],
+    "jointIds": ["ankle-joint", "knee-joint"],
+    "generalSummary": "Straight knee places maximum tension and bottom-range stretch across the two-joint gastrocnemius alongside the soleus and Achilles tendon.",
+    "cues": [
+      "Place ball of foot/toes squarely across step edge with knees nearly locked (just unlocked, never bending on reps)",
+      "Lower slowly for 2–3 seconds into a deep heel-drop stretch and pause 1–2 seconds at the bottom",
+      "Drive strongly through the big-toe ball of foot rather than rolling ankles outward"
+    ],
+    "commonMistakes": [
+      "Bouncing quickly out of the bottom using Achilles elastic rebound",
+      "Sinking knees into flexion as the set gets hard"
+    ],
+    "regressions": ["Bilateral Bodyweight Floor/Step Calf Raise", "Leg-Press Straight-Knee Calf Press"],
+    "progressions": ["Single-Leg Standing Dumbbell Calf Raise (bottom-paused)", "Heavy Machine Standing Calf Raise"],
+    "alternatives": ["Straight-Knee Leg Press Calf Raise", "Donkey Calf Raise"],
+    "programming": {
+      "sets": "3–5 sets",
+      "reps": "8–15 reps",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-2-1-1 · RPE 8–9"
+    },
+    "evidenceIds": ["ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "seated-calf-raise",
+    "name": "Seated Bent-Knee Calf Raise",
+    "pattern": "Bent-Knee Ankle Plantarflexion",
+    "equipment": "Seated Calf Machine (or Dumbbell on Knee + Block)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["soleus"],
+    "secondaryMuscleIds": ["tibialis-posterior", "fibularis-longus", "fibularis-brevis"],
+    "jointIds": ["ankle-joint"],
+    "generalSummary": "Bending the knee ~90° shortens the gastrocnemius slack, shifting plantarflexion work onto the deep, slow-twitch-rich soleus and deep calf stabilizers.",
+    "cues": [
+      "Pad resting securely just behind the kneecap with knees bent 90° and balls of feet on edge",
+      "Control a deep heel drop into full ankle dorsiflexion with a 1–2 second bottom pause",
+      "Press cleanly up over the big and second toes without rolling sideways"
+    ],
+    "commonMistakes": [
+      "Bouncing briskly without pausing in the stretched position",
+      "Rolling onto outer pinky-toe edges (weakening eversion/big-toe push)"
+    ],
+    "regressions": ["Seated Single Dumbbell-on-Knee Raise"],
+    "progressions": ["Heavy Seated Calf Machine (2s pause + stretched partials after failure)"],
+    "alternatives": ["Bent-Knee Isometric Wall Sit Heel Raise", "Tibialis Posterior Band Inversion/Plantarflexion"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "12–20 reps",
+      "frequency": "2× / week",
+      "tempoOrRpe": "2-2-1 · RPE 8–9"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "tibialis-raise",
+    "name": "Wall-Supported or Bar Tibialis Raise",
+    "pattern": "Ankle Dorsiflexion",
+    "equipment": "Bodyweight + Wall (or Tib Bar)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["tibialis-anterior"],
+    "secondaryMuscleIds": [],
+    "jointIds": ["ankle-joint"],
+    "generalSummary": "Direct ankle dorsiflexion drill targeting the shin muscle (tibialis anterior) to decelerate foot strike in running and support ankle mobility for squats.",
+    "cues": [
+      "Lean upper back gently against a wall with straight knees and feet 30–60 cm ahead of the wall",
+      "Pull toes and midfoot straight up toward your shins as high as possible, pause 1 second",
+      "Lower slowly toward the floor without slapping soles down"
+    ],
+    "commonMistakes": [
+      "Bending knees during reps instead of moving strictly at the ankles",
+      "Stepping so close to the wall that there is no resistance at top dorsiflexion"
+    ],
+    "regressions": ["Close-Foot Easy Wall Tib Raise", "Seated Band Ankle Dorsiflexion"],
+    "progressions": ["Single-Leg Wall Tib Raise", "Loaded Tibia Bar Dorsiflexion"],
+    "alternatives": ["Cable Strap Ankle Dorsiflexion"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "15–25 reps",
+      "frequency": "2× / week",
+      "tempoOrRpe": "2-1-2 · RPE 7–9"
     },
     "evidenceIds": [],
     "reviewStatus": "ai-checked"
