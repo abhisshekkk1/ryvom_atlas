@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import musclesJson from '../data/muscles.json';
+import jointsJson from '../data/joints.json';
 import manifestJson from '../../public/models/manifest.json';
 import {
   buildPatternIndex,
@@ -97,6 +98,19 @@ describe('structureLookup', () => {
         hits.length,
         `Collision on mesh "${node.nodeName}": matched by ${hits.map((h) => h.record.id).join(', ')}`
       ).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it('maps every major joint record cleanly to joint/ligament meshes in manifest.json', () => {
+    const joints = jointsJson as unknown as JointRecord[];
+    const manifest = manifestJson as unknown as ModelManifest;
+    const selectable = manifest.nodes.filter((n) => n.layer !== 'attachments');
+    const indexed = buildPatternIndex(joints);
+
+    expect(joints).toHaveLength(7);
+    for (const { record, regexes } of indexed) {
+      const matched = selectable.filter((n) => regexes.some((rx) => rx.test(n.nodeName)));
+      expect(matched.length, `Expected >= 1 joint/ligament mesh for ${record.id}`).toBeGreaterThan(0);
     }
   });
 });

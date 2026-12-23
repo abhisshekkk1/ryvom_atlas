@@ -7,9 +7,9 @@
     "classification": "Multiaxial diarthrosis (3 degrees of freedom)",
     "region": "shoulders",
     "anchor": [0.163, 1.379, -0.028],
-    "bones": ["Scapula (glenoid cavity)", "Humerus (humeral head)"],
+    "bones": ["Scapula (glenoid cavity)", "Humerus (humeral head)", "Companion AC & SC girdle articulations"],
     "keyLigaments": [
-      "Glenoid labrum",
+      "Glenoid labrum (fibrocartilage socket rim)",
       "Superior, middle, and inferior glenohumeral ligaments",
       "Coracohumeral ligament",
       "Transverse humeral ligament"
@@ -22,11 +22,11 @@
       "subacromial bursa",
       "subdeltoid bursa"
     ],
-    "generalSummary": "The body's most mobile joint, connecting the upper arm bone (humerus) to the shallow socket (glenoid) of the shoulder blade. Because it sacrifices bony depth for huge range of motion, it relies heavily on the rotator cuff, labrum, and chest/back muscles for stability.",
+    "generalSummary": "The body's most mobile joint, pairing a large spherical humeral head against a shallow glenoid socket roughly one-third its size. Mobility relies on loose capsular ligaments and dynamic 'living ligaments' — the four rotator cuff muscles — coordinated with scapular gliding.",
     "rangeOfMotion": [
       { "movement": "Flexion", "degrees": "0–180°" },
       { "movement": "Extension", "degrees": "0–60°" },
-      { "movement": "Abduction", "degrees": "0–180°" },
+      { "movement": "Abduction (combined GH + scapulothoracic)", "degrees": "0–180°" },
       { "movement": "Horizontal Adduction", "degrees": "0–130°" },
       { "movement": "Internal Rotation", "degrees": "0–70°" },
       { "movement": "External Rotation", "degrees": "0–90°" }
@@ -37,7 +37,7 @@
         "plane": "Transverse / Sagittal",
         "primaryMuscles": [
           { "name": "Pectoralis major", "structureId": "pectoralis-major" },
-          { "name": "Deltoid (anterior/clavicular fibers)", "structureId": "deltoid" }
+          { "name": "Deltoid (clavicular/anterior fibers)", "structureId": "deltoid" }
         ],
         "secondaryMuscles": ["Coracobrachialis", "Biceps brachii (short head)"]
       },
@@ -47,16 +47,18 @@
         "primaryMuscles": [
           { "name": "Deltoid", "structureId": "deltoid" },
           { "name": "Supraspinatus", "structureId": "supraspinatus" },
-          { "name": "Infraspinatus", "structureId": "infraspinatus" }
+          { "name": "Infraspinatus", "structureId": "infraspinatus" },
+          { "name": "Teres minor", "structureId": "teres-minor" }
         ],
-        "secondaryMuscles": ["Teres minor", "Upper trapezius", "Serratus anterior"]
+        "secondaryMuscles": ["Upper & lower trapezius", "Serratus anterior"]
       },
       {
-        "name": "Extension & Adduction",
+        "name": "Extension, Adduction & Internal Rotation",
         "plane": "Sagittal / Coronal",
         "primaryMuscles": [
           { "name": "Latissimus dorsi", "structureId": "latissimus-dorsi" },
-          { "name": "Teres major", "structureId": "teres-major" }
+          { "name": "Teres major", "structureId": "teres-major" },
+          { "name": "Subscapularis", "structureId": "subscapularis" }
         ],
         "secondaryMuscles": ["Posterior deltoid", "Triceps brachii (long head)", "Pectoralis major (sternocostal)"]
       },
@@ -76,33 +78,44 @@
         "liftName": "Barbell Bench Press",
         "exerciseId": "barbell-bench-press",
         "jointPositionCues": [
-          "Keep shoulder blades tucked slightly down and back on the bench to center the humeral head in the glenoid",
-          "Tuck upper arms ~45–60° from the torso at chest touch rather than flaring to 90°",
-          "Stack wrists directly above elbows throughout the press"
+          "Set shoulder blades slightly depressed and retracted into the bench to center the humeral head inside the glenoid",
+          "Tuck upper arms ~45–60° from torso at chest touch rather than flaring to 90°",
+          "Keep forearms vertical from bottom sternum touch through top lockout"
         ],
         "commonFaults": [
-          "90° elbow flare increasing anterior capsule stress",
-          "Allowing shoulders to roll forward (protract) off the bench at lockout or touch"
+          "90° flared elbows crowding anterior capsule and subacromial space",
+          "Letting shoulders dump forward into anterior glide at touch or uneven lockout"
         ]
       },
       {
-        "liftName": "Overhead Barbell Press",
+        "liftName": "Standing Overhead Barbell Press",
         "exerciseId": "overhead-barbell-press",
         "jointPositionCues": [
-          "Start with elbows slightly ahead of the bar in the scapular plane (~30° forward of coronal)",
-          "Press up in a close vertical path and push the torso/head slightly forward once the bar clears the forehead",
-          "Allow scapulae to rotate smoothly upward at the top rather than jamming shoulders straight forward"
+          "Start with elbows slightly ahead of the bar in the ~30° scapular plane (gentler on supraspinatus and capsule than pure wide coronal flaring)",
+          "Drive torso slightly forward beneath the bar as it clears the forehead so weight stacks cleanly over glenoid and midfoot",
+          "Allow upward scapular rotation and gentle shrug reach at top lockout"
         ],
         "commonFaults": [
-          "Hyperextending the lumbar spine to fake overhead shoulder flexion range",
-          "Flaring elbows wide behind the coronal plane under heavy load"
+          "Leaning far backward into lumbar arch because shoulder flexion or thoracic extension is restricted",
+          "Pulling elbows behind the frontal line under heavy weight"
+        ]
+      },
+      {
+        "liftName": "Pull-Up / Chin-Up",
+        "exerciseId": "pull-up",
+        "jointPositionCues": [
+          "Initiate each rep from overhead dead-hang by drawing shoulder blades cleanly downward away from the ears before elbows pull up",
+          "Stop chest just below bar height while keeping humeral heads centered back rather than pitching shoulders forward"
+        ],
+        "commonFaults": [
+          "Hunching shoulders forward at the top to touch chin over bar (anterior humeral translation)"
         ]
       }
     ],
     "clinicalNotes": [
-      "The glenoid fossa covers only ~25–30% of the humeral head surface; the fibrocartilaginous glenoid labrum deepens the socket.",
-      "Anterior instability/dislocation typically stresses the anteroinferior glenohumeral ligament and labrum (Bankart lesion) in abducted, externally rotated positions.",
-      "Healthy overhead motion requires coordinated scapulothoracic upward rotation via serratus anterior and trapezius."
+      "The shallow glenoid fossa (~one-third humeral head area) is deepened by the fibrocartilage glenoid labrum and surrounded by a loose articular capsule with a dependent inferior axillary pouch.",
+      "Subacromial and subdeltoid bursae reduce tendon friction beneath the coracoacromial arch; rotator cuff tendons fuse into anterior/superior/posterior capsular walls while inferior dislocations occur most often in full abduction.",
+      "Inflammation after trauma or surgery can scar the loose capsule folds, causing adhesive capsulitis ('frozen shoulder')."
     ],
     "relatedEvidenceIds": ["ev-bench-vs-fly", "ev-full-rom-hypertrophy"],
     "reviewStatus": "ai-checked",
@@ -114,7 +127,7 @@
         "accessed": "2026-12-23"
       },
       {
-        "title": "Shoulder joint — Anatomy & ligaments",
+        "title": "Shoulder joint — Anatomy, ligaments & clinical significance",
         "publisher": "Wikipedia (citing Gray's Anatomy)",
         "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
         "accessed": "2026-12-23"
@@ -125,28 +138,31 @@
     "id": "elbow-joint",
     "name": "Elbow Joint (Humeroulnar & Humeroradial)",
     "latinName": "Articulatio cubiti",
-    "jointType": "Synovial hinge joint (with pivot radioulnar articulation)",
-    "classification": "Uniaxial diarthrosis (flexion/extension) + proximal radioulnar pivot",
+    "jointType": "Uniaxial synovial hinge + proximal radioulnar pivot within one capsule",
+    "classification": "Composite synovial diarthrosis (flexion/extension + pronation/supination)",
     "region": "arms",
     "anchor": [0.220, 1.107, -0.037],
-    "bones": ["Humerus (trochlea & capitulum)", "Ulna (trochlear notch)", "Radius (radial head)"],
+    "bones": ["Humerus (trochlea & capitulum)", "Ulna (trochlear & radial notches)", "Radius (radial head)"],
     "keyLigaments": [
-      "Ulnar (medial) collateral ligament",
+      "Ulnar (medial) collateral ligament (anterior bundle strongest)",
       "Radial (lateral) collateral ligament",
-      "Annular ligament of radius"
+      "Annular ligament of radius (encircles radial head)",
+      "Quadrate ligament & oblique cord"
     ],
     "meshPatterns": [
       "articular capsule of elbow joint",
       "annular ligament of radius",
-      "ulnar collateral ligament\\.",
-      "radial collateral ligament\\."
+      "^Ulnar collateral ligament\\.",
+      "^Radial collateral ligament\\.",
+      "quadrate ligament",
+      "oblique cord"
     ],
-    "generalSummary": "Connects the upper arm bone to both forearm bones, working like a hinged door for bending and straightening plus a pivot ring that lets the forearm turn palm-up or palm-down.",
+    "generalSummary": "Houses three joints inside one capsule: the bony trochlea-ulna hinge for bending/straightening and the ringed radial head pivot that flips your forearm palm-up or palm-down.",
     "rangeOfMotion": [
-      { "movement": "Flexion", "degrees": "0–145°" },
-      { "movement": "Extension", "degrees": "0° (to −5°)" },
-      { "movement": "Pronation (proximal radioulnar)", "degrees": "0–80°" },
-      { "movement": "Supination (proximal radioulnar)", "degrees": "0–85°" }
+      { "movement": "Flexion", "degrees": "0–145° (up to ~150°)" },
+      { "movement": "Extension", "degrees": "0° (to −5° slight carry hyperextension)" },
+      { "movement": "Pronation (radioulnar)", "degrees": "0–80°" },
+      { "movement": "Supination (radioulnar)", "degrees": "0–85°" }
     ],
     "movements": [
       {
@@ -166,24 +182,57 @@
           { "name": "Triceps brachii", "structureId": "triceps-brachii" }
         ],
         "secondaryMuscles": ["Anconeus"]
+      },
+      {
+        "name": "Forearm Supination & Pronation (Proximal Radioulnar)",
+        "plane": "Transverse (longitudinal forearm axis)",
+        "primaryMuscles": [
+          { "name": "Supinator", "structureId": "supinator" },
+          { "name": "Biceps brachii", "structureId": "biceps-brachii" },
+          { "name": "Pronator teres", "structureId": "pronator-teres" }
+        ],
+        "secondaryMuscles": ["Brachioradialis"]
       }
     ],
     "liftForm": [
       {
-        "liftName": "Barbell Biceps Curl",
+        "liftName": "Standing Barbell / EZ-Bar Biceps Curl",
         "exerciseId": "barbell-biceps-curl",
         "jointPositionCues": [
-          "Keep upper arms pinned softly alongside the ribcage rather than swinging elbows forward early",
-          "Extend cleanly toward near-full straightening without snapping the elbow joint"
+          "Choose a natural slight supinated/EZ-bar grip matching your natural carrying angle so elbows don't pinch inward",
+          "Allow controlled lowering nearly to straight elbows without crashing violently into olecranon hyperextension"
         ],
         "commonFaults": [
-          "Heaving the torso backward and driving elbows far forward to initiate the curl"
+          "Forcing palms totally flat/wide on straight bars despite stiff wrist supination or pronounced valgus carrying angle",
+          "Swinging elbows far forward early in the rep"
+        ]
+      },
+      {
+        "liftName": "Overhead Cable / Dumbbell Triceps Extension",
+        "exerciseId": "overhead-triceps-extension",
+        "jointPositionCues": [
+          "Fold forearms calmly as deep toward the shoulders as pain-free elbow flexion allows before extending overhead",
+          "Keep elbows comfortably aligned ahead of the ears rather than flaring sharply out sideways"
+        ],
+        "commonFaults": [
+          "Sudden jerky bounce at extreme bottom elbow bend stressing the distal triceps tendon"
+        ]
+      },
+      {
+        "liftName": "Pull-Up / Chin-Up",
+        "exerciseId": "pull-up",
+        "jointPositionCues": [
+          "Prefer rotating rings or shoulder-width neutral grips if inner/outer elbow tendons feel strained on fixed pronated/supinated straight bars"
+        ],
+        "commonFaults": [
+          "Tightly gripping a fixed bar while twisting wrists/forearms awkwardly on every rep"
         ]
       }
     ],
     "clinicalNotes": [
-      "Lateral epicondylalgia ('tennis elbow') and medial epicondylalgia ('golfer's elbow') reflect overload of the common extensor and common flexor origins.",
-      "Deep elbow joint details and collateral ligament mechanics will be expanded in Phase 4."
+      "The capsule is thin anteriorly and posteriorly for motion, but thickens laterally/medially into strong collateral ligaments preventing valgus/varus opening and hyperextension.",
+      "The anterior bundle of the ulnar (medial) collateral ligament resists violent valgus torque in overhead throwing; tears may undergo Tommy John UCL reconstruction (often using palmaris longus graft).",
+      "Common flexor (medial epicondyle) and ECRB/common extensor (lateral epicondyle) tendon overload manifest as golfer's elbow and tennis elbow."
     ],
     "relatedEvidenceIds": [],
     "reviewStatus": "ai-checked",
@@ -195,7 +244,7 @@
         "accessed": "2026-12-23"
       },
       {
-        "title": "Elbow",
+        "title": "Elbow — Structure, function & clinical significance",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Elbow",
         "accessed": "2026-12-23"
@@ -210,23 +259,29 @@
     "classification": "Biaxial diarthrosis (flexion/extension & radial/ulnar deviation)",
     "region": "forearms",
     "anchor": [0.266, 0.852, 0.021],
-    "bones": ["Radius (distal articular surface)", "Scaphoid", "Lunate", "Triquetrum"],
+    "bones": ["Radius (distal facet)", "Articular disc (TFCC)", "Scaphoid", "Lunate", "Triquetrum"],
     "keyLigaments": [
-      "Dorsal radiocarpal ligament",
-      "Palmar radiocarpal ligaments",
-      "Radial collateral ligament of wrist",
-      "Ulnar collateral ligament of wrist"
+      "Dorsal & palmar radiocarpal ligaments",
+      "Radial & ulnar collateral ligaments of wrist",
+      "Articular disc of distal radioulnar joint (TFCC)",
+      "Scapholunate interosseous ligament"
     ],
     "meshPatterns": [
       "radiocarpal",
-      "collateral ligament of wrist"
+      "collateral ligament of wrist",
+      "articular disc of distal radio-ulnar",
+      "radio-ulnar ligament",
+      "scapholunate",
+      "ulnocapitate",
+      "ulnolunate",
+      "ulnotriquetral"
     ],
-    "generalSummary": "Connects the forearm radius and fibrocartilage disc to the proximal row of wrist bones, allowing the hand to bend forward, bend back, and tilt side to side while transferring pressing loads.",
+    "generalSummary": "Connects the forearm radius and fibrocartilage cushion to the proximal carpal row (scaphoid, lunate, triquetrum), transmitting every pressing and gripping force cleanly between hand and forearm.",
     "rangeOfMotion": [
-      { "movement": "Flexion", "degrees": "0–80°" },
-      { "movement": "Extension", "degrees": "0–70°" },
-      { "movement": "Radial Deviation", "degrees": "0–20°" },
-      { "movement": "Ulnar Deviation", "degrees": "0–30°" }
+      { "movement": "Flexion (palmar flexion)", "degrees": "0–80°" },
+      { "movement": "Extension (dorsiflexion)", "degrees": "0–70°" },
+      { "movement": "Radial Deviation (abduction)", "degrees": "0–20°" },
+      { "movement": "Ulnar Deviation (adduction)", "degrees": "0–30°" }
     ],
     "movements": [
       {
@@ -255,27 +310,50 @@
         "liftName": "Barbell Bench Press",
         "exerciseId": "barbell-bench-press",
         "jointPositionCues": [
-          "Seat the bar low across the heel of the palm over the radius/ulna rather than letting knuckles bend far backward"
+          "Set the bar low across the heel of the palm ('bulldog grip') directly over the radius/ulna shaft rather than back in the finger webs",
+          "Keep knuckles stacked nearly straight toward the ceiling so torque stays minimal"
         ],
         "commonFaults": [
-          "Excessive wrist extension creating painful dorsal impingement during heavy presses"
+          "Allowing heavy barbells to cock wrists backward past ~45° extension ('cocked-back wrist')"
+        ]
+      },
+      {
+        "liftName": "Standing Overhead Barbell Press",
+        "exerciseId": "overhead-barbell-press",
+        "jointPositionCues": [
+          "Rest bar directly over the forearm bone heel of palm rather than floating backward over bent-back fingers"
+        ],
+        "commonFaults": [
+          "Bending wrists sharply backward off forearm line during heavy presses or front squats without adequate wrist/lat mobility"
+        ]
+      },
+      {
+        "liftName": "Push-Up (Full Scapular Motion)",
+        "exerciseId": "push-up",
+        "jointPositionCues": [
+          "Turn fingers slightly out and claw fingers gently into floor (or use parallettes/dumbbells if ~70–80° wrist extension hurts)"
+        ],
+        "commonFaults": [
+          "Dropping all weight heavily on the heel of an unconditioned wrist at 90° extension"
         ]
       }
     ],
     "clinicalNotes": [
-      "The ulna does not directly articulate with the carpals at the radiocarpal joint; a triangular fibrocartilage complex (TFCC) cushions the ulnar wrist."
+      "Because the distal ulna is separated from the triquetrum/lunate by the triangular fibrocartilage complex (TFCC), compressive loads transfer ~80% through the distal radius and ~20% through the TFCC/ulna.",
+      "Tearing of the scapholunate interosseous ligament disrupts proximal carpal row mechanics and leads to dorsal intercalated segment instability (DISI).",
+      "Median nerve compression under the flexor retinaculum causes carpal tunnel syndrome (often tested via sustained wrist flexion — Phalen maneuver)."
     ],
     "relatedEvidenceIds": [],
     "reviewStatus": "ai-checked",
     "sources": [
       {
-        "title": "Anatomy and Physiology 2e — 9.1 & 9.5 Synovial Joints and Movements",
+        "title": "Anatomy and Physiology 2e — 9.5 Types of Body Movements",
         "publisher": "OpenStax (Rice University)",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements",
         "accessed": "2026-12-23"
       },
       {
-        "title": "Wrist",
+        "title": "Wrist — Anatomy, ligaments & clinical significance",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Wrist",
         "accessed": "2026-12-23"
@@ -286,30 +364,34 @@
     "id": "spine-vertebral",
     "name": "Vertebral Column (Spinal Segments)",
     "latinName": "Columna vertebralis",
-    "jointType": "Cartilaginous symphyses (discs) & plane synovial facet (zygapophyseal) joints",
-    "classification": "Composite multi-segmental column (flexion, extension, lateral flexion, axial rotation)",
+    "jointType": "Cartilaginous symphyses (intervertebral discs) & plane synovial zygapophyseal (facet) joints",
+    "classification": "Multi-segmental mobile column + specialized atlanto-occipital/atlantoaxial head joints",
     "region": "spine-thorax",
     "anchor": [0.000, 1.030, -0.005],
-    "bones": ["Cervical (C1–C7)", "Thoracic (T1–T12)", "Lumbar (L1–L5)", "Sacrum"],
+    "bones": ["Cervical (C1–C7)", "Thoracic (T1–T12)", "Lumbar (L1–L5)", "Sacrum (S1–S5 fused)"],
     "keyLigaments": [
       "Intervertebral discs (annulus fibrosus & nucleus pulposus)",
-      "Anterior longitudinal ligament",
-      "Posterior longitudinal ligament",
+      "Anterior & posterior longitudinal ligaments",
       "Ligamenta flava",
-      "Supraspinous & interspinous ligaments"
+      "Interspinous, supraspinous & nuchal ligaments"
     ],
     "meshPatterns": [
       "intervertebral disc",
+      "nucleus pulposus",
       "anterior longitudinal ligament",
       "posterior longitudinal ligament",
-      "ligamentum flavum"
+      "ligamenta flava",
+      "interspinous ligaments",
+      "supraspinous ligament",
+      "intertransverse ligaments",
+      "nuchal ligament"
     ],
-    "generalSummary": "The stacked column of vertebrae cushioned by fibrocartilage discs and guided by small facet joints. Core muscles stiffen the lumbar segments to transmit force safely from the hips during heavy lifts.",
+    "generalSummary": "Twenty-four articulating vertebrae cushioned by shock-absorbing discs and steered by paired rear facet joints. Cervical facets allow broad multi-directional motion, thoracic facets allow rotation while ribs brace stiffness, and lumbar facets favor bending forward/back while resisting twisting.",
     "rangeOfMotion": [
-      { "movement": "Lumbar/Thoracic Flexion", "degrees": "0–80° combined" },
-      { "movement": "Lumbar/Thoracic Extension", "degrees": "0–30° combined" },
-      { "movement": "Lateral Flexion", "degrees": "0–35° per side" },
-      { "movement": "Cervical/Thoracic Rotation", "degrees": "0–45° per side" }
+      { "movement": "Combined Trunk Flexion", "degrees": "0–80°" },
+      { "movement": "Combined Trunk Extension", "degrees": "0–30°" },
+      { "movement": "Lateral Flexion (Side-Bend)", "degrees": "0–35° per side" },
+      { "movement": "Cervical + Thoracic Axial Rotation", "degrees": "0–75° combined / side (lumbar facets largely block twist)" }
     ],
     "movements": [
       {
@@ -322,44 +404,79 @@
         "secondaryMuscles": ["Quadratus lumborum"]
       },
       {
-        "name": "Spinal Flexion, Rotation & 360° Bracing",
-        "plane": "Sagittal / Transverse",
+        "name": "Anterior/Lateral Bracing, Flexion & Rotation",
+        "plane": "Sagittal / Frontal / Transverse",
         "primaryMuscles": [
           { "name": "Rectus abdominis", "structureId": "rectus-abdominis" },
-          { "name": "External oblique", "structureId": "external-oblique" },
-          { "name": "Internal oblique", "structureId": "internal-oblique" },
+          { "name": "External abdominal oblique", "structureId": "external-oblique" },
+          { "name": "Internal abdominal oblique", "structureId": "internal-oblique" },
           { "name": "Transversus abdominis", "structureId": "transversus-abdominis" }
         ],
-        "secondaryMuscles": ["Diaphragm"]
+        "secondaryMuscles": ["Thoracic Diaphragm"]
+      },
+      {
+        "name": "Cervical Head/Neck Motion & Alignment",
+        "plane": "Multiplanar",
+        "primaryMuscles": [
+          { "name": "Sternocleidomastoid", "structureId": "sternocleidomastoid" },
+          { "name": "Scalenes", "structureId": "scalenes" },
+          { "name": "Splenius capitis", "structureId": "splenius-capitis" }
+        ],
+        "secondaryMuscles": ["Trapezius (upper)", "Levator scapulae"]
       }
     ],
     "liftForm": [
       {
-        "liftName": "Conventional Deadlift",
+        "liftName": "Conventional Barbell Deadlift",
         "exerciseId": "conventional-deadlift",
         "jointPositionCues": [
-          "Take a 360° diaphragmatic breath and brace the abdominal wall before breaking the floor",
-          "Maintain consistent lumbar curvature from setup past the knee"
+          "Stack ribcage squarely over pelvis and expand a 360° diaphragmatic breath into the abdominal wall before breaking the floor",
+          "Maintain consistent, rigid spinal curvature from bar break past knee clear — hips and knees share motion rather than letting lumbar segments flex dynamically mid-lift"
         ],
         "commonFaults": [
-          "Sudden lumbar rounding under heavy load before hips engage"
+          "Abrupt lumbar rounding while jerking bar slack aggressively off the floor",
+          "Over-leaning backwards into lumbar facet impingement after hip lockout"
+        ]
+      },
+      {
+        "liftName": "Barbell Back Squat",
+        "exerciseId": "barbell-back-squat",
+        "jointPositionCues": [
+          "Re-brace 360° between every rep while standing tall; brace abdominal belt circumference rather than hollowing the belly",
+          "Stop squat depth right before excessive posterior pelvic tuck ('butt wink') starts rounding lower lumbar segments under heavy bar load"
+        ],
+        "commonFaults": [
+          "Losing core brace into deep lumbar flexion at the bottom bounce",
+          "Cranking the lower back into exaggerated lordosis while staring steeply upward"
+        ]
+      },
+      {
+        "liftName": "Romanian Deadlift (RDL)",
+        "exerciseId": "romanian-deadlift",
+        "jointPositionCues": [
+          "Lock spinal curvature neutrally and move strictly via the hip sockets — the instant pelvis stops tilting backward, reverse upward"
+        ],
+        "commonFaults": [
+          "Chasing floor plate touch with rounded thoracic/lumbar spine once hamstring flexibility is reached"
         ]
       }
     ],
     "clinicalNotes": [
-      "The nucleus pulposus hydrates via osmotic imbibition and distributes axial compressive stress across the annulus fibrosus and vertebral endplates."
+      "OpenStax 9.6 notes: cervical facets slant nearly horizontal for broad multiplanar motion; thoracic overlapping spinous processes & ribs restrict flexion/extension; lumbar facets resist axial twisting.",
+      "Tearing of outer annulus fibrosus layers allows central gel-like nucleus pulposus protrusion (disc herniation), most commonly posterolaterally where posterior longitudinal ligament narrows, irritating exiting lumbar nerve roots.",
+      "360° co-activation of diaphragm, obliques, transversus abdominis, and multifidus creates pressurized trunk stiffness supporting loaded lifts."
     ],
     "relatedEvidenceIds": [],
     "reviewStatus": "ai-checked",
     "sources": [
       {
-        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column & 9.6 Synovial Joints",
         "publisher": "OpenStax (Rice University)",
-        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
         "accessed": "2026-12-23"
       },
       {
-        "title": "Vertebral column",
+        "title": "Vertebral column — Clinical significance",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Vertebral_column",
         "accessed": "2026-12-23"
@@ -371,16 +488,16 @@
     "name": "Hip Joint (Coxofemoral)",
     "latinName": "Articulatio coxae",
     "jointType": "Ball-and-socket synovial joint",
-    "classification": "Multiaxial diarthrosis (high congruence & weight-bearing stability)",
+    "classification": "Multiaxial diarthrosis (deep congruent weight-bearing socket)",
     "region": "hips-glutes",
     "anchor": [0.093, 0.850, -0.006],
     "bones": ["Pelvis (acetabulum)", "Femur (femoral head)"],
     "keyLigaments": [
       "Iliofemoral ligament (Y-ligament of Bigelow)",
-      "Pubofemoral ligament",
-      "Ischiofemoral ligament",
-      "Acetabular labrum",
-      "Ligament of head of femur"
+      "Pubofemoral ligament & ischiofemoral ligament",
+      "Zona orbicularis (femoral neck collar)",
+      "Acetabular labrum & transverse acetabular ligament",
+      "Ligament of head of femur (ligamentum teres)"
     ],
     "meshPatterns": [
       "capsule of hip joint",
@@ -388,11 +505,13 @@
       "pubofemoral",
       "ischiofemoral",
       "acetabular labrum",
-      "ligament of head of femur"
+      "transverse acetabular ligament",
+      "ligament of head of femur",
+      "zona orbicularis"
     ],
-    "generalSummary": "A deep, weight-bearing ball-and-socket joint where the thigh bone fits snugly inside the pelvic socket. Built to transfer huge forces during squatting, sprinting, deadlifting, and jumping.",
+    "generalSummary": "Unlike the shallow shoulder socket, the hip sits deep inside the pelvic acetabulum ringed by fibrocartilage labrum and three spiraling ligaments that wind tight when you stand upright — sacrificing extreme range for rock-solid force transfer.",
     "rangeOfMotion": [
-      { "movement": "Flexion (knee bent)", "degrees": "0–120°" },
+      { "movement": "Flexion (knee flexed / straight)", "degrees": "0–120° / 0–90°" },
       { "movement": "Extension", "degrees": "0–20°" },
       { "movement": "Abduction", "degrees": "0–45°" },
       { "movement": "Adduction", "degrees": "0–30°" },
@@ -412,7 +531,7 @@
         "secondaryMuscles": ["Gluteus medius (posterior fibers)"]
       },
       {
-        "name": "Hip Abduction & Pelvic Leveling",
+        "name": "Hip Abduction & Frontal Pelvic Stability",
         "plane": "Coronal",
         "primaryMuscles": [
           { "name": "Gluteus medius", "structureId": "gluteus-medius" },
@@ -429,6 +548,17 @@
           { "name": "Rectus femoris", "structureId": "rectus-femoris" }
         ],
         "secondaryMuscles": ["Sartorius", "Pectineus", "Tensor fasciae latae"]
+      },
+      {
+        "name": "Hip Adduction & Deep External Rotation",
+        "plane": "Coronal / Transverse",
+        "primaryMuscles": [
+          { "name": "Adductor longus", "structureId": "adductor-longus" },
+          { "name": "Adductor brevis", "structureId": "adductor-brevis" },
+          { "name": "Gracilis", "structureId": "gracilis" },
+          { "name": "Piriformis", "structureId": "piriformis" }
+        ],
+        "secondaryMuscles": ["Adductor magnus", "Pectineus"]
       }
     ],
     "liftForm": [
@@ -436,16 +566,38 @@
         "liftName": "Barbell Back Squat",
         "exerciseId": "barbell-back-squat",
         "jointPositionCues": [
-          "Set stance width and toe-out angle (typically 15–30°) to clear your femoral neck cleanly against the acetabular rim",
-          "Break at hips and knees smoothly while keeping knees tracking over the toes"
+          "Match stance width and toe-out (~15–35°) to your personal acetabular socket orientation so the femoral neck clears the rim cleanly at parallel and below",
+          "Push knees outward in line with toes as you descend to keep femoral head centered smoothly inside the socket"
         ],
         "commonFaults": [
-          "Pinching anterior hip creases from forcing overly narrow/toes-forward stances despite deep acetabular retroversion"
+          "Forcing narrow, dead-straight toes on a hip anatomy suited for slightly wider stance + external rotation, triggering anterior pinch or early posterior pelvic tuck"
+        ]
+      },
+      {
+        "liftName": "Barbell Hip Thrust",
+        "exerciseId": "barbell-hip-thrust",
+        "jointPositionCues": [
+          "Drive through full hip extension until femur aligns smoothly with torso without forcing hyperextension into lumbar vertebrae (remember hip capsular ligaments stop true hip extension around ~15–20°)"
+        ],
+        "commonFaults": [
+          "Cranking belly and ribs toward ceiling after hip extension runs out of capsular slack"
+        ]
+      },
+      {
+        "liftName": "Romanian Deadlift (RDL)",
+        "exerciseId": "romanian-deadlift",
+        "jointPositionCues": [
+          "Initiate movement by pushing acetabulum backward relative to stable shins, folding strictly at the coxofemoral crease"
+        ],
+        "commonFaults": [
+          "Hinging at waist vertebrae instead of folding smoothly into hip flexion"
         ]
       }
     ],
     "clinicalNotes": [
-      "Femoroacetabular impingement (cam/pincer morphology) limits pain-free deep hip flexion combined with internal rotation."
+      "Iliofemoral, pubofemoral, and ischiofemoral ligaments spiral around the femoral neck and pull taut when the hip extends upright — allowing energy-efficient standing with minimal muscular work.",
+      "Intracapsular ligament of the head of the femur (ligamentum teres) carries a small artery to the femoral head (vital clinically during intracapsular femoral neck fractures, which disrupt retinacular vessels and risk avascular necrosis).",
+      "Structural variation in femoral head-neck offset (cam) or excessive acetabular socket depth (pincer) underlies femoroacetabular impingement (FAI) and anterior labral wear."
     ],
     "relatedEvidenceIds": [],
     "reviewStatus": "ai-checked",
@@ -457,7 +609,7 @@
         "accessed": "2026-12-23"
       },
       {
-        "title": "Hip",
+        "title": "Hip — Anatomy & clinical significance",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Hip",
         "accessed": "2026-12-23"
@@ -468,32 +620,39 @@
     "id": "knee-joint",
     "name": "Knee Joint (Tibiofemoral & Patellofemoral)",
     "latinName": "Articulatio genus",
-    "jointType": "Modified hinge synovial joint",
-    "classification": "Biaxial modified diarthrosis (flexion/extension + slight axial rotation when flexed)",
+    "jointType": "Compound modified synovial hinge (rolling + gliding + flexion rotation)",
+    "classification": "Biaxial modified diarthrosis (tibiofemoral + femoropatellar articulations)",
     "region": "thigh",
     "anchor": [0.077, 0.440, -0.028],
-    "bones": ["Femur (medial & lateral condyles)", "Tibia (tibial plateau)", "Patella"],
+    "bones": ["Femur (medial & lateral condyles)", "Tibia (tibial plateau)", "Patella (sesamoid pulley)"],
     "keyLigaments": [
-      "Anterior cruciate ligament (ACL)",
-      "Posterior cruciate ligament (PCL)",
-      "Tibial (medial) collateral ligament (MCL)",
+      "Anterior cruciate ligament (ACL — prevents hyperextension & anterior tibial shift)",
+      "Posterior cruciate ligament (PCL — supports flexed weight-bearing knee)",
+      "Tibial (medial) collateral ligament (MCL — fused to medial meniscus)",
       "Fibular (lateral) collateral ligament (LCL)",
-      "Medial & lateral menisci",
+      "Medial & lateral C-shaped menisci",
       "Patellar ligament"
     ],
     "meshPatterns": [
+      "articular capsule of knee joint",
       "cruciate ligament",
       "meniscus",
+      "meniscotibial ligament",
+      "meniscopatellar",
+      "transverse ligament of knee",
       "tibial collateral ligament",
       "fibular collateral ligament",
       "patellar ligament",
-      "oblique popliteal ligament"
+      "oblique popliteal ligament",
+      "arcuate popliteal ligament",
+      "popliteofibular ligament",
+      "infrapatellar fat pad"
     ],
-    "generalSummary": "The largest synovial joint in the body, joining the thigh bone, shin bone, and kneecap. Four major ligaments and two meniscal cushions keep it stable while flexing deeply under load.",
+    "generalSummary": "The largest joint in your body, linking femur, tibia, and patella inside one shared capsule. Its thigh condyles roll and glide atop C-shaped meniscal shock pads guided by internal X-crossed ACL/PCL ligaments and side collaterals.",
     "rangeOfMotion": [
-      { "movement": "Flexion", "degrees": "0–140°" },
-      { "movement": "Extension", "degrees": "0°" },
-      { "movement": "Axial Rotation (at 90° flexion)", "degrees": "30° external / 10° internal" }
+      { "movement": "Flexion", "degrees": "0–140° (up to ~150° heel-to-glute)" },
+      { "movement": "Extension", "degrees": "0° (to −5°)" },
+      { "movement": "Axial Rotation (when flexed ~90°)", "degrees": "~30° external / 10° internal" }
     ],
     "movements": [
       {
@@ -508,14 +667,14 @@
         "secondaryMuscles": []
       },
       {
-        "name": "Knee Flexion",
-        "plane": "Sagittal",
+        "name": "Knee Flexion & Rotational Control",
+        "plane": "Sagittal / Transverse (flexed)",
         "primaryMuscles": [
           { "name": "Biceps femoris", "structureId": "biceps-femoris" },
           { "name": "Semitendinosus", "structureId": "semitendinosus" },
           { "name": "Semimembranosus", "structureId": "semimembranosus" }
         ],
-        "secondaryMuscles": ["Gastrocnemius", "Sartorius", "Gracilis", "Popliteus"]
+        "secondaryMuscles": ["Gastrocnemius", "Sartorius", "Gracilis", "Popliteus", "Plantaris"]
       }
     ],
     "liftForm": [
@@ -523,16 +682,40 @@
         "liftName": "Barbell Back Squat",
         "exerciseId": "barbell-back-squat",
         "jointPositionCues": [
-          "Allow knees to travel naturally forward past the toes if ankle mobility permits so the torso stays balanced over midfoot",
-          "Track knees in line with the second/third toe without collapsing sharply inward"
+          "Track patella smoothly over the 2nd–3rd toe line on both descent and ascent",
+          "Allow knees to glide comfortably forward as ankle dorsiflexion permits — progressive deep knee flexion strengthens patellar tendon and cartilage when controlled smoothly"
         ],
         "commonFaults": [
-          "Dynamic knee valgus (caving inward) under fatigue during heavy ascents"
+          "Rapid dynamic valgus collapse (medial knee dive under planted foot rotation), stressing MCL and ACL",
+          "Slamming hastily into bottom compression bounce rather than owning tempo"
+        ]
+      },
+      {
+        "liftName": "Seated Leg Extension Machine",
+        "exerciseId": "leg-extension",
+        "jointPositionCues": [
+          "Align lateral femoral epicondyle squarely with machine rotation cam so patellofemoral shear remains evenly balanced",
+          "Build load gradually across full pain-free flexion/extension"
+        ],
+        "commonFaults": [
+          "Sitting too far forward/back so the shin pad drags clumsily up/down the tibia mid-rep"
+        ]
+      },
+      {
+        "liftName": "Seated Leg Curl Machine",
+        "exerciseId": "seated-leg-curl",
+        "jointPositionCues": [
+          "Keep knees aligned straight ahead; hamstrings work synergistically with ACL as dynamic posterior tibial stabilizers"
+        ],
+        "commonFaults": [
+          "Yanking heels sharply at end-range cramping without steady eccentric braking"
         ]
       }
     ],
     "clinicalNotes": [
-      "The medial and lateral menisci increase tibiofemoral contact area and shock absorption; the patella acts as a biomechanical pulley lengthening the quadriceps moment arm."
+      "Terminal 'screw-home' mechanism slightly medially rotates femur on tibia to lock extension; popliteus fires to laterally rotate femur on tibia and unlock flexion.",
+      "Because the medial (tibial) collateral ligament fuses firmly into the capsule and medial meniscus, medial meniscus tears are far more common than lateral meniscus tears, and forceful valgus + planted rotation can produce the 'terrible triad' (MCL + medial meniscus + ACL).",
+      "Cruciate ligaments resist anteroposterior displacement: PCL stabilizes the weight-bearing flexed knee (e.g. descending stairs), while ACL tightens toward extension to stop anterior tibial shift and hyperextension."
     ],
     "relatedEvidenceIds": ["ev-full-rom-hypertrophy"],
     "reviewStatus": "ai-checked",
@@ -544,7 +727,7 @@
         "accessed": "2026-12-23"
       },
       {
-        "title": "Knee",
+        "title": "Knee — Structure, function & clinical significance",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Knee",
         "accessed": "2026-12-23"
@@ -553,29 +736,33 @@
   },
   {
     "id": "ankle-joint",
-    "name": "Ankle Joint (Talocrural)",
+    "name": "Ankle Joint (Talocrural + Subtalar)",
     "latinName": "Articulatio talocruralis",
-    "jointType": "Synovial hinge joint",
-    "classification": "Uniaxial diarthrosis (dorsiflexion & plantarflexion)",
+    "jointType": "Uniaxial synovial hinge (talocrural mortise) + plane subtalar companion",
+    "classification": "Uniaxial hinge diarthrosis (dorsiflexion/plantarflexion) paired with subtalar inversion/eversion",
     "region": "lower-leg",
     "anchor": [0.080, 0.068, -0.042],
-    "bones": ["Tibia (medial malleolus)", "Fibula (lateral malleolus)", "Talus (trochlea)"],
+    "bones": ["Tibia (medial malleolus & plafond)", "Fibula (lateral malleolus)", "Talus (trochlea)"],
     "keyLigaments": [
-      "Anterior talofibular ligament (ATFL)",
-      "Posterior talofibular ligament (PTFL)",
+      "Anterior & posterior talofibular ligaments (ATFL, PTFL)",
       "Calcaneofibular ligament (CFL)",
-      "Medial (deltoid) collateral ligaments"
+      "Medial (deltoid) ligament complex (tibiotalar, tibiocalcaneal, tibionavicular)",
+      "Anterior & posterior distal tibiofibular ligaments (syndesmosis)"
     ],
     "meshPatterns": [
       "talofibular ligament",
       "calcaneofibular ligament",
       "tibiotalar ligament",
-      "tibiocalcaneal"
+      "tibiocalcaneal",
+      "tibionavicular",
+      "tibiofibular ligament",
+      "talocalcaneal"
     ],
-    "generalSummary": "A snug mortise hinge connecting the shin and fibula to the talus bone of the foot. Good ankle dorsiflexion lets your knees travel forward cleanly during squats and absorbs landing impact.",
+    "generalSummary": "The talus sits snugly trapped inside the mortise wrench formed by your medial tibial and lateral fibular ankle bones — gliding smoothly up/down in dorsiflexion and plantarflexion while the subtalar joint right underneath tilts your foot inward and outward.",
     "rangeOfMotion": [
-      { "movement": "Dorsiflexion", "degrees": "0–20°" },
-      { "movement": "Plantarflexion", "degrees": "0–50°" }
+      { "movement": "Dorsiflexion (toes up / knee forward)", "degrees": "0–20° (weight-bearing knee-to-wall often ~30–40° with subtalar contribute)" },
+      { "movement": "Plantarflexion (tiptoe)", "degrees": "0–50°" },
+      { "movement": "Inversion / Eversion (subtalar & intertarsal)", "degrees": "~30–35° / ~15–20°" }
     ],
     "movements": [
       {
@@ -585,7 +772,7 @@
           { "name": "Gastrocnemius", "structureId": "gastrocnemius" },
           { "name": "Soleus", "structureId": "soleus" }
         ],
-        "secondaryMuscles": ["Tibialis posterior", "Fibularis longus", "Fibularis brevis"]
+        "secondaryMuscles": ["Tibialis posterior", "Fibularis longus", "Fibularis brevis", "Plantaris"]
       },
       {
         "name": "Dorsiflexion",
@@ -594,34 +781,69 @@
           { "name": "Tibialis anterior", "structureId": "tibialis-anterior" }
         ],
         "secondaryMuscles": []
+      },
+      {
+        "name": "Subtalar Eversion & Inversion Control",
+        "plane": "Coronal / Triplanar",
+        "primaryMuscles": [
+          { "name": "Fibularis longus", "structureId": "fibularis-longus" },
+          { "name": "Fibularis brevis", "structureId": "fibularis-brevis" },
+          { "name": "Tibialis posterior", "structureId": "tibialis-posterior" },
+          { "name": "Tibialis anterior", "structureId": "tibialis-anterior" }
+        ],
+        "secondaryMuscles": []
       }
     ],
     "liftForm": [
       {
-        "liftName": "Standing Calf Raise",
+        "liftName": "Standing Straight-Knee Calf Raise",
         "exerciseId": "standing-calf-raise",
         "jointPositionCues": [
-          "Pause for 1–2 seconds at the bottom dorsiflexed stretch instead of bouncing through the Achilles tendon"
+          "Pause for 1–2 seconds in maximal comfortable dorsiflexion at the bottom instead of bouncing off elastic tendon recoil",
+          "Push smoothly through the 1st and 2nd metatarsal balls rather than rolling ankles sideways outward"
         ],
         "commonFaults": [
-          "Rushing quick shallow pulses and bending the knees"
+          "Rapid short bouncy half-reps above neutral ankle angle",
+          "Rolling sideways onto outer pinky toes"
+        ]
+      },
+      {
+        "liftName": "Seated Bent-Knee Calf Raise",
+        "exerciseId": "seated-calf-raise",
+        "jointPositionCues": [
+          "Use bent knee position purposefully to target soleus while gently stretching lower dorsiflexion tolerance"
+        ],
+        "commonFaults": [
+          "Skipping paused deep dorsiflexion stretch"
+        ]
+      },
+      {
+        "liftName": "Barbell Back Squat",
+        "exerciseId": "barbell-back-squat",
+        "jointPositionCues": [
+          "Spread pressure across heel, big-toe ball, and little-toe ball ('tripod foot') so knees can glide cleanly over toes without heels peeling upward or arches collapsing flat"
+        ],
+        "commonFaults": [
+          "Ankle pronation collapse driving medial knee cave, or lifting heels sharply mid-descent due to stiff soleus/mortise dorsiflexion"
         ]
       }
     ],
     "clinicalNotes": [
-      "Lateral inversion ankle sprains injure the anterior talofibular ligament (ATFL) most frequently."
+      "Lateral inversion ankle sprains injure the thinner lateral ligaments sequentially: anterior talofibular ligament (ATFL) tears first, followed by calcaneofibular ligament (CFL) and PTFL.",
+      "Medial deltoid ligament is extraordinarily thick — violent eversion trauma (e.g., Pott fracture-dislocation) more often avulses the medial malleolus before tearing the deltoid ligament itself.",
+      "External rotation twisting on a planted dorsiflexed foot tears the distal tibiofibular syndesmosis ('high ankle sprain')."
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": ["ev-longer-muscle-length"],
     "reviewStatus": "ai-checked",
     "sources": [
       {
-        "title": "Anatomy and Physiology 2e — 9.5 & 9.6 Synovial Joints",
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
         "publisher": "OpenStax (Rice University)",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
         "accessed": "2026-12-23"
       },
       {
-        "title": "Ankle",
+        "title": "Ankle — Ligaments & injuries",
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ankle",
         "accessed": "2026-12-23"

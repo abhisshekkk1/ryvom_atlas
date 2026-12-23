@@ -34,6 +34,7 @@ await new Promise((resolve, reject) => {
 console.log('Preview server listening on', URL);
 
 let browser;
+let exitCode = 0;
 try {
   browser = await chromium.launch({
     executablePath: CHROME_PATH,
@@ -149,11 +150,40 @@ try {
       null,
       { timeout: 15000 }
     );
-    await page.waitForTimeout(500);
+    await page.waitForTimeout(400);
     if (!fetchedModels.includes('muscles-deep.glb')) {
       throw new Error(`${name}: Toggling Muscles (Deep) did not fetch muscles-deep.glb on demand!`);
     }
     await page.screenshot({ path: path.join(ARTIFACT_DIR, `${name}-deep-layer.png`) });
+
+    // Phase 4: verify Ligaments on-demand load and Knee Joint detail panel
+    const ligCheckbox = page.getByRole('checkbox', { name: 'Toggle Ligaments' });
+    await ligCheckbox.click();
+    await page.waitForFunction(
+      () => !document.querySelector('.loading-toast'),
+      null,
+      { timeout: 15000 }
+    );
+    await page.waitForTimeout(400);
+    if (!fetchedModels.includes('joints-ligaments.glb')) {
+      throw new Error(`${name}: Toggling Ligaments did not fetch joints-ligaments.glb on demand!`);
+    }
+    if (viewport.width <= 767) {
+      await page.getByRole('button', { name: 'Close layers' }).click().catch(async () => {
+        await page.getByRole('button', { name: 'Layers' }).click();
+      });
+      await page.waitForTimeout(150);
+    }
+
+    await page.getByRole('button', { name: 'Search anatomy' }).click();
+    await page.waitForTimeout(200);
+    await page.getByRole('searchbox').fill('Knee Joint');
+    await page.waitForTimeout(200);
+    await page.locator('.search-hit').filter({ hasText: 'Knee Joint' }).first().click();
+    await page.waitForTimeout(550);
+    await page.screenshot({ path: path.join(ARTIFACT_DIR, `${name}-joint-knee.png`) });
+    await page.getByRole('button', { name: /Close panel/i }).click();
+    await page.waitForTimeout(150);
 
     await page.getByRole('button', { name: 'Credits & Licences' }).click();
     await page.waitForTimeout(250);
@@ -182,8 +212,11 @@ try {
   await runViewport('desktop', { width: 1280, height: 800 }, false);
   await runViewport('mobile-390', { width: 390, height: 844 }, true);
   await runViewport('mobile-320', { width: 320, height: 568 }, true);
+} catch (err) {
+  console.error(err);
+  exitCode = 1;
 } finally {
   if (browser) await browser.close();
   server.kill('SIGTERM');
-  process.exit(0);
+  process.exit(exitCode);
 }
