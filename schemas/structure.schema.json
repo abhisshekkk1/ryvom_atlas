@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ryvom Atlas Structure Record",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "category",
+    "layer",
+    "region",
+    "meshPatterns",
+    "reviewStatus",
+    "sources",
+    "general",
+    "trainer",
+    "medical"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string", "minLength": 2 },
+    "latinName": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "category": { "type": "string", "enum": ["muscle", "bone", "ligament", "tendon", "fascia", "cartilage"] },
+    "layer": {
+      "type": "string",
+      "enum": ["muscles-superficial", "muscles-deep", "bones", "joints-ligaments", "tendons-fascia"]
+    },
+    "region": {
+      "type": "string",
+      "enum": ["chest", "shoulders", "back", "arms", "forearms", "core", "hips-glutes", "thigh", "lower-leg", "head-neck", "spine-thorax", "pelvis", "hand-foot"]
+    },
+    "meshPatterns": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "attachmentPatterns": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "relatedJointIds": { "type": "array", "items": { "type": "string" } },
+    "relatedExerciseIds": { "type": "array", "items": { "type": "string" } },
+    "relatedEvidenceIds": { "type": "array", "items": { "type": "string" } },
+    "coverageLevel": { "type": "string", "enum": ["full", "group-overview"] },
+    "reviewStatus": { "type": "string", "enum": ["ai-checked", "expert-reviewed", "needs_review"] },
+    "reviewNote": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["title", "publisher", "url", "accessed"],
+        "properties": {
+          "title": { "type": "string", "minLength": 3 },
+          "publisher": { "type": "string", "minLength": 2 },
+          "url": { "type": "string", "format": "uri" },
+          "accessed": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "general": {
+      "type": "object",
+      "required": ["summary", "whatItDoes", "bestExercises", "commonMistakes"],
+      "properties": {
+        "summary": { "type": "string", "minLength": 15 },
+        "whatItDoes": { "type": "string", "minLength": 15 },
+        "bestExercises": { "type": "array", "items": { "type": "string" } },
+        "commonMistakes": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "trainer": {
+      "type": "object",
+      "required": ["sets", "reps", "frequency", "formCues", "regressions", "progressions", "alternatives"],
+      "properties": {
+        "sets": { "type": "string" },
+        "reps": { "type": "string" },
+        "frequency": { "type": "string" },
+        "formCues": { "type": "array", "items": { "type": "string" } },
+        "regressions": { "type": "array", "items": { "type": "string" } },
+        "progressions": { "type": "array", "items": { "type": "string" } },
+        "alternatives": { "type": "array", "items": { "type": "string" } },
+        "programmingNote": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "medical": {
+      "type": "object",
+      "required": ["origin", "insertion", "nerveSupply", "bloodSupply", "actions", "clinicalNotes"],
+      "properties": {
+        "origin": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "insertion": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "nerveSupply": { "type": "string", "minLength": 3 },
+        "bloodSupply": { "type": "string", "minLength": 3 },
+        "actions": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "jointTypeContext": { "type": "string" },
+        "rangeOfMotionContext": { "type": "string" },
+        "clinicalNotes": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

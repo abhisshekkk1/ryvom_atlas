@@ -1,0 +1,74 @@
+import { describe, expect, it } from 'vitest';
+import {
+  formatMeshDisplayName,
+  searchAtlas,
+  subLayerToToggleKey
+} from './structureLookup';
+import type { JointRecord, StructureRecord } from '../types/anatomy';
+
+describe('structureLookup', () => {
+  it('formats left and right Z-Anatomy mesh names cleanly', () => {
+    expect(formatMeshDisplayName('Clavicular head of pectoralis major muscle.r')).toEqual({
+      label: 'Clavicular head of pectoralis major muscle',
+      sideLabel: 'Right'
+    });
+    expect(formatMeshDisplayName('(Abdominal part of pectoralis major muscle).l')).toEqual({
+      label: 'Abdominal part of pectoralis major muscle',
+      sideLabel: 'Left'
+    });
+    expect(formatMeshDisplayName('Body of sternum')).toEqual({
+      label: 'Body of sternum',
+      sideLabel: ''
+    });
+  });
+
+  it('maps sublayers to UI layer toggles', () => {
+    expect(subLayerToToggleKey('joints-ligaments', 'ligaments')).toBe('ligaments');
+    expect(subLayerToToggleKey('joints-ligaments', 'capsules')).toBe('joints-capsules');
+    expect(subLayerToToggleKey('tendons-fascia', 'fascia')).toBe('fascia');
+    expect(subLayerToToggleKey('tendons-fascia', 'tendons')).toBe('tendons');
+  });
+
+  it('searches structures and joints cleanly', () => {
+    const mockStructures: StructureRecord[] = [
+      {
+        id: 'pectoralis-major',
+        name: 'Pectoralis major',
+        category: 'muscle',
+        layer: 'muscles-superficial',
+        region: 'chest',
+        meshPatterns: ['pectoralis major'],
+        reviewStatus: 'ai-checked',
+        sources: [],
+        general: { summary: 'Chest', whatItDoes: 'Presses', bestExercises: [], commonMistakes: [] },
+        trainer: { sets: '3', reps: '8', frequency: '2x', formCues: [], regressions: [], progressions: [], alternatives: [] },
+        medical: { origin: ['Clavicle'], insertion: ['Humerus'], nerveSupply: 'Pectoral', bloodSupply: 'Thoracoacromial', actions: ['Adduction'], clinicalNotes: ['None'] }
+      }
+    ];
+    const mockJoints: JointRecord[] = [
+      {
+        id: 'glenohumeral-joint',
+        name: 'Shoulder (Glenohumeral Joint)',
+        jointType: 'Ball-and-socket synovial',
+        classification: 'Multiaxial',
+        region: 'shoulders',
+        anchor: [0.2, 1.4, 0],
+        meshPatterns: ['glenohumeral'],
+        generalSummary: 'Shoulder joint',
+        rangeOfMotion: [{ movement: 'Flexion', degrees: '0-180°' }],
+        movements: [],
+        liftForm: [],
+        clinicalNotes: [],
+        reviewStatus: 'ai-checked',
+        sources: []
+      }
+    ];
+    const hits = searchAtlas('pectoralis', mockStructures, mockJoints, null);
+    expect(hits).toHaveLength(1);
+    expect(hits[0].id).toBe('pectoralis-major');
+
+    const jointHits = searchAtlas('shoulder', mockStructures, mockJoints, null);
+    expect(jointHits).toHaveLength(1);
+    expect(jointHits[0].kind).toBe('joint');
+  });
+});

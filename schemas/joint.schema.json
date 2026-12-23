@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ryvom Atlas Joint Record",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "jointType",
+    "classification",
+    "region",
+    "anchor",
+    "meshPatterns",
+    "rangeOfMotion",
+    "movements",
+    "liftForm",
+    "clinicalNotes",
+    "generalSummary",
+    "reviewStatus",
+    "sources"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string", "minLength": 3 },
+    "latinName": { "type": "string" },
+    "jointType": { "type": "string", "minLength": 3 },
+    "classification": { "type": "string", "minLength": 3 },
+    "region": { "type": "string" },
+    "anchor": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "type": "number" }
+    },
+    "bones": { "type": "array", "items": { "type": "string" } },
+    "keyLigaments": { "type": "array", "items": { "type": "string" } },
+    "meshPatterns": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "generalSummary": { "type": "string", "minLength": 15 },
+    "rangeOfMotion": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["movement", "degrees"],
+        "properties": {
+          "movement": { "type": "string" },
+          "degrees": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "movements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "plane", "primaryMuscles", "secondaryMuscles"],
+        "properties": {
+          "name": { "type": "string" },
+          "plane": { "type": "string" },
+          "primaryMuscles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "structureId"],
+              "properties": {
+                "name": { "type": "string" },
+                "structureId": { "type": "string" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "secondaryMuscles": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    },
+    "liftForm": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["liftName", "exerciseId", "jointPositionCues", "commonFaults"],
+        "properties": {
+          "liftName": { "type": "string" },
+          "exerciseId": { "type": "string" },
+          "jointPositionCues": { "type": "array", "items": { "type": "string" } },
+          "commonFaults": { "type": "array", "items": { "type": "string" } }
+        },
+        "additionalProperties": false
+      }
+    },
+    "clinicalNotes": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "relatedEvidenceIds": { "type": "array", "items": { "type": "string" } },
+    "reviewStatus": { "type": "string", "enum": ["ai-checked", "expert-reviewed", "needs_review"] },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["title", "publisher", "url", "accessed"],
+        "properties": {
+          "title": { "type": "string" },
+          "publisher": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "accessed": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

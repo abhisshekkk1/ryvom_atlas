@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ryvom Atlas Evidence Card",
+  "type": "object",
+  "required": [
+    "id",
+    "topic",
+    "question",
+    "shortAnswer",
+    "evidenceStrength",
+    "studyType",
+    "whoWasStudied",
+    "limits",
+    "citation",
+    "linkedStructureIds",
+    "linkedExerciseIds",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "topic": { "type": "string" },
+    "question": { "type": "string", "minLength": 10 },
+    "shortAnswer": { "type": "string", "minLength": 20 },
+    "evidenceStrength": { "type": "string", "enum": ["Strong", "Moderate", "Emerging", "Mixed"] },
+    "studyType": { "type": "string", "minLength": 4 },
+    "whoWasStudied": { "type": "string", "minLength": 10 },
+    "limits": { "type": "string", "minLength": 10 },
+    "citation": {
+      "type": "object",
+      "required": ["title", "authors", "journal", "year", "url", "verifiedOpened"],
+      "properties": {
+        "title": { "type": "string", "minLength": 5 },
+        "authors": { "type": "string", "minLength": 3 },
+        "journal": { "type": "string", "minLength": 2 },
+        "year": { "type": "integer", "minimum": 1950, "maximum": 2027 },
+        "doi": { "type": "string" },
+        "pmid": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "verifiedOpened": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "linkedStructureIds": { "type": "array", "items": { "type": "string" } },
+    "linkedExerciseIds": { "type": "array", "items": { "type": "string" } },
+    "reviewStatus": { "type": "string", "enum": ["ai-checked", "expert-reviewed", "needs_review"] }
+  },
+  "additionalProperties": false
+}
