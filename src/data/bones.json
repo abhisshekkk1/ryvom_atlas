@@ -1,1 +1,2072 @@
-[]
+[
+  {
+    "id": "clavicle",
+    "name": "Clavicle (Collarbone)",
+    "latinName": "Clavicula",
+    "aliases": [
+      "clavicle (collarbone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "shoulders",
+    "meshPatterns": [
+      "^Clavicle\\."
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "overhead-barbell-press",
+      "barbell-bench-press"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.1 The Pectoral Girdle and Clavicle.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.1 The Pectoral Girdle",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Clavicle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clavicle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The slender S-shaped horizontal bone linking the top of your breastbone to the tip of your shoulder blade.",
+      "whatItDoes": "Acts like a rigid strut holding the shoulder joint out wide from the ribcage so arms swing freely overhead and out to the sides.",
+      "bestExercises": [
+        "Balanced Chest Presses, Overhead Presses & Rows keeping collarbones smooth and mobile"
+      ],
+      "commonMistakes": [
+        "Crashing heavy bench presses harshly onto the upper collarbone/neck or loading uneven high-bar bars onto the C7/AC junction"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Mobile sternoclavicular elevation/retraction allows smooth overhead pressing without pinching subacromial space.",
+      "formCues": [
+        "Allow collarbones to lift gently upward/backward as arms reach full overhead lockout"
+      ],
+      "regressions": [
+        "Landmine Press"
+      ],
+      "progressions": [
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Incline Dumbbell Press"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Articulates medially with manubrium (sternoclavicular joint) and laterally with acromion (AC joint)"
+      ],
+      "insertion": [
+        "Attachments include pectoralis major, anterior deltoid, sternocleidomastoid, upper trapezius, subclavius, and sternohyoid"
+      ],
+      "nerveSupply": "Periosteal sensory innervation via supraclavicular nerves (C3–C4) and subclavian nerve branch",
+      "bloodSupply": "Suprascapular artery and thoracoacromial clavicular branch",
+      "actions": [
+        "Acts as the sole bony strut uniting the upper appendicular limb to the axial trunk",
+        "Transmits upper-limb impacts medially and shields subclavian vessels and brachial plexus cords"
+      ],
+      "jointTypeContext": "Sternoclavicular saddle synovial joint medially; acromioclavicular plane synovial joint laterally",
+      "rangeOfMotionContext": "Elevates ~40–45° and posteriorly rotates around its long axis during full overhead arm elevation",
+      "clinicalNotes": [
+        "OpenStax 8.1 notes the clavicle is the body's most fractured bone (typically middle-to-lateral third junction from outstretched-hand falls); strong sternoclavicular ligaments rarely dislocate, concentrating bending stress along the midshaft."
+      ]
+    }
+  },
+  {
+    "id": "scapula",
+    "name": "Scapula (Shoulder Blade)",
+    "latinName": "Scapula",
+    "aliases": [
+      "scapula (shoulder blade)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "shoulders",
+    "meshPatterns": [
+      "^Scapula\\."
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "scapular-push-up",
+      "chest-supported-row",
+      "face-pull"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.1 The Pectoral Girdle and Scapula.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.1 The Pectoral Girdle",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Scapula",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scapula",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The flat, triangular wing bone riding smoothly over the back of your upper ribs, featuring a shallow socket (glenoid) and bony top ridge (spine & acromion).",
+      "whatItDoes": "Serves as the mobile base platform for almost every arm movement — rotating upward overhead, gliding inward on rows, and gliding forward on push-ups.",
+      "bestExercises": [
+        "Full-ROM Push-Ups (protraction), Rows (retraction), and Overhead Presses / Pull-Ups (upward/downward rotation)"
+      ],
+      "commonMistakes": [
+        "Freezing shoulder blades pinned rigidly together during overhead presses or push-ups when scapulae need free gliding"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Training upward rotation (serratus + lower/upper traps) balances heavy rowing retraction.",
+      "formCues": [
+        "Let shoulder blades wrap naturally around the ribs at top of push-ups and rotate upward on overhead lifts"
+      ],
+      "regressions": [
+        "Scapular Push-Up"
+      ],
+      "progressions": [
+        "Pull-Up",
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Face Pull"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Posterior fossae/borders: supraspinous, infraspinous, and subscapular fossae; spine, acromion, coracoid process, glenoid cavity"
+      ],
+      "insertion": [
+        "Anchor platform for 17+ muscles including rotator cuff, deltoid, trapezius, serratus anterior, rhomboids, biceps, triceps (long head), and pectoralis minor"
+      ],
+      "nerveSupply": "Sensory supply via suprascapular and subscapular branches matching overlying musculature",
+      "bloodSupply": "Suprascapular, circumflex scapular, and dorsal scapular arterial anastomoses around scapular body",
+      "actions": [
+        "Functional scapulothoracic gliding plane increases overhead reach by ~60° via upward rotation (~2:1 GH:ST rhythm)"
+      ],
+      "jointTypeContext": "Articulates with humerus (glenohumeral) and clavicle (acromioclavicular), hovering muscularly over ribs 2–7",
+      "rangeOfMotionContext": "Allows elevation/depression, protraction/retraction, and upward/downward rotation + anterior/posterior tilt",
+      "clinicalNotes": [
+        "Fractures of the scapular body usually reflect high-energy blunt trauma because thick cuff and periscapular muscle cushions wrap both sides."
+      ]
+    }
+  },
+  {
+    "id": "sternum",
+    "name": "Sternum (Breastbone)",
+    "latinName": "Sternum",
+    "aliases": [
+      "sternum (breastbone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "chest",
+    "meshPatterns": [
+      "^(Manubrium of sternum|Body of sternum|Xiphoid process)$"
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-bench-press"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.4 The Thoracic Cage and Sternum.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.4 The Thoracic Cage",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Sternum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sternum",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The flat dagger-shaped bone down the front center of your chest made of three fused pieces: top handle (manubrium), long body, and bottom tip (xiphoid process).",
+      "whatItDoes": "Protects the heart and lungs, anchors the ribs in front, and forms the midline origin for the inner chest muscles.",
+      "bestExercises": [
+        "Controlled Chest Touch Bench Presses (light touch, never slamming the bar off the sternum!)"
+      ],
+      "commonMistakes": [
+        "Bouncing heavy barbells aggressively off the lower sternum or xiphoid tip"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Pectoralis major sternocostal fibers originate right along its front margin.",
+      "formCues": [
+        "Lower the barbell lightly under control to the lower/mid sternal body during bench pressing"
+      ],
+      "regressions": [
+        "Dumbbell Bench Press"
+      ],
+      "progressions": [
+        "Barbell Bench Press"
+      ],
+      "alternatives": [
+        "Push-Up"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Clavicular notches, jugular notch, sternal angle (T4/T5, 2nd rib landmark), costal facets for ribs 1–7"
+      ],
+      "insertion": [
+        "Attachments include pectoralis major, sternocleidomastoid, rectus abdominis, transversus thoracis, and diaphragm (xiphoid)"
+      ],
+      "nerveSupply": "Anterior cutaneous and periosteal intercostal nerve branches",
+      "bloodSupply": "Internal thoracic (mammary) artery and sternal branches",
+      "actions": [
+        "Central anterior keystone closing the protective thoracic ribcage"
+      ],
+      "jointTypeContext": "Sternoclavicular synovial joints above and 1st–7th sternocostal/costochondral junctions laterally",
+      "rangeOfMotionContext": "Elevates subtly upward and forward ('pump-handle motion') during deep inspiration",
+      "clinicalNotes": [
+        "Sternal angle (angle of Louis) marks the 2nd rib palpation landmark; adult bone marrow remains red/hematopoietic inside the sternum, and xiphoid cartilage gradually ossifies in mid-adulthood."
+      ]
+    }
+  },
+  {
+    "id": "ribs-thoracic-cage",
+    "name": "Ribs & Costal Cartilages (Thoracic Cage)",
+    "latinName": "Costae et cartilagines costales",
+    "aliases": [
+      "ribs & costal cartilages (thoracic cage)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "spine-thorax",
+    "meshPatterns": [
+      "^(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth) rib\\.",
+      "^Costal cartilage of "
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "diaphragmatic-bracing",
+      "scapular-push-up"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.4 The Thoracic Cage and Rib cage.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.4 The Thoracic Cage",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Rib cage",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rib_cage",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Twelve pairs of curved elastic ribs looping from your thoracic spine around the chest and plugging forward into springy hyaline costal cartilages.",
+      "whatItDoes": "Forms a protective shock-absorbing barrel around heart and lungs that expands sideways/upward on breathing while anchoring core abs, lats, serratus, and chest.",
+      "bestExercises": [
+        "360° Diaphragmatic Breath Bracing (expanding lower ribcage sideways and down rather than flaring upward)"
+      ],
+      "commonMistakes": [
+        "Over-flaring the bottom ribcage upward during overhead presses and squats instead of keeping ribs stacked over the pelvis"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Balanced obliques and serratus anterior anchor ribs evenly over pelvis during lifting.",
+      "formCues": [
+        "Think 'ribs down and stacked over hips' at the start of overhead lifts and planks"
+      ],
+      "regressions": [
+        "Dead Bug"
+      ],
+      "progressions": [
+        "Diaphragmatic Bracing",
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Pallof Press"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "True ribs 1–7 attach directly to sternum; false ribs 8–10 share rib 7 costal arch; floating ribs 11–12 end in abdominal musculature"
+      ],
+      "insertion": [
+        "Attachments for pectoralis major/minor, serratus anterior, external/internal/innermost intercostals, diaphragm, obliques, rectus abdominis, and iliocostalis"
+      ],
+      "nerveSupply": "Intercostal nerves running cleanly along the inferior costal groove beneath each rib",
+      "bloodSupply": "Posterior and anterior intercostal arteries anastomosing inside each intercostal space",
+      "actions": [
+        "Expands thoracic cavity volume via 'bucket-handle' and 'pump-handle' elevation during inhalation"
+      ],
+      "jointTypeContext": "Costovertebral & costotransverse synovial joints posteriorly; sternocostal/interchondral joints anteriorly",
+      "rangeOfMotionContext": "Flexible hyaline costal cartilages absorb blunt chest impact and allow thoracic breathing expansion",
+      "clinicalNotes": [
+        "Neurovascular bundle (Vein–Artery–Nerve top-to-bottom) shelters inside the inferior costal groove under each rib; painful costochondral inflammation causes localized anterior chest pain (costochondritis)."
+      ]
+    }
+  },
+  {
+    "id": "cervical-vertebrae",
+    "name": "Cervical Vertebrae (C1–C7)",
+    "latinName": "Vertebrae cervicales",
+    "aliases": [
+      "cervical vertebrae (c1–c7)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Atlas \\(C1\\)|Axis \\(C2\\)|Vertebra C[3-7])$"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.3 The Vertebral Column and Cervical vertebrae.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Cervical vertebrae",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The seven nimble neck vertebrae connecting your skull down to the upper back — led by Atlas (C1, 'yes' nod) and Axis (C2, 'no' pivot).",
+      "whatItDoes": "Supports and turns the skull in every direction while housing transverse canals protecting the vertebral arteries feeding your brain.",
+      "bestExercises": [
+        "Neutral-Neck Squats, Rows & Deadlifts + Gentle Cervical Chin Tucks"
+      ],
+      "commonMistakes": [
+        "Cranking the neck aggressively up toward the ceiling during heavy deadlifts or grinding skull-bridges"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Keep head aligned neutrally as a direct continuation of the thoracic spine during heavy compound lifts.",
+      "formCues": [
+        "Pack chin subtly long toward the back of the neck rather than poking chin forward"
+      ],
+      "regressions": [
+        "Supine Cervical Chin Tuck"
+      ],
+      "progressions": [
+        "Chest-Supported Dumbbell Row"
+      ],
+      "alternatives": [
+        "Conventional Deadlift"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "C1 anterior/posterior arches; C2 odontoid dens; C3–C6 small oval bodies + bifid spines; C7 prominent vertebra prominens; transverse foramina C1–C6"
+      ],
+      "insertion": [
+        "Attachments for sternocleidomastoid, scalenes, splenius capitis, upper trapezius, levator scapulae, and nuchal ligament"
+      ],
+      "nerveSupply": "Cervical spinal nerves C1–C8 exit through adjacent intervertebral foramina",
+      "bloodSupply": "Vertebral arteries ascending symmetrically through transverse foramina C6 up to C1",
+      "actions": [
+        "Extensive multiplanar cervical nodding (C0–C1), axial rotation (C1–C2 ~50% of neck turn), and flexion/extension"
+      ],
+      "jointTypeContext": "Atlanto-occipital condyloid, atlantoaxial pivot, uncovertebral joints, and flat sloped facet joints",
+      "rangeOfMotionContext": "Most mobile vertebral segment across flexion, extension, side-bend, and rotation",
+      "clinicalNotes": [
+        "Vertebral artery courses safely through C1–C6 transverse foramina; C5/C6 and C6/C7 represent common cervical disc herniation levels radiating pain/tingling down the upper limb."
+      ]
+    }
+  },
+  {
+    "id": "thoracic-vertebrae",
+    "name": "Thoracic Vertebrae (T1–T12)",
+    "latinName": "Vertebrae thoracicae",
+    "aliases": [
+      "thoracic vertebrae (t1–t12)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "back",
+    "meshPatterns": [
+      "^Vertebra T(1|2|3|4|5|6|7|8|9|10|11|12)$"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "chest-supported-row",
+      "barbell-back-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.3 The Vertebral Column and Thoracic vertebrae.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Thoracic vertebrae",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thoracic_vertebrae",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The twelve middle-back vertebrae carrying your entire ribcage, distinguished by heart-shaped bodies, downward-sloping spines, and rib joint sockets.",
+      "whatItDoes": "Protects the spinal cord and heart while providing key upper-back thoracic extension and rotation so your shoulders can reach comfortably overhead.",
+      "bestExercises": [
+        "Chest-Supported Rows, Thoracic Extensions over Foam Roller, Front Squats & Overhead Presses"
+      ],
+      "commonMistakes": [
+        "Rounding permanently stiffly through the upper back so overhead presses jam into the shoulders and lower back"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Improving gentle thoracic extension mobility often unlocks smoother overhead pressing without tweaking low back.",
+      "formCues": [
+        "Lift chest proudly tall toward ceiling during front squats, rows, and deadlifts"
+      ],
+      "regressions": [
+        "Foam Roller Thoracic Extension"
+      ],
+      "progressions": [
+        "Chest-Supported Dumbbell Row",
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Barbell Back Squat"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Superior/inferior costal demifacets on vertebral bodies and transverse costal facets; long downward-angled spinous processes"
+      ],
+      "insertion": [
+        "Anchors trapezius, rhomboids, latissimus dorsi, erector spinae, serratus posterior, and intercostal ligaments/muscles"
+      ],
+      "nerveSupply": "Thoracic spinal nerves T1–T12 exiting beneath respective pedicles",
+      "bloodSupply": "Posterior intercostal segmental spinal arteries",
+      "actions": [
+        "Provides primary axial trunk rotation while ribcage and overlapping spinous processes stabilize sagittal sway"
+      ],
+      "jointTypeContext": "Rib costovertebral joints + coronal-oriented plane zygapophyseal facet joints",
+      "rangeOfMotionContext": "Moderate thoracic rotation (~30–40°/side) and mild extension; restricted sagittal flexion by ribcage",
+      "clinicalNotes": [
+        "Loss of bone mineral density in older adults can produce anterior vertebral wedge compression fractures, accentuating thoracic kyphosis."
+      ]
+    }
+  },
+  {
+    "id": "lumbar-vertebrae",
+    "name": "Lumbar Vertebrae (L1–L5)",
+    "latinName": "Vertebrae lumbales",
+    "aliases": [
+      "lumbar vertebrae (l1–l5)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "back",
+    "meshPatterns": [
+      "^Vertebra L[1-5]$"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "conventional-deadlift",
+      "romanian-deadlift",
+      "barbell-back-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.3 The Vertebral Column and Lumbar vertebrae.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Lumbar vertebrae",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lumbar_vertebrae",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Five massive, thick-bodied lower-back vertebrae built like heavy bridge piers to carry the entire upper torso under upright gravity and heavy lifts.",
+      "whatItDoes": "Supports torso weight and heavy axial barbell loads while flexing/extending cleanly — yet locking out almost all axial twist via vertical facet joints.",
+      "bestExercises": [
+        "Braced Deadlifts, Squats, RDLs & Anti-Rotation Core Work (Pallof Press / Suitcase Carries)"
+      ],
+      "commonMistakes": [
+        "Rotating sharply through the lower back while lifting heavy asymmetrical loads off the floor"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Respect anatomy: lumbar facets block rotation well and carry huge compression safely when braced cleanly in neutral curvature.",
+      "formCues": [
+        "Brace 360° around lower back before hinging at the hips rather than folding through L4–L5"
+      ],
+      "regressions": [
+        "Bird-Dog",
+        "Dead Bug"
+      ],
+      "progressions": [
+        "Romanian Deadlift",
+        "Conventional Deadlift"
+      ],
+      "alternatives": [
+        "Back Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Large kidney-shaped weight-bearing bodies, short blunt hatchet-shaped spinous processes, mammillary/accessory processes"
+      ],
+      "insertion": [
+        "Origin of psoas major, attachments for quadratus lumborum, erector spinae, multifidus, and thoracolumbar fascia"
+      ],
+      "nerveSupply": "Lumbar nerve roots L1–L5 (note cauda equina begins below the conus medullaris ~L1/L2 in adults)",
+      "bloodSupply": "Lumbar segmental arteries from abdominal aorta",
+      "actions": [
+        "Transmits axial upper-body weight cleanly into the sacrum and pelvis while allowing sagittal flexion/extension"
+      ],
+      "jointTypeContext": "Thickened lumbar intervertebral discs + sagittal-oriented interlocking zygapophyseal facet joints",
+      "rangeOfMotionContext": "Good sagittal flexion (~40–50°) and extension (~15–20°); <5°/segment axial rotation",
+      "clinicalNotes": [
+        "Because L4–L5 and L5–S1 carry maximum mechanical lever shear, they are the most frequent sites of posterolateral lumbar disc herniation and sciatic nerve root irritation."
+      ]
+    }
+  },
+  {
+    "id": "sacrum-coccyx",
+    "name": "Sacrum & Coccyx (Tailbone)",
+    "latinName": "Os sacrum et coccyx",
+    "aliases": [
+      "sacrum & coccyx (tailbone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "pelvis",
+    "meshPatterns": [
+      "^(Sacrum|Coccyx)$"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral",
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-hip-thrust",
+      "conventional-deadlift"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.3 The Vertebral Column and Sacrum.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Sacrum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sacrum",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The strong shield-shaped keystone wedge formed by five fused vertebrae locking the base of your spine snugly between both pelvic hip bones, tipped below by the small fused tailbone.",
+      "whatItDoes": "Funnels upper-body weight symmetrically down from your spine outward into your hips and legs.",
+      "bestExercises": [
+        "Hip Thrusts, Glute Bridges, Deadlifts & Single-Leg Split Squats"
+      ],
+      "commonMistakes": [
+        "Slamming directly onto tailbone or letting deep sacroiliac bracing collapse in single-leg hinges"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Balanced glutes, hamstrings, piriformis, and thoracolumbar tension stabilize the SI keystone seamlessly.",
+      "formCues": [
+        "Brace glutes and core evenly so sacral nutation stabilizes cleanly under deadlifts"
+      ],
+      "regressions": [
+        "Glute Bridge"
+      ],
+      "progressions": [
+        "Barbell Hip Thrust",
+        "Conventional Deadlift"
+      ],
+      "alternatives": [
+        "Bulgarian Split Squat"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Sacral promontory, auricular surface (SI joint), median/lateral sacral crests, dorsal/ventral sacral foramina (S1–S4), sacral hiatus"
+      ],
+      "insertion": [
+        "Origins for gluteus maximus, piriformis, erector spinae, multifidus, coccygeus, and sacrotuberous/sacrospinous ligaments"
+      ],
+      "nerveSupply": "Sacral spinal nerves S1–S5 exiting sacral foramina",
+      "bloodSupply": "Median sacral and lateral sacral arteries",
+      "actions": [
+        "Transfers axial spinal compression across sacroiliac joints to the iliac bones and lower limbs"
+      ],
+      "jointTypeContext": "L5–S1 lumbosacral disc + strong, minimally mobile L-shaped sacroiliac synovial/fibrous joints + sacrococcygeal symphysis",
+      "rangeOfMotionContext": "Minimal nutation/counternutation glide (~1–3°) damped by dense interosseous/posterior SI ligaments",
+      "clinicalNotes": [
+        "Auricular surface locks firmly with ilium ('self-locking keystone mechanism'); S1 nerve root deficits depress the Achilles reflex and gluteal/calf strength."
+      ]
+    }
+  },
+  {
+    "id": "humerus",
+    "name": "Humerus (Upper Arm Bone)",
+    "latinName": "Humerus",
+    "aliases": [
+      "humerus (upper arm bone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "arms",
+    "meshPatterns": [
+      "^Humerus\\."
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint",
+      "elbow-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-bench-press",
+      "barbell-biceps-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb and Humerus.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Humerus",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Humerus",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The single sturdy long bone of your upper arm with a large hemispherical head at the shoulder, deltoid V-bump midshaft, and dual pulley/knob condyles at the elbow.",
+      "whatItDoes": "Acts as the main upper-limb lever arm turning chest, shoulder, lat, biceps, and triceps force into pressing, pulling, curling, and throwing power.",
+      "bestExercises": [
+        "Presses, Rows, Pull-Ups, Lateral Raises & Arm Curls/Extensions"
+      ],
+      "commonMistakes": [
+        "Driving elbow excessively wide at 90° during heavy presses, impinging greater tubercle under acromion"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Mind the bicipital groove on the front humerus where biceps long head tendon glides between chest and teres insertions.",
+      "formCues": [
+        "Keep humerus angled ~30–45° inside scapular plane during heavy overhead and horizontal pressing"
+      ],
+      "regressions": [
+        "Incline Push-Up"
+      ],
+      "progressions": [
+        "Barbell Bench Press",
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Pull-Up"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Humeral head, anatomical/surgical necks, greater & lesser tubercles, intertubercular sulcus, deltoid tuberosity, radial groove, medial/lateral epicondyles, trochlea & capitulum"
+      ],
+      "insertion": [
+        "Accepts rotator cuff, pectoralis major, latissimus dorsi, teres major, deltoid, coracobrachialis; originates brachialis, brachioradialis, common flexor & extensor forearm tendons, triceps lateral/medial heads"
+      ],
+      "nerveSupply": "Close neural neighbors: axillary nerve (surgical neck), radial nerve (spiral radial groove), ulnar nerve (behind medial epicondyle)",
+      "bloodSupply": "Anterior & posterior humeral circumflex arteries, profunda brachii, and brachial nutrient artery",
+      "actions": [
+        "Transmits loads seamlessly across ball-and-socket shoulder and composite elbow hinge"
+      ],
+      "jointTypeContext": "Articulates proximally with glenoid of scapula and distally with ulna trochlear notch + radial head",
+      "rangeOfMotionContext": "Guides multi-axial shoulder reach plus uniaxial 0–145° elbow flexion",
+      "clinicalNotes": [
+        "Humeral surgical neck fractures threaten axillary nerve; midshaft spiral radial-groove fractures risk radial nerve ('wrist drop'); supracondylar distal fractures risk brachial artery compression."
+      ]
+    }
+  },
+  {
+    "id": "radius",
+    "name": "Radius (Thumb-Side Forearm Bone)",
+    "latinName": "Radius",
+    "aliases": [
+      "radius (thumb-side forearm bone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "forearms",
+    "meshPatterns": [
+      "^Radius\\."
+    ],
+    "relatedJointIds": [
+      "elbow-joint",
+      "radiocarpal-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-bench-press",
+      "barbell-biceps-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb and Radius (bone).",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Radius (bone)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Radius_(bone)",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The lateral thumb-side forearm bone — slim near the elbow with a spinning disc-shaped head, flaring broad at the wrist to carry almost all hand-to-arm force.",
+      "whatItDoes": "Rotates cleanly OVER and AROUND the stationary ulna whenever you turn your palm face-up (bicep curl) or palm face-down (bench grip).",
+      "bestExercises": [
+        "Bench Presses, Wrist Curls/Extensions & Supinating/Hammer Curls"
+      ],
+      "commonMistakes": [
+        "Letting heavy bench bars fold wrist far backward onto the distal radius rather than stacking squarely over it"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Remember: ~80% of axial push-up and bench-press load passes straight down through the distal radius.",
+      "formCues": [
+        "Seat pressing bars directly down into the heel of the palm over the radial bone stack"
+      ],
+      "regressions": [
+        "Dumbbell Floor Press"
+      ],
+      "progressions": [
+        "Barbell Bench Press",
+        "Hammer Curl"
+      ],
+      "alternatives": [
+        "Barbell Biceps Curl"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Radial head/neck, radial tuberosity (biceps insertion), interosseous border, ulnar notch, radial styloid process"
+      ],
+      "insertion": [
+        "Attachments for biceps brachii, supinator, pronator teres, pronator quadratus, brachioradialis, flexor digitorum superficialis, flexor pollicis longus"
+      ],
+      "nerveSupply": "Posterior interosseous / deep radial and anterior interosseous sensory branches",
+      "bloodSupply": "Radial artery and nutrient branches",
+      "actions": [
+        "Rotates ~165° arc around ulna for pronation/supination and forms primary osseous interface at the wrist joint"
+      ],
+      "jointTypeContext": "Articulates with humeral capitulum, ulna proximally/distally, and scaphoid + lunate carpals",
+      "rangeOfMotionContext": "Distal radial styloid extends farther than ulnar styloid, limiting radial deviation (~20°) vs ulnar deviation (~30°)",
+      "clinicalNotes": [
+        "Fall onto an outstretched hand frequently produces a Colles fracture (dorsally displaced distal radius creating classic 'dinner fork' deformity)."
+      ]
+    }
+  },
+  {
+    "id": "ulna",
+    "name": "Ulna (Pinky-Side Forearm Bone)",
+    "latinName": "Ulna",
+    "aliases": [
+      "ulna (pinky-side forearm bone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "forearms",
+    "meshPatterns": [
+      "^Ulna\\."
+    ],
+    "relatedJointIds": [
+      "elbow-joint",
+      "radiocarpal-joint"
+    ],
+    "relatedExerciseIds": [
+      "overhead-triceps-extension",
+      "hammer-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb and Ulna.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Ulna",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ulna",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The medial pinky-side forearm bone shaped like a giant crescent wrench at the elbow (olecranon tip + trochlear hook) tapering narrower toward the wrist.",
+      "whatItDoes": "Locks solidly onto the humerus as your primary elbow hinge axis while acting as the fixed post around which your radius spins.",
+      "bestExercises": [
+        "Triceps Extensions, Pull-Ups & Brachialis/Hammer Curls"
+      ],
+      "commonMistakes": [
+        "Banging olecranon bursae on hard surfaces or hyperextending elbow aggressively"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Notice ulna does NOT touch carpal bones directly (cushioned by TFCC disc), so heavy presses rely mainly on radial column stack.",
+      "formCues": [
+        "Align elbow smoothly behind triceps extensions without slamming terminal extension"
+      ],
+      "regressions": [
+        "Cable Triceps Pushdown"
+      ],
+      "progressions": [
+        "Overhead Triceps Extension",
+        "Hammer Curl"
+      ],
+      "alternatives": [
+        "Pull-Up"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Olecranon process, trochlear notch, coronoid process, radial notch, ulnar tuberosity, supinator crest, head & styloid process"
+      ],
+      "insertion": [
+        "Attachments for triceps brachii, anconeus, brachialis, pronator teres, supinator, flexor/extensor carpi ulnaris"
+      ],
+      "nerveSupply": "Ulnar and anterior interosseous branches",
+      "bloodSupply": "Ulnar artery and ulnar recurrent branches",
+      "actions": [
+        "Stabilizes humeroulnar elbow hinge and creates forearm carrying angle (5–15° valgus in anatomical position)"
+      ],
+      "jointTypeContext": "Primary humeroulnar hinge + proximal/distal radioulnar pivot joints (interosseous membrane unites shafts)",
+      "rangeOfMotionContext": "Guides 0–145° sagittal hinge flexion/extension",
+      "clinicalNotes": [
+        "Ulnar nerve travels vulnerably right behind the medial epicondyle adjacent to the olecranon ('funny bone'); Monteggia fracture pairs proximal ulnar break with radial head dislocation."
+      ]
+    }
+  },
+  {
+    "id": "carpal-bones",
+    "name": "Carpal Bones (Wrist — 8 Bones)",
+    "latinName": "Ossa carpi",
+    "aliases": [
+      "carpal bones (wrist — 8 bones)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "forearms",
+    "meshPatterns": [
+      "^(Scaphoid|Lunate|Triquetrum|Pisiform|Trapezium|Trapezoid|Capitate|Hamate) bone\\."
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint"
+    ],
+    "relatedExerciseIds": [
+      "wrist-curl",
+      "wrist-extension"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb and Carpal bones.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Carpal bones",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carpal_bones",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Eight pebble-like wrist bones arranged in two neat rows of four bridging the forearm to your palm: proximal (Scaphoid, Lunate, Triquetrum, Pisiform) and distal (Trapezium, Trapezoid, Capitate, Hamate).",
+      "whatItDoes": "Form the U-shaped bony floor of the carpal tunnel and glide subtly together to give your wrist smooth flexion, extension, and side tilting.",
+      "bestExercises": [
+        "Balanced Wrist Flexion/Extension Conditioning & Stacked Neutral Pressing Grips"
+      ],
+      "commonMistakes": [
+        "Letting wrist collapse into hyperextension under heavy bench presses or smashing falls onto outstretched palms"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Proximal row glides across distal radius and TFCC disc; distal row anchors metacarpals.",
+      "formCues": [
+        "Keep bar sitting cleanly over base carpal/radial heel on presses rather than letting fingers peel wrist backward"
+      ],
+      "regressions": [
+        "Barbell Wrist Curl"
+      ],
+      "progressions": [
+        "Barbell Bench Press",
+        "Wrist Extension"
+      ],
+      "alternatives": [
+        "Farmer's Carry"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Mnemonic: 'So Long To Pinky, Here Comes The Thumb' — scaphoid, lunate, triquetrum, pisiform; hamate (hook), capitate, trapezoid, trapezium"
+      ],
+      "insertion": [
+        "Flexor carpi ulnaris anchors directly onto pisiform/hamate; scaphoid/trapezium/pisiform/hamate anchor flexor retinaculum roof"
+      ],
+      "nerveSupply": "Median, ulnar, and radial articular twigs",
+      "bloodSupply": "Dorsal and palmar carpal arterial arches (retrograde blood supply to scaphoid)",
+      "actions": [
+        "Creates stable composite wrist glide and rigid carpal tunnel conduit for 9 digital flexor tendons + median nerve"
+      ],
+      "jointTypeContext": "Radiocarpal ellipsoid joint + midcarpal & intercarpal plane joints",
+      "rangeOfMotionContext": "Shares wrist flexion (0–80°) and extension (0–70°) across radiocarpal and midcarpal rows",
+      "clinicalNotes": [
+        "Scaphoid is the most commonly fractured carpal bone; retrograde distal-to-proximal blood flow predisposes proximal pole scaphoid fractures to avascular nonunion."
+      ]
+    }
+  },
+  {
+    "id": "metacarpal-phalanges-hand",
+    "name": "Metacarpals & Phalanges of Hand (19 Bones)",
+    "latinName": "Ossa metacarpi et phalanges manus",
+    "aliases": [
+      "metacarpals & phalanges of hand (19 bones)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "forearms",
+    "meshPatterns": [
+      "^(First|Second|Third|Fourth|Fifth) metacarpal bone\\.",
+      "^(Proximal|Middle|Distal) phalanx of .* finger of hand\\."
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint"
+    ],
+    "relatedExerciseIds": [
+      "conventional-deadlift",
+      "pull-up"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb and Metacarpal bones.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Metacarpal bones",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Metacarpal_bones",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Five slender palm bones fanning out from wrist to knuckles (1–5, thumb to pinky), extending into 14 finger bones (2 in the thumb, 3 in each finger).",
+      "whatItDoes": "Creates both delicate thumb opposition precision and deep wrap-around grip crushing power on bars, dumbbells, and rings.",
+      "bestExercises": [
+        "Double-Overhand Deadlift Holds, Pull-Ups, Dead Hangs & Farmer's Carries"
+      ],
+      "commonMistakes": [
+        "Squeezing thumb/knuckles awkwardly in extreme hook-grip shock without gradual acclimatization"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "4th and 5th metacarpals flex gently forward during power gripping ('cupping') to lock thick bars securely against your palm.",
+      "formCues": [
+        "Wrap thumb firmly around index/middle fingers when gripping free weights for maximal neural security"
+      ],
+      "regressions": [
+        "Bar Dead Hang"
+      ],
+      "progressions": [
+        "Conventional Deadlift",
+        "Pull-Up"
+      ],
+      "alternatives": [
+        "Wrist Curl"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "5 metacarpals (heads form knuckles); 14 phalanges (proximal/distal in pollex; proximal/middle/distal in digits 2–5)"
+      ],
+      "insertion": [
+        "Attachments for extensor/flexor carpi radialis/ulnaris, FDS, FDP, extensor digitorum, plus thumb and hypothenar intrinsics"
+      ],
+      "nerveSupply": "Median, ulnar, and radial digital branches",
+      "bloodSupply": "Superficial/deep palmar arterial arches and dorsal/palmar metacarpal arteries",
+      "actions": [
+        "First CMC saddle joint unlocks wide thumb opposition; 2nd–5th MCP/PIP/DIP hinges generate prehensile grip force"
+      ],
+      "jointTypeContext": "Carpometacarpal (CMC), metacarpophalangeal (MCP), and interphalangeal (PIP/DIP) joints",
+      "rangeOfMotionContext": "MCP flexion ~90°; PIP ~100–110°; DIP ~70–80°",
+      "clinicalNotes": [
+        "Fifth metacarpal neck fractures ('boxer's fracture') occur classically from punching impacts against solid objects."
+      ]
+    }
+  },
+  {
+    "id": "hip-bone-pelvis",
+    "name": "Hip Bone / Os Coxae (Ilium, Ischium, Pubis)",
+    "latinName": "Os coxae",
+    "aliases": [
+      "hip bone / os coxae (ilium, ischium, pubis)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "hips-glutes",
+    "meshPatterns": [
+      "^Hip bone\\."
+    ],
+    "relatedJointIds": [
+      "hip-joint",
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "barbell-hip-thrust"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.3 The Pelvic Girdle and Pelvis and Hip bone.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.3 The Pelvic Girdle and Pelvis",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Hip bone",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hip_bone",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Each massive flared pelvic half fused during teens from three distinct bones — fan-like ilium above, sitting-bone ischium back-below, and front pubic arch — meeting seamlessly in the deep hip socket.",
+      "whatItDoes": "Receives torso weight from your sacrum, forms the sturdy acetabular socket for each thigh, and anchors your glutes, abs, hip flexors, quads, hamstrings, and adductors.",
+      "bestExercises": [
+        "Squats, RDLs, Hip Thrusts, Split Squats & Core Bracing Drills"
+      ],
+      "commonMistakes": [
+        "Excessively tilting pelvis steeply anterior or tucking violently posterior ('butt wink') at the bottom of maximal squats"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Remember your pelvis is an integrated keystone ring — glutes, abs, hamstrings, and adductors pull it from 4 directions to steer spinal posture.",
+      "formCues": [
+        "Set balanced rib-over-pelvis stack ('neutral pelvis canister') before bracing heavy squats and deadlifts"
+      ],
+      "regressions": [
+        "Glute Bridge",
+        "Dead Bug"
+      ],
+      "progressions": [
+        "Barbell Back Squat",
+        "Romanian Deadlift"
+      ],
+      "alternatives": [
+        "Barbell Hip Thrust"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Iliac crest, ASIS, AIIS, PSIS, PIIS, iliac fossa, greater/lesser sciatic notches, ischial tuberosity & spine, pubic crest/tubercle/rami, acetabulum, obturator foramen"
+      ],
+      "insertion": [
+        "Massive origin canvas for gluteus maximus/medius/minimus, iliacus, TFL, rectus femoris, sartorius, hamstrings, adductors, obliques, rectus abdominis, and transversus abdominis"
+      ],
+      "nerveSupply": "Lumbosacral plexus and pelvic branches",
+      "bloodSupply": "Internal/external iliac, iliolumbar, gluteal, and obturator arterial network",
+      "actions": [
+        "Transfers bilateral upper-body load into lower limbs while anchoring pelvic floor and trunk/hip musculature"
+      ],
+      "jointTypeContext": "Sacroiliac joint posteriorly, pubic symphysis anteriorly, and deep ball-and-socket acetabulum laterally",
+      "rangeOfMotionContext": "Sex differences (wider female pelvic inlet/outlet and >80° subpubic angle vs <70° male) affect thigh Q-angle subtly",
+      "clinicalNotes": [
+        "Ischial tuberosity bears seated weight and anchors hamstrings; avulsion fractures can occur at ASIS/AIIS/ischial apophyses during explosive teen sprinting."
+      ]
+    }
+  },
+  {
+    "id": "femur",
+    "name": "Femur (Thigh Bone)",
+    "latinName": "Femur",
+    "aliases": [
+      "femur (thigh bone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "thigh",
+    "meshPatterns": [
+      "^Femur\\."
+    ],
+    "relatedJointIds": [
+      "hip-joint",
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "romanian-deadlift"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb and Femur.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Femur",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Femur",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The longest, thickest, strongest bone in the human body — spanning roughly one-quarter of your height from its ball-shaped top hip head down to twin broad knee condyles.",
+      "whatItDoes": "Slants gently inward from wider hips to centered knees (carrying a normal Q-angle), multiplying squat, sprint, deadlift, and kick leverage.",
+      "bestExercises": [
+        "Squats, Deadlifts, Split Squats & Leg Extensions/Curls (axial load maintains femoral neck bone density!)"
+      ],
+      "commonMistakes": [
+        "Forcing identical narrow straight-foot stance despite wide/retroverted femoral neck morphology"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Individual femur length relative to torso length heavily shifts how far you lean forward during a balanced squat!",
+      "formCues": [
+        "Adjust squat stance width & toe-out angle so thigh bones track comfortably down without front hip pinching"
+      ],
+      "regressions": [
+        "Goblet Squat"
+      ],
+      "progressions": [
+        "Barbell Back Squat",
+        "Romanian Deadlift"
+      ],
+      "alternatives": [
+        "Bulgarian Split Squat"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Femoral head (fovea capitis), neck, greater & lesser trochanters, intertrochanteric line/crest, gluteal tuberosity, linea aspera, adductor tubercle, medial/lateral condyles & epicondyles, patellar groove"
+      ],
+      "insertion": [
+        "Glutes, iliopsoas, deep rotators, vasti muscles, adductors, and biceps femoris short head attach directly; gastrocnemius & plantaris originate distally"
+      ],
+      "nerveSupply": "Femoral, obturator, and sciatic periosteal/articular twigs",
+      "bloodSupply": "Medial & lateral femoral circumflex arteries (critical retinacular neck ring), profunda femoris, and foveal artery",
+      "actions": [
+        "Transmits peak athletic multi-times-bodyweight impact forces between coxofemoral hip and tibiofemoral knee"
+      ],
+      "jointTypeContext": "Ball-and-socket hip joint above; tibiofemoral + patellofemoral knee joints below",
+      "rangeOfMotionContext": "Femoral anteversion angle varies ~10–20° across individuals, changing comfortable squat/deadlift toe angle",
+      "clinicalNotes": [
+        "Intracapsular femoral neck fractures risk disrupting medial femoral circumflex retinacular arteries and causing femoral head avascular necrosis.",
+        "Greater femoral Q-angle (>15°) combined with weak hip control increases lateral patellar tracking stress."
+      ]
+    }
+  },
+  {
+    "id": "patella",
+    "name": "Patella (Kneecap)",
+    "latinName": "Patella",
+    "aliases": [
+      "patella (kneecap)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "thigh",
+    "meshPatterns": [
+      "^Patella\\."
+    ],
+    "relatedJointIds": [
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "leg-extension",
+      "barbell-back-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb and Patella.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Patella",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patella",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Your body's largest floating sesamoid bone embedded directly inside the front quadriceps tendon, sliding vertically inside a smooth U-shaped groove on the thigh bone.",
+      "whatItDoes": "Lifts the quad tendon slightly forward away from the knee hinge — boosting quadriceps leverage by ~20–30% like a crane pulley while shielding the tendon from bone friction.",
+      "bestExercises": [
+        "Full-ROM Slow-Controlled Squats & Leg Extensions (builds resilient patellar articular cartilage and tendon capacity)"
+      ],
+      "commonMistakes": [
+        "Spiking jumping/running/deep squatting volume abruptly over weeks without recovery (classic 'runner's/jumper's knee')"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Notice patella ONLY articulates with the femur, NOT the tibia; balanced quad + hip abductor control keeps it gliding smoothly down the trochlear groove.",
+      "formCues": [
+        "Keep knees tracking gently in line with toes rather than diving inward during heavy squats and step-downs"
+      ],
+      "regressions": [
+        "Step-Down Control Drill"
+      ],
+      "progressions": [
+        "Seated Leg Extension Machine",
+        "Barbell Back Squat"
+      ],
+      "alternatives": [
+        "Bulgarian Split Squat"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Superior base, inferior apex, medial & lateral facets articulating with femoral patellar groove (trochlea)"
+      ],
+      "insertion": [
+        "Encased within quadriceps femoris tendon superiorly and continuous with patellar ligament inferiorly"
+      ],
+      "nerveSupply": "Femoral nerve & saphenous infrapatellar sensory twigs",
+      "bloodSupply": "Genicular anastomotic vascular ring (peripatellar plexus)",
+      "actions": [
+        "Increases quadriceps internal moment arm throughout knee extension and shields anterior femoral condyles"
+      ],
+      "jointTypeContext": "Patellofemoral saddle/gliding joint gliding ~5–7 cm superior-inferiorly with knee flexion",
+      "rangeOfMotionContext": "Patellofemoral joint reaction force rises steeply with deep knee flexion; gradual progression builds thick cartilage tolerance",
+      "clinicalNotes": [
+        "Patellofemoral pain syndrome ('runner's knee') reflects overload or lateral maltracking stress on subchondral bone; lateral femoral trochlear lip resists lateral subluxation."
+      ]
+    }
+  },
+  {
+    "id": "tibia",
+    "name": "Tibia (Shinbone)",
+    "latinName": "Tibia",
+    "aliases": [
+      "tibia (shinbone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^Tibia\\."
+    ],
+    "relatedJointIds": [
+      "knee-joint",
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "standing-calf-raise",
+      "tibialis-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb and Tibia.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Tibia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tibia",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Your second-longest bone and the thick medial weight-bearing column of your lower leg — flat on top to cradle the thigh condyles and shaped like an ankle wrench inside at the bottom.",
+      "whatItDoes": "Carries nearly 100% of vertical lower-leg compression between knee and ankle while its sharp front ridge and inner ankle knob guide every step and squat.",
+      "bestExercises": [
+        "Squats, Split Squats, Calf Raises, Running & Impact Loading (builds strong tibial cortex when ramped sensibly)"
+      ],
+      "commonMistakes": [
+        "Doubling weekly road-running mileage overnight without calf/shin shock absorption ('medial tibial stress syndrome' / shin splints)"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Watch anterior shin angle in squats: healthy tibia forward travel keeps torso upright over midfoot!",
+      "formCues": [
+        "Keep whole foot grounded cleanly so tibia glides forward naturally toward knees-over-toes bottom position"
+      ],
+      "regressions": [
+        "Tibialis Raise"
+      ],
+      "progressions": [
+        "Barbell Back Squat",
+        "Standing Calf Raise"
+      ],
+      "alternatives": [
+        "Seated Calf Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Medial/lateral plateaus, intercondylar eminence, tibial tuberosity, soleal line, interosseous border, medial malleolus, fibular notch"
+      ],
+      "insertion": [
+        "Inserts patellar ligament (tibial tuberosity), pes anserinus (sartorius, gracilis, semitendinosus), IT tract (Gerdy's tubercle), tibialis anterior/posterior, soleus"
+      ],
+      "nerveSupply": "Tibial and deep fibular periosteal branches",
+      "bloodSupply": "Nutrient branch of posterior tibial artery + anterior tibial branches",
+      "actions": [
+        "Primary axial load-bearer from femoral condyles directly down onto the talar dome"
+      ],
+      "jointTypeContext": "Tibiofemoral knee above, proximal/distal tibiofibular joints laterally, talocrural ankle mortise below",
+      "rangeOfMotionContext": "Screws smoothly ~5–10° into external rotation during terminal knee extension ('screw-home') and internal rotation on unlocking",
+      "clinicalNotes": [
+        "Distal third tibia receives relatively sparser blood supply, making distal tibial shaft fractures slower to unite; superficial anteromedial cortex lies directly subcutaneous."
+      ]
+    }
+  },
+  {
+    "id": "fibula",
+    "name": "Fibula (Lateral Calf Bone)",
+    "latinName": "Fibula",
+    "aliases": [
+      "fibula (lateral calf bone)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^Fibula\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint",
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "seated-calf-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb and Fibula.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Fibula",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fibula",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The slender outer strut alongside your shinbone — carrying almost zero vertical weight itself, instead anchoring 9 leg muscles and clamping the outer ankle bone tightly into the mortise.",
+      "whatItDoes": "Forms the protective outer wall (lateral malleolus) of your ankle joint so the talus can't slide out sideways, while stabilizing lateral knee biceps & fibularis tendons.",
+      "bestExercises": [
+        "Ankle Eversion/Stability Work, Single-Leg Calf Raises & Seated Leg Curls"
+      ],
+      "commonMistakes": [
+        "Neglecting ankle balance after an inversion sprain, risking lateral malleolus stress or chronic ankle wobble"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Common fibular nerve wraps directly around the fibular head/neck right beneath the skin — avoid tight hard straps or direct blows right below outer knee!",
+      "formCues": [
+        "Keep steady pressure across big-toe mound and pinky mound during calf raises so outer ankle mortise stays stable"
+      ],
+      "regressions": [
+        "Single-Leg Balance Hold"
+      ],
+      "progressions": [
+        "Standing Calf Raise",
+        "Seated Leg Curl"
+      ],
+      "alternatives": [
+        "Seated Calf Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Fibular head & neck, interosseous border, lateral malleolus"
+      ],
+      "insertion": [
+        "Insertion of biceps femoris and LCL proximally; origin of fibularis longus/brevis/tertius, soleus, EDL, EHL, tibialis posterior, FHL along shaft"
+      ],
+      "nerveSupply": "Superficial and deep fibular nerves wrapping around fibular neck",
+      "bloodSupply": "Fibular (peroneal) artery nutrient branch",
+      "actions": [
+        "Does not bear axial weight; stabilizes talocrural ankle mortise laterally and multiplies lower-leg muscle attachment area"
+      ],
+      "jointTypeContext": "Proximal plane + distal syndesmosis tibiofibular joints + lateral talocrural malleolar wall",
+      "rangeOfMotionContext": "Glides subtly superiorly and rotates slightly outward during end-range ankle dorsiflexion (~2–3 mm mortise widening)",
+      "clinicalNotes": [
+        "External rotation ankle injuries can fracture proximal fibula high near the knee alongside medial deltoid disruption (Maisonneuve fracture); common fibular nerve palsy at fibular neck causes foot drop."
+      ]
+    }
+  },
+  {
+    "id": "tarsal-bones",
+    "name": "Tarsal Bones (Talus, Calcaneus & Midfoot — 7 Bones)",
+    "latinName": "Ossa tarsi",
+    "aliases": [
+      "tarsal bones (talus, calcaneus & midfoot — 7 bones)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^(Talus|Calcaneus|Navicular bone|Cuboid bone|(Medial|Intermediate|Lateral) cuneiform bone)\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "tibialis-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb and Tarsus (skeleton).",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Tarsus (skeleton)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tarsus_(skeleton)",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Seven interlocking blocks forming the heel and midfoot arch: stacked talus on top, rugged calcaneus heel beneath, plus five keystone arch blocks (navicular, cuboid, and three wedge-shaped cuneiforms).",
+      "whatItDoes": "Funnel body weight safely from the vertical shin through springy arches out toward the heel and forefoot while soaking up 2.5× bodyweight running impacts.",
+      "bestExercises": [
+        "Barefoot-Style Arch Control, Standing Calf Raises (full ankle depth) & Single-Leg Balance"
+      ],
+      "commonMistakes": [
+        "Flat-footed arch collapse under heavy squats or sudden explosive barefoot sprints without progressive arch conditioning"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Check tripod foot pressure: calcaneus back, 1st metatarsal base inner-front, 5th metatarsal base outer-front — keeping talus centered!",
+      "formCues": [
+        "Distribute weight calmly across heel, big-toe mound, and pinky mound rather than rolling arches collapsed inward"
+      ],
+      "regressions": [
+        "Short-Foot Arch Lift"
+      ],
+      "progressions": [
+        "Standing Calf Raise",
+        "Barbell Back Squat"
+      ],
+      "alternatives": [
+        "Seated Calf Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Talus (no muscular insertions — transmits all shin load), calcaneus (sustentaculum tali + posterior tuberosity), navicular, cuboid (fibularis groove), 3 cuneiforms"
+      ],
+      "insertion": [
+        "Anchors calcaneal (Achilles) tendon, tibialis posterior, tibialis anterior, fibularis longus/brevis, plantar fascia, and intrinsic foot muscles"
+      ],
+      "nerveSupply": "Tibial, deep/superficial fibular, and sural nerve branches",
+      "bloodSupply": "Posterior tibial, anterior tibial/dorsalis pedis, and fibular arteries",
+      "actions": [
+        "Creates three shock-absorbing spring arches (medial longitudinal, lateral longitudinal, transverse) via cuneiform wedges and ligaments"
+      ],
+      "jointTypeContext": "Talocrural ankle above; subtalar (talocalcaneal) inversion/eversion + transverse tarsal (Chopart) & tarsometatarsal joints",
+      "rangeOfMotionContext": "Subtalar glides invert/evert foot smoothly to adapt to uneven ground and lock midfoot rigid during push-off",
+      "clinicalNotes": [
+        "The talus lacks direct muscle attachments and has tenuous retrograde vascularity (neck fracture avascular necrosis risk); prolonged arch ligament stretch leads to acquired pes planus ('flat feet')."
+      ]
+    }
+  },
+  {
+    "id": "metatarsal-phalanges-foot",
+    "name": "Metatarsals & Phalanges of Foot (19 Bones)",
+    "latinName": "Ossa metatarsi et phalanges pedis",
+    "aliases": [
+      "metatarsals & phalanges of foot (19 bones)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^(First|Second|Third|Fourth|Fifth) metatarsal bone\\.",
+      "^(Proximal|Middle|Distal) phalanx of .* finger of foot\\.",
+      "^Sesamoid bones of foot\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "bulgarian-split-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb and Metatarsal bones.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Metatarsal bones",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Metatarsal_bones",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Five sturdy forefoot levers bridging your midfoot arches to the balls of the feet, paired with 14 toe phalanges and twin sesamoids under the big toe.",
+      "whatItDoes": "Forms the wide propulsion ball of the foot so your calves and big toe push forcefully off the ground during sprints, lunges, and calf raises.",
+      "bestExercises": [
+        "Split Squats (rear-foot toe push), Standing Calf Raises (press over 1st–2nd ball), Short-Foot Splay"
+      ],
+      "commonMistakes": [
+        "Tight pointed narrow shoes squishing toes inward during everyday life or jumping abruptly into long barefoot runs (metatarsal stress fractures)"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Big-toe (1st ray) extension mobility (~65°) is required for smooth lunges and split-squat back-foot setup!",
+      "formCues": [
+        "Spread all five toes wide and keep the big toe knuckle flat during split squats and calf raises"
+      ],
+      "regressions": [
+        "Towel/Short-Foot Toe Control"
+      ],
+      "progressions": [
+        "Bulgarian Split Squat",
+        "Standing Calf Raise"
+      ],
+      "alternatives": [
+        "Tibialis Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Thick 1st metatarsal (sesamoids beneath head), longest 2nd metatarsal, prominent 5th metatarsal base tuberosity, 14 toe phalanges"
+      ],
+      "insertion": [
+        "Fibularis longus & tibialis anterior (1st MT), fibularis brevis/tertius (5th MT), intrinsic plantar/dorsal foot musculature"
+      ],
+      "nerveSupply": "Medial & lateral plantar and deep/superficial fibular branches",
+      "bloodSupply": "Dorsalis pedis and plantar metatarsal arterial arches",
+      "actions": [
+        "Supports forefoot transverse weight distribution and final rigid push-off lever in terminal gait"
+      ],
+      "jointTypeContext": "Tarsometatarsal (Lisfranc), metatarsophalangeal (MTP), and interphalangeal joints",
+      "rangeOfMotionContext": "1st MTP dorsiflexion (~60–75°) activates the windlass tightening of the plantar aponeurosis during push-off",
+      "clinicalNotes": [
+        "Repetitive unaccustomed marching/running commonly causes 2nd or 3rd metatarsal neck fatigue fractures ('march fracture'); forceful ankle inversion avulses 5th MT base via fibularis brevis."
+      ]
+    }
+  },
+  {
+    "id": "cranial-vault-base",
+    "name": "Cranium (Braincase Bones — Overview)",
+    "latinName": "Cranium (Neurocranium)",
+    "aliases": [
+      "cranium (braincase bones — overview)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Frontal|Occipital|Sphenoid|Ethmoid) bone$",
+      "^(Parietal|Temporal) bone\\.",
+      "^Sinus of ",
+      "^(Anterior|Middle|Posterior) cells of ethmoid bone\\."
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.2 The Skull and Neurocranium.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.2 The Skull",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Neurocranium",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neurocranium",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Eight interlocking flat and irregular bones forming the protective cranial vault and base around your brain: paired parietal and temporal bones plus frontal, occipital, sphenoid, and ethmoid.",
+      "whatItDoes": "Shields the brain, inner ears, and cranial nerves with jagged interlocking sutures while anchoring your jaw and neck muscles.",
+      "bestExercises": [
+        "Keep neck and jaw relaxed (avoid clenching temples brutally) during max-effort lifts"
+      ],
+      "commonMistakes": [
+        "Direct impact trauma or high-pressure neck-bridging"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Neutral cranial stacking atop C1 keeps unnecessary strain off occipital suboccipitals and SCM.",
+      "formCues": [
+        "Keep eyes forward-neutral matching spine angle instead of craning backward on squats or deadlifts"
+      ],
+      "regressions": [
+        "Wall Posture Stack"
+      ],
+      "progressions": [
+        "Cervical Chin Tuck"
+      ],
+      "alternatives": [
+        "Conventional Deadlift"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Suture interlocks (coronal, sagittal, lambdoid, squamous), mastoid process, zygomatic arch, external occipital protuberance, sella turcica, cribriform plate"
+      ],
+      "insertion": [
+        "Origin of temporalis, frontalis, occipitalis; insertion of sternocleidomastoid, trapezius, splenius capitis, longissimus capitis"
+      ],
+      "nerveSupply": "Trigeminal and meningeal sensory supply; cranial foramina transmit CN I–XII",
+      "bloodSupply": "Middle meningeal artery (deep to pterion) and superficial temporal/occipital branches",
+      "actions": [
+        "Rigid protective cranial cavity divided internally into anterior, middle, and posterior fossae"
+      ],
+      "jointTypeContext": "Fibrous sutures (synarthroses) and atlanto-occipital joint below",
+      "rangeOfMotionContext": "Immobile protective cranial box except atlanto-occipital nodding at occipital condyles",
+      "clinicalNotes": [
+        "OpenStax 7.2 highlights the pterion (H-shaped junction of frontal, parietal, sphenoid, and squamous temporal bones) as the thinnest cranial point overlying the anterior division of the middle meningeal artery."
+      ]
+    }
+  },
+  {
+    "id": "facial-jaw-bones",
+    "name": "Facial Bones & Mandible (Viscerocranium)",
+    "latinName": "Ossa faciei",
+    "aliases": [
+      "facial bones & mandible (viscerocranium)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Mandible|Vomer)$",
+      "^Maxilla\\.",
+      "^(Zygomatic|Nasal|Lacrimal|Palatine|Inferior nasal concha) bone\\."
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.2 The Skull and Facial skeleton.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.2 The Skull",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Facial skeleton",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Facial_skeleton",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Fourteen bones shaping the face, nose, palate, and jaws — topped by thirteen fixed facial bones and the single mobile U-shaped lower jaw (mandible).",
+      "whatItDoes": "Houses the upper and lower teeth, orbits, and nasal passages, giving leverage for chewing via the temporomandibular joint (TMJ).",
+      "bestExercises": [
+        "Soft tongue-to-palate light jaw relaxation instead of violent teeth-clenching under barbells"
+      ],
+      "commonMistakes": [
+        "Grinding jaw furiously during lifting sets (often worsens masseter/TMJ tightness)"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Gentle mouthguard awareness only for contact sports; otherwise keep jaw relaxed during heavy sets.",
+      "formCues": [
+        "Keep teeth slightly parted behind closed lips during strenuous presses and deadlifts"
+      ],
+      "regressions": [
+        "Gentle TMJ Controlled Opening"
+      ],
+      "progressions": [
+        "Cervical Chin Tuck"
+      ],
+      "alternatives": [
+        "Chest-Supported Dumbbell Row"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Mandibular condyle & coronoid process, zygomatic arch, maxillary hard palate, nasal septum (vomer + ethmoid), lacrimal canal"
+      ],
+      "insertion": [
+        "Insertion of masseter, temporalis, medial & lateral pterygoids; origin of facial expression muscles"
+      ],
+      "nerveSupply": "Trigeminal nerve (V2 maxillary and V3 mandibular divisions)",
+      "bloodSupply": "Facial, maxillary, and superficial temporal arteries",
+      "actions": [
+        "Moves mandible in hinging + anterior gliding at TMJ during speech and mastication"
+      ],
+      "jointTypeContext": "Bilateral temporomandibular (TMJ) synovial hinge-gliding joints with articular discs",
+      "rangeOfMotionContext": "Pain-free jaw opening typically clears ~40–55 mm interincisal gap",
+      "clinicalNotes": [
+        "Mandibular condyle articulates with mandibular fossa and articular tubercle of temporal bone; TMJ articular disc prevents painful bone-on-bone grinding."
+      ]
+    }
+  },
+  {
+    "id": "teeth-dentition",
+    "name": "Adult Dentition (Teeth — Overview)",
+    "latinName": "Dentes",
+    "aliases": [
+      "adult dentition (teeth — overview)"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Upper|Lower) (medial|lateral|canine|first|second)"
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.2 The Skull and Human tooth.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.2 The Skull",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Human tooth",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_tooth",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Paired upper (maxillary) and lower (mandibular) dental arches containing incisors, canines, premolars, and molars anchored into alveolar sockets by periodontal ligaments.",
+      "whatItDoes": "Slices and grinds food for nutrition while distributing heavy biting forces cleanly into the jaws.",
+      "bestExercises": [
+        "Protect dentition with proper fitted mouthguards in contact/combat sports"
+      ],
+      "commonMistakes": [
+        "Clenching maximally bare-toothed under heavy powerlifting grinds (use soft sport guard only if prone to clenching)"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Avoid hard bar contact or teeth grinding between lifting sets.",
+      "formCues": [
+        "Rest tip of tongue lightly behind upper front teeth so jaw stays relaxed"
+      ],
+      "regressions": [
+        "Breathing Reset"
+      ],
+      "progressions": [
+        "Diaphragmatic Bracing"
+      ],
+      "alternatives": [
+        "Cervical Chin Tuck"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Mounted inside maxillary and mandibular alveolar sockets via fibrous gomphoses"
+      ],
+      "insertion": [
+        "No direct muscle insertions; moved jointly with mandible and maxilla"
+      ],
+      "nerveSupply": "Superior and inferior alveolar branches of trigeminal nerve (CN V2/V3)",
+      "bloodSupply": "Superior & inferior alveolar arteries",
+      "actions": [
+        "Mechanical mastication (incisors shear, canines tear, premolars/molars crush)"
+      ],
+      "jointTypeContext": "Peg-in-socket fibrous joints (gomphoses)",
+      "rangeOfMotionContext": "Physiologic microscopic cushioning via periodontal ligament",
+      "clinicalNotes": [
+        "Group-overview anatomical entry mapping adult incisor, canine, premolar, and molar meshes within the skeletal layer."
+      ]
+    }
+  },
+  {
+    "id": "larynx-hyoid-ear-cartilage",
+    "name": "Hyoid, Laryngeal & Nasal Cartilages & Ossicles",
+    "latinName": "Os hyoideum et cartilagines laryngis",
+    "aliases": [
+      "hyoid, laryngeal & nasal cartilages & ossicles"
+    ],
+    "category": "bone",
+    "layer": "bones",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Hyoid bone|Cricoid cartilage|Thyroid cartilage|Nasal septal cartilage)$",
+      "^(Arytenoid|Corniculate|Major alar|Lateral process of nasal septal) (cartilage|cartilage of nasal)",
+      "^Lateral process of nasal septal cartilage\\.",
+      "^(Malleus|Incus|Stapes)\\."
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "diaphragmatic-bracing"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against Anatomy and Physiology 2e — 7.1 Divisions of the Skeletal System and Hyoid bone.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.1 Divisions of the Skeletal System",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Hyoid bone",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyoid_bone",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The U-shaped floating hyoid neck bone (the only bone not touching another bone), delicate middle-ear ossicles, plus airway-protecting laryngeal and nasal cartilages.",
+      "whatItDoes": "Hyoid suspends the tongue and voice box via suprahyoid/infrahyoid muscles while laryngeal thyroid/cricoid cartilages keep your airway open during hard breathing.",
+      "bestExercises": [
+        "Nasal diaphragmatic recovery breathing between sets"
+      ],
+      "commonMistakes": [
+        "Holding stiff choked throat valsava pressure high in the larynx instead of low in the diaphragm/abs"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded safely through compound skeletal loading (progressive resistance training supports bone mineral density)",
+      "reps": "5–15 controlled reps across relevant lifts",
+      "frequency": "2–3× / week progressive loading",
+      "programmingNote": "Group-overview covering small head/neck cartilages, hyoid, and auditory ossicles housed in Z-Anatomy bones layer.",
+      "formCues": [
+        "Keep throat soft during nasal inhales between heavy working sets"
+      ],
+      "regressions": [
+        "Nasal Recovery Breathing"
+      ],
+      "progressions": [
+        "Diaphragmatic Bracing"
+      ],
+      "alternatives": [
+        "Cervical Chin Tuck"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Hyoid suspended from styloid processes via stylohyoid ligaments; laryngeal thyroid, cricoid, paired arytenoid/corniculate cartilages; malleus-incus-stapes ossicular chain"
+      ],
+      "insertion": [
+        "Anchors suprahyoid (digastric, mylohyoid, geniohyoid, stylohyoid) and infrahyoid strap muscles plus intrinsic vocal-fold muscles"
+      ],
+      "nerveSupply": "Vagus (laryngeal), hypoglossal/C1, and trigeminal/facial twigs",
+      "bloodSupply": "Superior & inferior thyroid and lingual arterial branches",
+      "actions": [
+        "Protects patent airway, elevates during swallowing to tuck epiglottis, and transmits eardrum sound vibrations"
+      ],
+      "jointTypeContext": "Cricothyroid & cricoarytenoid synovial joints; incudomalleolar & incudostapedial ear joints",
+      "rangeOfMotionContext": "Subtle vertical/tilting laryngeal excursions during phonation and swallowing",
+      "clinicalNotes": [
+        "Hyoid bone hangs uniquely free of bony joints, slung entirely by muscles and ligaments; thyroid/cricoid landmarks anchor emergency airway access (cricothyrotomy)."
+      ]
+    }
+  }
+]

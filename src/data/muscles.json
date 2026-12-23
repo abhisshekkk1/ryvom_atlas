@@ -6794,5 +6794,1208 @@
         "Often harvested as a thin autologous tendon graft; its long white tendon sandwiched between gastrocnemius and soleus was historically nicknamed 'the freshman's nerve' in anatomy dissection."
       ]
     }
+  },
+  {
+    "id": "extensor-digitorum-longus-group",
+    "name": "Extensor Digitorum Longus & Brevis (+ Fibularis Tertius)",
+    "latinName": "Musculus extensor digitorum longus et brevis",
+    "aliases": [
+      "extensor digitorum longus & brevis (+ fibularis tertius)",
+      "musculus extensor digitorum longus et brevis"
+    ],
+    "category": "muscle",
+    "layer": "muscles-superficial",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^Extensor digitorum (longus|brevis)\\.",
+      "^Fibularis tertius muscle\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "tibialis-raise",
+      "standing-calf-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Extensor digitorum longus muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Long anterior shin and small dorsal foot muscles that lift toes 2–5 upward and assist dorsiflexion.",
+      "whatItDoes": "Pulls the lesser toes upward so your forefoot clears the ground during walking, running, and uphill strides.",
+      "bestExercises": [
+        "Tibialis Raise",
+        "Barefoot Toe-Splay & Toe-Extension Drills",
+        "Single-Leg Balance on Firm Floor"
+      ],
+      "commonMistakes": [
+        "Letting tight rigid shoes block toe extension during warm-ups or hammering steep downhill running without shin conditioning"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "15–20 controlled reps",
+      "frequency": "2× / week",
+      "formCues": [
+        "Lift both the forefoot and lateral toes straight up toward the shin without curling the toes under"
+      ],
+      "regressions": [
+        "Seated Heel-Pivot Toe Lifts"
+      ],
+      "progressions": [
+        "Wall-Supported Tibialis Raise (long lever)"
+      ],
+      "alternatives": [
+        "Resisted Band Dorsiflexion"
+      ],
+      "programmingNote": "Trained synergistically alongside tibialis anterior in full-range ankle dorsiflexion work."
+    },
+    "medical": {
+      "origin": [
+        "EDL: Lateral condyle of tibia, upper three-quarters of anterior fibula, and interosseous membrane",
+        "Fibularis tertius: Distal anterior fibula and interosseous membrane; EDB: Dorsal calcaneus"
+      ],
+      "insertion": [
+        "EDL/EDB: Middle and distal phalanges of digits 2–5 via dorsal extensor expansions",
+        "Fibularis tertius: Dorsal base of fifth metatarsal"
+      ],
+      "nerveSupply": "Deep fibular (peroneal) nerve (L4–S1)",
+      "bloodSupply": "Anterior tibial artery (via anterior tibial recurrent and dorsalis pedis branches)",
+      "actions": [
+        "Extends lateral four toes (metatarsophalangeal and interphalangeal joints)",
+        "Assists ankle dorsiflexion and foot eversion (especially fibularis tertius)"
+      ],
+      "clinicalNotes": [
+        "Shares the tight anterior compartment with tibialis anterior and EHL; susceptible to anterior shin splints or compartment pressure buildup with sudden running volume spikes."
+      ],
+      "jointTypeContext": "Crosses talocrural hinge and midfoot/toe extensor expansions in the anterior compartment of the leg"
+    }
+  },
+  {
+    "id": "extensor-digiti-minimi",
+    "name": "Extensor Digiti Minimi",
+    "latinName": "Musculus extensor digiti minimi",
+    "aliases": [
+      "extensor digiti minimi",
+      "musculus extensor digiti minimi"
+    ],
+    "category": "muscle",
+    "layer": "muscles-superficial",
+    "region": "forearms",
+    "meshPatterns": [
+      "^Extensor digiti minimi\\."
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint",
+      "elbow-joint"
+    ],
+    "relatedExerciseIds": [
+      "wrist-extension",
+      "hammer-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Muscles of the forearm / Extensor digitorum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "A slender posterior forearm muscle giving the little finger independent extension even when neighboring fingers stay curled.",
+      "whatItDoes": "Straightens the fifth finger and helps extend the wrist alongside the main finger extensors.",
+      "bestExercises": [
+        "Wrist Extension",
+        "Extensor Band Finger Openings"
+      ],
+      "commonMistakes": [
+        "Ignoring extensor balance after high-volume barbell gripping and pull-ups"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "15–20 reps",
+      "frequency": "2× / week",
+      "formCues": [
+        "Open all five fingers symmetrically against light band tension with neutral wrists"
+      ],
+      "regressions": [
+        "Bodyweight Finger-Extension Taps"
+      ],
+      "progressions": [
+        "Rubber-Band Finger Extensions + Wrist Extension"
+      ],
+      "alternatives": [
+        "Plate Pinch & Wrist Roller Extensions"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Common extensor tendon from the lateral epicondyle of the humerus and adjacent intermuscular septum"
+      ],
+      "insertion": [
+        "Extensor expansion of the fifth digit (joining the extensor digitorum tendon on the little finger)"
+      ],
+      "nerveSupply": "Posterior interosseous nerve (continuation of deep branch of radial nerve, C7–C8)",
+      "bloodSupply": "Posterior interosseous artery",
+      "actions": [
+        "Extends the fifth digit (especially at the metacarpophalangeal joint)",
+        "Assists radiocarpal wrist extension"
+      ],
+      "clinicalNotes": [
+        "Allows the little finger to extend independently while fingers 3–4 flex; its isolated tendon belly can be palpated ulnar to extensor digitorum."
+      ],
+      "jointTypeContext": "Runs through the fifth dorsal extensor compartment of the wrist beneath the extensor retinaculum"
+    }
+  },
+  {
+    "id": "masseter-temporalis-superficial",
+    "name": "Masseter (Superficial Part) & Temporalis",
+    "latinName": "Musculus masseter (pars superficialis) et musculus temporalis",
+    "aliases": [
+      "masseter (superficial part) & temporalis",
+      "musculus masseter (pars superficialis) et musculus temporalis"
+    ],
+    "category": "muscle",
+    "layer": "muscles-superficial",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Superficial part of masseter|Temporalis muscle)\\."
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Masseter muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masseter_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The primary superficial jaw-closing muscles along the cheek angle and side of the skull.",
+      "whatItDoes": "Elevates and clenches the lower jaw forcefully for biting and chewing, and pulls the mandible backward via posterior temporalis fibers.",
+      "bestExercises": [
+        "Gentle Cervical Chin Tuck with relaxed jaw",
+        "Controlled Nasal Diaphragmatic Bracing (unclenched teeth)"
+      ],
+      "commonMistakes": [
+        "Clenching teeth forcefully during maximal deadlifts or squats, driving TMJ soreness and tension headaches"
+      ]
+    },
+    "trainer": {
+      "sets": "Relaxation / postural habit cues",
+      "reps": "Monitor jaw rest position between heavy sets",
+      "frequency": "Daily awareness during lifts",
+      "formCues": [
+        "Rest tongue lightly on the palate with lips closed and teeth slightly apart during submaximal sets"
+      ],
+      "regressions": [
+        "Gentle Jaw Opening & Lateral Relaxation"
+      ],
+      "progressions": [
+        "Postural Neck Endurance with neutral TMJ"
+      ],
+      "alternatives": [
+        "Awareness coaching during Bracing"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Superficial masseter: Maxillary process of zygomatic bone and anterior two-thirds of inferior zygomatic arch",
+        "Temporalis: Temporal fossa of parietal, frontal, sphenoid, and temporal bones + temporal fascia"
+      ],
+      "insertion": [
+        "Masseter: Lateral surface of angle and lower ramus of mandible",
+        "Temporalis: Coronoid process and anterior border of mandibular ramus"
+      ],
+      "nerveSupply": "Mandibular division of trigeminal nerve (CN V3) via masseteric and deep temporal branches",
+      "bloodSupply": "Maxillary artery branches (masseteric and deep temporal arteries) and transverse facial artery",
+      "actions": [
+        "Strongly elevates the mandible to close the jaw and generate bite force",
+        "Posterior horizontal fibers of temporalis retract the protruded mandible; superficial masseter slightly protrudes"
+      ],
+      "clinicalNotes": [
+        "Masseter develops high physiological cross-sectional force relative to size; chronic nocturnal or lifting bruxism frequently refers pain to the temple (temporalis) and TMJ capsule."
+      ],
+      "jointTypeContext": "Acts across the bilateral temporomandibular joints (TMJ — synovial modified hinge + gliding)"
+    }
+  },
+  {
+    "id": "facial-expression-muscles",
+    "name": "Muscles of Facial Expression & Scalp",
+    "latinName": "Musculi faciei",
+    "aliases": [
+      "muscles of facial expression & scalp",
+      "musculi faciei"
+    ],
+    "category": "muscle",
+    "layer": "muscles-superficial",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Corrugator supercilii|Depressor anguli oris|Depressor labii inferioris|Frontalis muscle|Levator anguli oris|Levator labii superioris|Levator nasolabialis|Mentalis muscle|Nasalis muscle|Occipitalis muscle|Orbicularis oris muscle|(Orbital|Palpebral) part of orbicularis oculi|Platysma|Procerus muscle|Risorius muscle|Zygomaticus (major|minor) muscle)\\."
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Anatomy — Facial & scalp musculature overview",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masseter_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Cutaneous muscles inserting directly into facial skin and scalp aponeurosis to blink, speak, purse lips, and convey expression.",
+      "whatItDoes": "Moves the eyebrows, eyelids, nose, lips, and superficial neck skin rather than hinged limb joints.",
+      "bestExercises": [
+        "Not resistance-trained; keep platysma and facial muscles relaxed during neck and upper-back training"
+      ],
+      "commonMistakes": [
+        "Grimacing or tensing superficial platysma fibers tightly on neck-flexion or pressing work"
+      ]
+    },
+    "trainer": {
+      "sets": "Not resistance-trained",
+      "reps": "Relaxed neck/face posture during lifts",
+      "frequency": "Daily awareness",
+      "formCues": [
+        "Keep forehead and jawline soft during heavy bracing so neck load stays on true deep stabilizers"
+      ],
+      "regressions": [
+        "Unweighted Cervical Chin Tuck"
+      ],
+      "progressions": [
+        "Postural Neck Alignment under load"
+      ],
+      "alternatives": [
+        "Diaphragmatic Bracing"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Facial skull periosteum, epicranial aponeurosis (occipitofrontalis), and pectoral/deltoid subcutaneous fascia (platysma)"
+      ],
+      "insertion": [
+        "Dermis of facial skin around eyes, nose, and mouth, modiolus at lip corners, and lower border of mandible"
+      ],
+      "nerveSupply": "Facial nerve (CN VII) — temporal, zygomatic, buccal, marginal mandibular, and cervical branches",
+      "bloodSupply": "Facial artery, superficial temporal artery, and supraorbital/infraorbital branches",
+      "actions": [
+        "Closes eyelids (orbicularis oculi) and compresses/purses lips for speech and swallowing (orbicularis oris)",
+        "Raises brows (frontalis), elevates lip corners (zygomaticus major), and tenses anterior neck skin (platysma)"
+      ],
+      "clinicalNotes": [
+        "Clinical distinction: Bell palsy (peripheral CN VII lesion) weakens both upper and lower ipsilateral face (including frontalis/orbicularis oculi), whereas an upper motor neuron lesion typically spares upper forehead wrinkling."
+      ]
+    }
+  },
+  {
+    "id": "deep-forearm-thumb-extrinsics",
+    "name": "Deep Forearm Flexors, Pronator Quadratus & Thumb Extrinsics",
+    "latinName": "Musculi profundi antebrachii",
+    "aliases": [
+      "deep forearm flexors, pronator quadratus & thumb extrinsics",
+      "musculi profundi antebrachii"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "forearms",
+    "meshPatterns": [
+      "^(Flexor digitorum profundus|Flexor pollicis longus|Pronator quadratus|Abductor pollicis longus|Extensor pollicis longus|Extensor pollicis brevis|Extensor indicis)\\."
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint",
+      "elbow-joint"
+    ],
+    "relatedExerciseIds": [
+      "wrist-curl",
+      "wrist-extension",
+      "hammer-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Flexor digitorum profundus muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Deep forearm muscles closing the fingertips forcefully onto bars, rotating the distal forearm inward, and extending/abducting the thumb.",
+      "whatItDoes": "Powers fingertip crushing grip on deadlifts and pull-ups, stabilizes distal ulna-radius pronation, and positions the thumb and index finger.",
+      "bestExercises": [
+        "Wrist Curl",
+        "Farmer Carries / Dead Hangs",
+        "Hammer Curl"
+      ],
+      "commonMistakes": [
+        "Using straps for every warm-up set and underdeveloping fingertip flexor endurance"
+      ]
+    },
+    "trainer": {
+      "sets": "2–4 sets",
+      "reps": "10–20 controlled reps or 20–40s loaded holds",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Curl fingertips around the bar before locking wrists neutral on pulls and carries"
+      ],
+      "regressions": [
+        "Towel or Dumbbell Pinch Holds"
+      ],
+      "progressions": [
+        "Dead Hangs & Thick-Bar Hammer Curls"
+      ],
+      "alternatives": [
+        "Wrist Curl"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Deep anterior (FDP, FPL, pronator quadratus): Anterior ulna, anterior radius, and interosseous membrane",
+        "Deep posterior (APL, EPL, EPB, extensor indicis): Posterior ulna, radius, and interosseous membrane"
+      ],
+      "insertion": [
+        "Distal phalanges of fingers 2–5 (FDP) and thumb (FPL/EPL), distal anterior radius (PQ), first metacarpal/proximal thumb phalanx (APL/EPB), index extensor expansion (EI)"
+      ],
+      "nerveSupply": "Anterior: Anterior interosseous nerve (median nerve, except ulnar half of FDP via ulnar nerve C8–T1); Posterior: Posterior interosseous nerve (radial C7–C8)",
+      "bloodSupply": "Anterior and posterior interosseous arteries (from common interosseous off ulnar artery)",
+      "actions": [
+        "Flexes distal interphalangeal joints (FDP) and thumb IP joint (FPL) for strong fingertip grip",
+        "Pronates forearm (pronator quadratus) and abducts/extends thumb & index finger (APL, EPB, EPL, EI)"
+      ],
+      "clinicalNotes": [
+        "FDP is the sole muscle flexing the DIP joint; avulsion from a jersey tackle causes 'jersey finger' (commonly ring finger). EPL/EPB/APL tendons form the borders of the anatomical snuffbox over the scaphoid."
+      ]
+    }
+  },
+  {
+    "id": "deep-hip-external-rotators",
+    "name": "Deep Hip External Rotators (Obturator, Gemelli & Quadratus Femoris)",
+    "latinName": "Musculi rotatores laterales coxae profundi",
+    "aliases": [
+      "deep hip external rotators (obturator, gemelli & quadratus femoris)",
+      "musculi rotatores laterales coxae profundi"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "hips-glutes",
+    "meshPatterns": [
+      "^(\\(?Adductor minimus\\)?|Obturator (internus|externus)|Superior gemellus muscle|Inferior gemellus muscle|Quadratus femoris muscle)\\."
+    ],
+    "relatedJointIds": [
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "clamshell-band-walk",
+      "bulgarian-split-squat",
+      "barbell-back-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Internal obturator muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internal_obturator_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The deep posterior cuff of six short rotators (joining piriformis) wrapping tightly behind the hip capsule.",
+      "whatItDoes": "Centres the femoral head cleanly inside the acetabulum and externally rotates or abducts the thigh during single-leg balance and squats.",
+      "bestExercises": [
+        "Clamshell & Monster Band Walk",
+        "Bulgarian Split Squat (pelvis square)",
+        "Single-Leg RDL"
+      ],
+      "commonMistakes": [
+        "Letting stance knee dive inward under load instead of actively rooting the femur outward"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "12–20 controlled reps per side",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Screw the planted foot gently outward into the floor without rolling the big toe up"
+      ],
+      "regressions": [
+        "Side-Lying Clamshell"
+      ],
+      "progressions": [
+        "Banded Single-Leg Hinge / Bulgarian Split Squat"
+      ],
+      "alternatives": [
+        "Seated Banded Hip External Rotation"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Pelvic obturator membrane & bony margins (obturator internus/externus), ischial spine & tuberosity (gemelli, quadratus femoris), inferior pubic ramus (adductor minimus)"
+      ],
+      "insertion": [
+        "Medial aspect of greater trochanter & trochanteric fossa (obturators/gemelli), intertrochanteric crest quadrate tubercle (quadratus femoris), linea aspera (adductor minimus)"
+      ],
+      "nerveSupply": "Nerve to obturator internus (L5–S1), nerve to quadratus femoris (L4–S1), and obturator nerve posterior branch (obturator externus / adductor minimus, L3–L4)",
+      "bloodSupply": "Obturator artery and medial femoral circumflex / inferior gluteal arteries",
+      "actions": [
+        "Externally rotates the extended femur and abducts/stabilizes the flexed hip joint",
+        "Provides dynamic posterior cuff compression keeping the femoral head centered"
+      ],
+      "clinicalNotes": [
+        "Because the sciatic nerve descends immediately superficial to the gemelli, obturator internus, and quadratus femoris (deep to piriformis), deep gluteal tightness or spasm can irritate the nerve."
+      ],
+      "jointTypeContext": "Spans directly posterior/inferior across the synovial ball-and-socket hip joint"
+    }
+  },
+  {
+    "id": "deep-leg-toe-flexors-extensors",
+    "name": "Deep Toe Flexors & Great-Toe Extensors (FDL, FHL, EHL, EHB)",
+    "latinName": "Musculi flexores et extensores hallucis et digitorum",
+    "aliases": [
+      "deep toe flexors & great-toe extensors (fdl, fhl, ehl, ehb)",
+      "musculi flexores et extensores hallucis et digitorum"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^(Flexor digitorum longus|Flexor hallucis longus|Extensor hallucis longus|Extensor hallucis brevis)\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "tibialis-raise",
+      "bulgarian-split-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Extensor digitorum longus muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Deep lower-leg muscles guiding the big toe and lesser toes — anchoring toe-off propulsion and big-toe clearance.",
+      "whatItDoes": "Presses the big toe down into the floor to stiffen the arch for push-off and lifts the big toe clean during walking swing.",
+      "bestExercises": [
+        "Standing Calf Raise (slow full push-off through big toe)",
+        "Tibialis Raise",
+        "Barefoot Split-Squat Big-Toe Anchoring"
+      ],
+      "commonMistakes": [
+        "Rolling off the outer foot border during calf raises instead of pushing cleanly through the first metatarsal head and great toe"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "12–20 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Keep the mound under the big toe pressed firmly into the platform through every calf-raise rep"
+      ],
+      "regressions": [
+        "Short-Foot Arch Isometric & Big-Toe Yoga Lifts"
+      ],
+      "progressions": [
+        "Single-Leg Standing Calf Raise"
+      ],
+      "alternatives": [
+        "Seated Calf Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "FHL/FDL: Posterior fibula (FHL) and posterior tibia (FDL); EHL: Middle anterior fibula & interosseous membrane; EHB: Dorsal calcaneus"
+      ],
+      "insertion": [
+        "Plantar distal phalanx of great toe (FHL) and digits 2–5 (FDL); dorsal distal/proximal phalanx of great toe (EHL/EHB)"
+      ],
+      "nerveSupply": "Posterior flexors (FDL, FHL): Tibial nerve (S2–S3); Anterior/dorsal extensors (EHL, EHB): Deep fibular nerve (L4–S1)",
+      "bloodSupply": "Posterior tibial / fibular arteries (flexors) and anterior tibial / dorsalis pedis arteries (extensors)",
+      "actions": [
+        "Flexes the great toe and lesser toes and reinforces ankle plantarflexion & inversion (FDL, FHL)",
+        "Extends the great toe (MTP/IP) and assists ankle dorsiflexion (EHL)"
+      ],
+      "clinicalNotes": [
+        "FHL passes posterior to the talus between medial/lateral tubercles and under the sustentaculum tali, supporting the medial longitudinal arch alongside tibialis posterior."
+      ]
+    }
+  },
+  {
+    "id": "intercostal-thoracic-respiratory-muscles",
+    "name": "Intercostals, Subclavius & Posterior Serrati (Ribcage Musculature)",
+    "latinName": "Musculi intercostales et thoracis",
+    "aliases": [
+      "intercostals, subclavius & posterior serrati (ribcage musculature)",
+      "musculi intercostales et thoracis"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "spine-thorax",
+    "meshPatterns": [
+      "^((External|Internal|Innermost) intercostal muscles|Transversus thoracis muscle|Serratus posterior (superior|inferior) muscle|Levatores (breves|longi) costarum|Subclavius muscle)\\."
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "diaphragmatic-bracing",
+      "pull-up"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Intercostal muscles",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intercostal_muscles",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Layered rib-space muscles and subclavius stabilizing the thoracic wall during breathing, bracing, and overhead loading.",
+      "whatItDoes": "Expands or compresses intercostal spaces 360° around the ribcage so breathing and intra-abdominal trunk bracing stay synchronized.",
+      "bestExercises": [
+        "Diaphragmatic Bracing (360° rib-cage expansion)",
+        "90/90 Breathing with gentle rib-down exhale",
+        "Controlled Dead-Bug bracing"
+      ],
+      "commonMistakes": [
+        "Flaring lower ribs skyward under overhead press load instead of keeping the ribcage stacked cleanly over the pelvis"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "5–8 slow breath cycles per set",
+      "frequency": "2–4× / week warm-up",
+      "formCues": [
+        "Expand ribs gently outward into your sides on inhale, then exhale ribs slightly downward before tightening abs"
+      ],
+      "regressions": [
+        "Supine Crooked-Lying Diaphragmatic Breathing"
+      ],
+      "progressions": [
+        "Dead Bug & Overhead Press rib-stacked bracing"
+      ],
+      "alternatives": [
+        "Pallof Press"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Intercostals & levatores costarum: Inferior borders of upper ribs / thoracic transverse processes",
+        "Transversus thoracis: Posterior sternum; Serratus posterior: C7–T3 & T11–L2 spinous processes; Subclavius: 1st rib junction"
+      ],
+      "insertion": [
+        "Superior border of rib below (external/internal/innermost intercostals & levatores), costal cartilages 2–6 (transversus thoracis), ribs 2–5 & 9–12 (serrati), inferior clavicle groove (subclavius)"
+      ],
+      "nerveSupply": "Intercostal nerves (T1–T11), subcostal nerve (T12), posterior rami of thoracic nerves (levatores costarum), and nerve to subclavius (C5–C6)",
+      "bloodSupply": "Posterior and anterior intercostal arteries (from thoracic aorta and internal thoracic artery); thoracoacromial clavicular branch (subclavius)",
+      "actions": [
+        "External intercostals elevate ribs during quiet/forced inspiration; internal intercostals (interosseous part) & transversus thoracis depress ribs during forced expiration",
+        "Subclavius depresses and anchors the clavicle medially, protecting underlying subclavian vessels"
+      ],
+      "clinicalNotes": [
+        "The intercostal neurovascular bundle (vein, artery, nerve — VAN from top down) travels inside the costal groove strictly between the internal and innermost intercostal layers."
+      ]
+    }
+  },
+  {
+    "id": "intrinsic-hand-muscles",
+    "name": "Intrinsic Hand Muscles (Thenar, Hypothenar, Lumbricals & Interossei)",
+    "latinName": "Musculi manus",
+    "aliases": [
+      "intrinsic hand muscles (thenar, hypothenar, lumbricals & interossei)",
+      "musculi manus"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "hand-foot",
+    "meshPatterns": [
+      "^(Abductor digiti minimi of hand|Abductor pollicis brevis|(Deep|Superficial) head of flexor pollicis brevis|Dorsal interossei muscles of hand|Flexor digiti minimi of hand|Lumbrical muscles of hand|(Oblique|Transverse) head of adductor pollicis|Opponens digiti minimi muscle of hand|Opponens pollicis muscle|Palmar interossei muscles)\\."
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint"
+    ],
+    "relatedExerciseIds": [
+      "wrist-curl",
+      "hammer-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Flexor digitorum profundus muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Twenty small intrinsic hand muscles powering thumb opposition, finger spreading/squeezing, and fine pinch dexterity.",
+      "whatItDoes": "Shapes the palm around bars and dumbbells, opposes the thumb securely for hook and crush grips, and steadies delicate finger control.",
+      "bestExercises": [
+        "Plate Pinches",
+        "Towel / Fat-Grip Holds",
+        "Putty or Finger-Spread Extensor/Adductor Drills"
+      ],
+      "commonMistakes": [
+        "Death-gripping bars with elevated wrists rather than seating the load cleanly into the palm crease with thumb lock"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "15–30s pinch holds",
+      "frequency": "2× / week",
+      "formCues": [
+        "Wrap thumb snugly across fingers to seal the grip instead of open-thumb 'false grip' unless specifically trained"
+      ],
+      "regressions": [
+        "Light Two-Plate Pinch"
+      ],
+      "progressions": [
+        "Smooth-Side Heavy Plate Pinch Carries"
+      ],
+      "alternatives": [
+        "Farmer Carry"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Carpal bones, flexor retinaculum, metacarpal shafts (interossei), and FDP tendons (lumbricals)"
+      ],
+      "insertion": [
+        "Proximal phalanges, thumb/fifth metacarpals (opponens), and dorsal extensor hoods of digits 2–5"
+      ],
+      "nerveSupply": "Median nerve recurrent branch (LOAF: Lateral 2 lumbricals, Opponens pollicis, Abductor pollicis brevis, Superficial FPB) and deep branch of ulnar nerve (all remaining intrinsics, C8–T1)",
+      "bloodSupply": "Superficial and deep palmar arterial arches (radial and ulnar arteries)",
+      "actions": [
+        "Abducts, flexes, adducts, and opposes thumb & little finger for power and precision grips",
+        "Dorsal interossei abduct fingers (DAB); palmar interossei adduct (PAD); lumbricals flex MCP while extending IP joints"
+      ],
+      "clinicalNotes": [
+        "In carpal tunnel syndrome, median nerve compression selectively wastes the thenar eminence while sparing ulnar-innervated hypothenar and interosseous muscles."
+      ]
+    }
+  },
+  {
+    "id": "intrinsic-foot-muscles",
+    "name": "Intrinsic Foot Muscles (Plantar Arch Core)",
+    "latinName": "Musculi pedis",
+    "aliases": [
+      "intrinsic foot muscles (plantar arch core)",
+      "musculi pedis"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "hand-foot",
+    "meshPatterns": [
+      "^(\\(?Opponens digiti minimi muscle of foot\\)?|Abductor digiti minimi of foot|Abductor hallucis|Dorsal interossei muscles of foot|Flexor digiti minimi of foot|Flexor digitorum brevis|(Medial|Lateral) head of flexor hallucis brevis|Lumbrical muscles of foot|(Oblique|Transverse) head of adductor hallucis|Plantar interossei muscles|Quadratus plantae muscle)\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "bulgarian-split-squat",
+      "barbell-back-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Plantar fascia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plantar_fascia",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Four layered plantar muscle groups acting like a living active spring under the longitudinal and transverse arches of the foot.",
+      "whatItDoes": "Stiffens the foot tripod (heel, first and fifth metatarsal heads) so heavy squat and lunge forces transfer straight into the ground without arch collapse.",
+      "bestExercises": [
+        "Short-Foot Arch Domings",
+        "Barefoot Split Squats",
+        "Slow Full-Range Standing Calf Raises"
+      ],
+      "commonMistakes": [
+        "Scrunching the toes violently downward ('clawing') instead of gently lengthening the toes while lifting the arch"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "10–15 slow 3s holds",
+      "frequency": "3× / week warm-up",
+      "formCues": [
+        "Create three solid contact points—heel, big-toe base, little-toe base—and widen toes flat"
+      ],
+      "regressions": [
+        "Seated Short-Foot Arch Dome"
+      ],
+      "progressions": [
+        "Single-Leg Stance Tripod + Bulgarian Split Squat"
+      ],
+      "alternatives": [
+        "Standing Calf Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Calcaneal tuberosity, long plantar ligament, plantar tarsal/metatarsal bones, and FDL tendons"
+      ],
+      "insertion": [
+        "Proximal and middle phalanges of foot digits 1–5 and sesamoid bones of great toe"
+      ],
+      "nerveSupply": "Medial and lateral plantar nerves (terminal branches of tibial nerve, S1–S3)",
+      "bloodSupply": "Medial and lateral plantar arteries and plantar arterial arch (from posterior tibial artery)",
+      "actions": [
+        "Supports medial, lateral, and transverse plantar arches dynamically alongside the plantar aponeurosis",
+        "Flexes, abducts, and adducts toes to stabilize single-leg stance and push-off"
+      ],
+      "clinicalNotes": [
+        "Intrinsic foot weakness pairs with plantar fascia overload; progressive calf/arch strengthening complements load management for plantar heel pain."
+      ]
+    }
+  },
+  {
+    "id": "deep-spinal-suboccipital-neck-flexors",
+    "name": "Deep Spinal Rotators, Suboccipitals & Deep Neck Flexors",
+    "latinName": "Musculi spinae profundi et suboccipitales",
+    "aliases": [
+      "deep spinal rotators, suboccipitals & deep neck flexors",
+      "musculi spinae profundi et suboccipitales"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "spine-thorax",
+    "meshPatterns": [
+      "^(Rotatores|Interspinales (colli|thoracis|lumborum) muscles|(Dorsal|Ventral) parts of lateral intertransversarii lumborum muscles|Semispinalis (colli|thoracis) muscle|Splenius colli muscle|Obliquus (inferior|superior) capitis muscle|Rectus (posterior major|posterior minor|anterior|lateralis) capitis muscle|Longus (capitis|colli) muscle)\\."
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck",
+      "bird-dog",
+      "back-extension"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Suboccipital muscles",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suboccipital_muscles",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Segmental vertebral stabilizers, deep cervical flexors, and base-of-skull suboccipitals rich in proprioceptive sensors.",
+      "whatItDoes": "Monitors exact vertebral alignment segment by segment and tucks the upper neck cleanly instead of jutting the chin forward.",
+      "bestExercises": [
+        "Cervical Chin Tuck",
+        "Bird Dog",
+        "Dead Bug with packed neutral neck"
+      ],
+      "commonMistakes": [
+        "Jutting the chin upward toward the ceiling during heavy squats or rows, jamming the suboccipital triangle"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "8–12 slow 5s holds",
+      "frequency": "3–4× / week",
+      "formCues": [
+        "Think 'lengthen the back of the neck upward' while gently nodding the chin down half an inch"
+      ],
+      "regressions": [
+        "Supine Towel-Supported Chin Tuck"
+      ],
+      "progressions": [
+        "Prone Y/T Endurance Holds with neutral cervical alignment"
+      ],
+      "alternatives": [
+        "Bird Dog"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Vertebral transverse/spinous/articular processes, atlas/axis (C1–C2), and upper cervical bodies"
+      ],
+      "insertion": [
+        "Adjacent superior spinous/transverse processes, occipital bone inferior nuchal line, and basilar occiput (longus capitis)"
+      ],
+      "nerveSupply": "Posterior rami of spinal nerves (rotatores/semispinalis/interspinales), suboccipital nerve C1 (suboccipital triangle), and anterior cervical rami C1–C6 (longus colli/capitis)",
+      "bloodSupply": "Vertebral, deep cervical, occipital, and segmental posterior intercostal/lumbar arteries",
+      "actions": [
+        "Provides fine intersegmental proprioception, micro-extension, and contralateral rotation across vertebral motion segments",
+        "Deep neck flexors flatten cervical lordosis gently; suboccipitals extend and turn the head at C0–C2"
+      ],
+      "clinicalNotes": [
+        "Rich muscle spindle density makes suboccipitals key head-position sensors; trigger points here and upper-neck stiffness often present as cervicogenic headaches."
+      ]
+    }
+  },
+  {
+    "id": "pelvic-floor-deep-abdominal",
+    "name": "Pelvic Floor (Levator Ani, Coccygeus) & Pyramidalis",
+    "latinName": "Diaphragma pelvis et musculus pyramidalis",
+    "aliases": [
+      "pelvic floor (levator ani, coccygeus) & pyramidalis",
+      "diaphragma pelvis et musculus pyramidalis"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "core",
+    "meshPatterns": [
+      "^(Iliococcygeus muscle|Pubococcygeus muscle|Pubo-analis muscle|Coccygeus muscle|External anal sphincter|Pyramidalis muscle)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral",
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "diaphragmatic-bracing",
+      "dead-bug",
+      "barbell-back-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Levator ani",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Levator_ani",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The muscular sling forming the base of the core canister (supporting pelvic organs and coordinating intra-abdominal bracing) plus small lower-midline pyramidalis.",
+      "whatItDoes": "Acts as the bottom piston opposite the respiratory diaphragm—lifting and supporting pelvic organs during heavy bracing, squatting, and cough/impact loads.",
+      "bestExercises": [
+        "Diaphragmatic Bracing (coordinate exhale + gentle pelvic-floor lift)",
+        "Dead Bug",
+        "Paused Goblet Squat with controlled breath"
+      ],
+      "commonMistakes": [
+        "Breath-holding rigidly down against an uncoordinated pelvic floor on every light warm-up set"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets",
+      "reps": "6–10 slow breath/brace cycles",
+      "frequency": "2–4× / week",
+      "formCues": [
+        "Exhale smoothly through resistance or pair gentle upward pelvic-floor engagement with 360° abdominal bracing"
+      ],
+      "regressions": [
+        "Crooked-Lying Diaphragmatic Breathing + Pelvic Floor Coordination"
+      ],
+      "progressions": [
+        "Submaximal Front Squat / Deadlift bracing"
+      ],
+      "alternatives": [
+        "Dead Bug"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Pubic body, tendinous arch of levator ani (obturator fascia), ischial spine (coccygeus), and pubic crest (pyramidalis)"
+      ],
+      "insertion": [
+        "Perineal body, anococcygeal ligament, coccyx/lower sacrum, and lower linea alba (pyramidalis)"
+      ],
+      "nerveSupply": "Nerve to levator ani (S4), pudendal nerve branches (S2–S4), and subcostal nerve (T12) for pyramidalis",
+      "bloodSupply": "Internal pudendal and inferior gluteal/iliolumbar branches (pelvic floor); inferior epigastric artery (pyramidalis)",
+      "actions": [
+        "Supports abdominopelvic viscera against gravity and spikes in intra-abdominal pressure",
+        "Maintains urinary/fecal continence and cooperates with diaphragm and transversus abdominis during trunk stabilization"
+      ],
+      "clinicalNotes": [
+        "Works as a paired piston with the respiratory diaphragm: relaxes gently downward during relaxed diaphragmatic inhalation and recoils upward during exhalation or Valsalva bracing."
+      ]
+    }
+  },
+  {
+    "id": "mastication-hyoid-deep",
+    "name": "Deep Mastication (Pterygoids, Buccinator) & Hyoid Muscles",
+    "latinName": "Musculi masticatorii profundi et hyoidei",
+    "aliases": [
+      "deep mastication (pterygoids, buccinator) & hyoid muscles",
+      "musculi masticatorii profundi et hyoidei"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Deep part of masseter|Medial pterygoid muscle|(Superior|Inferior) head of lateral pterygoid muscle|Bucinator|(Anterior|Posterior) belly of digastric muscle|Mylohyoid muscle|Geniohyoid muscle|Stylohyoid muscle|Sternohyoid muscle|Sternothyroid muscle|Thyrohyoid muscle|Omohyoid muscle)(\\.|$)"
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "needs_review",
+    "reviewNote": "Group overview verified against OpenStax 11.3 and cranial nerve innervations; individual terminal arterial twigs per muscle group summarized at regional level.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Masseter muscle",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masseter_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Deep jaw, cheek, and throat-floor/strap muscles controlling chewing, tongue floor elevation, and swallowing.",
+      "whatItDoes": "Slides and opens the jaw, keeps food off the cheeks, and raises or lowers the hyoid bone and larynx safely when swallowing.",
+      "bestExercises": [
+        "Not resistance-trained; keep tongue/hyoid throat muscles relaxed with smooth nasal breathing between heavy sets"
+      ],
+      "commonMistakes": [
+        "Straining neck strap muscles aggressively by looking up/clenching jaw under maximal squats"
+      ]
+    },
+    "trainer": {
+      "sets": "Not resistance-trained",
+      "reps": "Relaxed neck posture during lifts",
+      "frequency": "Daily awareness",
+      "formCues": [
+        "Breathe nasally between reps and avoid hyperextending the cervical spine when initiating pulls"
+      ],
+      "regressions": [
+        "Cervical Chin Tuck"
+      ],
+      "progressions": [
+        "Neutral Neck Deadlifts & Rows"
+      ],
+      "alternatives": [
+        "Diaphragmatic Bracing"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Sphenoid pterygoid plates/maxilla/alveolar processes (pterygoids & buccinator), mandible/temporal/styloid (suprahyoids), manubrium/scapula (infrahyoids)"
+      ],
+      "insertion": [
+        "Mandibular ramus/TMJ disc/angle (pterygoids), modiolus (buccinator), hyoid bone, and thyroid cartilage"
+      ],
+      "nerveSupply": "CN V3 (pterygoids, mylohyoid, ant. digastric), CN VII (buccinator, post. digastric, stylohyoid), C1 via hypoglossal (geniohyoid, thyrohyoid), ansa cervicalis C1–C3 (infrahyoid strap muscles)",
+      "bloodSupply": "Maxillary, facial, lingual, and superior/inferior thyroid arterial branches (group summary — individual twigs not itemized)",
+      "actions": [
+        "Medial pterygoid & deep masseter elevate mandible; lateral pterygoids protrude & open jaw smoothly",
+        "Suprahyoid & infrahyoid muscles coordinate hyoid elevation/depression for swallowing and speech"
+      ],
+      "clinicalNotes": [
+        "Lateral pterygoid is the primary muscle initiating jaw opening and protrusion via anterior translation of the mandibular condyle and TMJ articular disc."
+      ]
+    }
+  },
+  {
+    "id": "cranial-orbital-pharyngeal-laryngeal-tongue",
+    "name": "Extraocular, Tongue, Pharyngeal & Laryngeal Muscles",
+    "latinName": "Musculi bulbi, linguae, pharyngis et laryngis",
+    "aliases": [
+      "extraocular, tongue, pharyngeal & laryngeal muscles",
+      "musculi bulbi, linguae, pharyngis et laryngis"
+    ],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^((Superior|Inferior|Medial|Lateral) rectus muscle|(Superior|Inferior) oblique muscle|Levator palpebrae superioris|Temporoparietalis muscle|Depressor septi nasi|Genioglossus muscle|Hyoglossus muscle|(Superior|Middle|Inferior) pharyngeal constrictor|Palatopharyngeus muscle|Stylopharyngeus muscle|(Posterior|Lateral) crico-arytenoid muscle|(Oblique|Straight) part of cricothyroid muscle|Transverse arytenoid muscle|Ary-epiglottic part of oblique arytenoid muscle|(External|Thyro-epiglottic) part of thyro-arytenoid muscle)(\\.|$)"
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "needs_review",
+    "reviewNote": "Composite head/visceral muscle bundle: cranial nerve supply verified against OpenStax 11.3; vascular summary covers regional trunks rather than each tiny muscle individually.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Anatomy overview — Head, neck & larynx musculature",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intercostal_muscles",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Specialized eye-moving, tongue-positioning, swallowing, and vocal-fold adjusting muscles of the head and neck.",
+      "whatItDoes": "Steers gaze steadily while moving, moves the tongue and pharynx to swallow safely, and opens or tensions the vocal cords to breathe and speak.",
+      "bestExercises": [
+        "Not resistance-trained; keep head & gaze level toward a fixed horizon point rather than cranking neck upward during lifts"
+      ],
+      "commonMistakes": [
+        "Tensing the throat and glottis violently throughout prolonged high-rep sets instead of controlled exhalation"
+      ]
+    },
+    "trainer": {
+      "sets": "Not resistance-trained",
+      "reps": "Steady visual focus during athletic balance work",
+      "frequency": "Ongoing motor control",
+      "formCues": [
+        "Fix gaze gently on one level point ahead while squatting or hinging so neck posture stays neutral"
+      ],
+      "regressions": [
+        "Seated Gaze-Stabilization Drills"
+      ],
+      "progressions": [
+        "Single-Leg Stance with Fixed Horizon Gaze"
+      ],
+      "alternatives": [
+        "Cervical Chin Tuck"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Common tendinous ring & orbital walls (extraocular), mandible/hyoid (tongue), pterygoid/hyoid/laryngeal cartilages (pharynx & larynx)"
+      ],
+      "insertion": [
+        "Sclera/eyelid tarsus, tongue body, pharyngeal raphe, and arytenoid/thyroid cartilages"
+      ],
+      "nerveSupply": "CN III, IV, VI (extraocular); CN XII (genioglossus/hyoglossus); CN IX & X (pharynx); CN X recurrent/external laryngeal nerves (larynx); CN VII (temporoparietalis/depressor septi)",
+      "bloodSupply": "Ophthalmic, lingual, ascending pharyngeal, and superior/inferior laryngeal arteries (regional summary)",
+      "actions": [
+        "Coordinates conjugate eye tracking (recti & obliques) and lid elevation (levator palpebrae superioris)",
+        "Positions tongue, sequences pharyngeal swallowing waves, and abducts (posterior crico-arytenoid) or tensions vocal folds"
+      ],
+      "clinicalNotes": [
+        "Posterior crico-arytenoid is the sole abductor opening the rima glottidis for airway breathing; during braced lifting, temporary glottic closure helps stabilize intra-thoracic/abdominal pressure."
+      ]
+    }
   }
 ]

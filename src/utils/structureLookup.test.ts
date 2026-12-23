@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import musclesJson from '../data/muscles.json';
+import bonesJson from '../data/bones.json';
+import connectiveJson from '../data/connective.json';
 import jointsJson from '../data/joints.json';
 import evidenceJson from '../data/evidence.json';
 import exercisesJson from '../data/exercises.json';
@@ -126,6 +128,29 @@ describe('structureLookup', () => {
       expect(ev.citation.url).toBe(`https://pubmed.ncbi.nlm.nih.gov/${ev.citation.pmid}/`);
       for (const sid of ev.linkedStructureIds) expect(muscleIds.has(sid)).toBe(true);
       for (const eid of ev.linkedExerciseIds) expect(exerciseIds.has(eid)).toBe(true);
+    }
+  });
+
+  it('achieves 100% mesh coverage across all layers without structure collisions', () => {
+    const muscles = musclesJson as unknown as StructureRecord[];
+    const bones = bonesJson as unknown as StructureRecord[];
+    const connective = connectiveJson as unknown as StructureRecord[];
+    const allStructures = [...muscles, ...bones, ...connective];
+    const manifest = manifestJson as unknown as ModelManifest;
+    const selectable = manifest.nodes.filter((n) => n.layer !== 'attachments');
+    const indexed = buildPatternIndex(allStructures);
+
+    for (const { record, regexes } of indexed) {
+      const layerMatched = selectable.filter(
+        (n) => n.layer === record.layer && regexes.some((rx) => rx.test(n.nodeName))
+      );
+      expect(layerMatched.length, `Expected >= 1 mesh in ${record.layer} for ${record.id}`).toBeGreaterThan(0);
+    }
+
+    for (const node of selectable) {
+      const hits = indexed.filter(({ regexes }) => regexes.some((rx) => rx.test(node.nodeName)));
+      expect(hits.length, `Expected exactly 1 structure matching "${node.nodeName}"`).toBe(1);
+      expect(hits[0].record.layer).toBe(node.layer);
     }
   });
 });

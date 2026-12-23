@@ -1,1 +1,2474 @@
-[]
+[
+  {
+    "id": "anterior-cruciate-ligament",
+    "name": "Anterior Cruciate Ligament (ACL)",
+    "latinName": "Ligamentum cruciatum anterius",
+    "aliases": [
+      "anterior cruciate ligament (acl)",
+      "ligamentum cruciatum anterius"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "thigh",
+    "meshPatterns": [
+      "^Anterior cruciate ligament\\."
+    ],
+    "relatedJointIds": [
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "bulgarian-split-squat",
+      "romanian-deadlift"
+    ],
+    "relatedEvidenceIds": [
+      "ev-squat-knee-biomechanics",
+      "ev-squat-depth-hypertrophy"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Anterior cruciate ligament",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anterior_cruciate_ligament",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The primary deep intracapsular ligament crossing inside the center of the knee to stop the shinbone sliding forward.",
+      "whatItDoes": "Checks anterior tibial translation and excess internal rotation during sudden deceleration, cutting, and pivoting.",
+      "bestExercises": [
+        "Romanian Deadlift (hamstrings protect ACL shear)",
+        "Bulgarian Split Squat (controlled knee tracking)",
+        "Nordic / Seated Leg Curl"
+      ],
+      "commonMistakes": [
+        "Letting knees snap inward into valgus + internal rotation during landings or rising from deep squats"
+      ]
+    },
+    "trainer": {
+      "sets": "Protected via hamstring/quad strength & landing mechanics",
+      "reps": "6–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Track knees smoothly over middle toes and strengthen hamstrings alongside quads to balance tibial shear"
+      ],
+      "regressions": [
+        "Split Squat with Wall/Support"
+      ],
+      "progressions": [
+        "Bulgarian Split Squat & Controlled Hop-and-Stick"
+      ],
+      "alternatives": [
+        "Seated Leg Curl"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Posteromedial surface of the lateral femoral condyle within the intercondylar notch"
+      ],
+      "insertion": [
+        "Anterior intercondylar area of the tibia just anterolateral to the anterior horn of medial meniscus"
+      ],
+      "nerveSupply": "Posterior articular branches of the tibial nerve (mechanoreceptors & nociceptors)",
+      "bloodSupply": "Middle genicular artery (intrasynovial microvascular supply; avascular zones limit spontaneous midsubstance healing)",
+      "actions": [
+        "Primary passive restraint against anterior tibial translation relative to the femur",
+        "Secondary restraint to internal tibial rotation and varus/valgus torque near full extension"
+      ],
+      "clinicalNotes": [
+        "Non-contact tears typically happen during single-leg deceleration/cutting with stiff shallow knee flexion, valgus collapse, and tibial rotation; strong hamstrings act as dynamic ACL agonists."
+      ],
+      "jointTypeContext": "Intracapsular yet extrasynovial cruciate ligament of the modified hinge knee joint",
+      "rangeOfMotionContext": "Anteromedial bundle tenses slightly in flexion; posterolateral bundle tightens near full extension"
+    }
+  },
+  {
+    "id": "posterior-cruciate-ligament",
+    "name": "Posterior Cruciate Ligament (PCL)",
+    "latinName": "Ligamentum cruciatum posterius",
+    "aliases": [
+      "posterior cruciate ligament (pcl)",
+      "ligamentum cruciatum posterius"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "thigh",
+    "meshPatterns": [
+      "^Posterior cruciate ligament\\."
+    ],
+    "relatedJointIds": [
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "leg-extension",
+      "bulgarian-split-squat"
+    ],
+    "relatedEvidenceIds": [
+      "ev-squat-knee-biomechanics"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Posterior cruciate ligament",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Posterior_cruciate_ligament",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The broader, stronger posterior counterpart to the ACL stopping the shinbone sliding backward under the femur.",
+      "whatItDoes": "Holds the tibia forward in alignment when bending the knee deeply in squats, stairs, or sudden stops.",
+      "bestExercises": [
+        "Controlled Squat (deep flexion loads PCL safely & gradually)",
+        "Leg Extension (strengthens quads dynamically)",
+        "Single-Leg Step-Down"
+      ],
+      "commonMistakes": [
+        "Sudden unconditioned impact directly onto the front of a flexed shin or uncontrolled forceful hyperextension"
+      ]
+    },
+    "trainer": {
+      "sets": "Protected dynamically by strong quadriceps",
+      "reps": "8–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Control knee descent smoothly on squats and avoid bouncing rapidly out of the bottom"
+      ],
+      "regressions": [
+        "Box Squat / Shallow Step-Down"
+      ],
+      "progressions": [
+        "Full-Depth Tempo Back Squat"
+      ],
+      "alternatives": [
+        "Leg Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Anterolateral aspect of the medial femoral condyle within the intercondylar notch"
+      ],
+      "insertion": [
+        "Posterior intercondylar area of the tibia extending slightly onto the posterior tibial cortex"
+      ],
+      "nerveSupply": "Posterior articular branches of the tibial nerve",
+      "bloodSupply": "Middle genicular and inferior medial genicular arteries (stronger vascularity than ACL)",
+      "actions": [
+        "Primary passive restraint against posterior tibial translation relative to the femur",
+        "Tenses progressively with deep knee flexion and limits extreme tibial rotation"
+      ],
+      "clinicalNotes": [
+        "Classically injured by a posterior 'dashboard' blow to a flexed tibia or falling onto a flexed knee with a plantarflexed foot; quadriceps strength partially compensates dynamically."
+      ],
+      "jointTypeContext": "Strongest intra-articular ligament stabilizing the femorotibial joint"
+    }
+  },
+  {
+    "id": "knee-collateral-ligaments",
+    "name": "Medial (Tibial) & Lateral (Fibular) Collateral Ligaments (MCL & LCL)",
+    "latinName": "Ligamentum collaterale tibiale et fibulare",
+    "aliases": [
+      "medial (tibial) & lateral (fibular) collateral ligaments (mcl & lcl)",
+      "ligamentum collaterale tibiale et fibulare"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "thigh",
+    "meshPatterns": [
+      "^(Deep|Superficial) part of tibial collateral ligament\\.",
+      "^Fibular collateral ligament\\."
+    ],
+    "relatedJointIds": [
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "bulgarian-split-squat",
+      "copenhagen-adductor-plank"
+    ],
+    "relatedEvidenceIds": [
+      "ev-squat-knee-biomechanics"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Medial collateral ligament",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medial_collateral_ligament",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The inner (MCL) and outer (LCL) side straps bracing the knee against side-to-side buckling.",
+      "whatItDoes": "Prevents the knee from caving inward (valgus, resisted by MCL) or bowing outward (varus, resisted by LCL) under stance and squat loads.",
+      "bestExercises": [
+        "Bulgarian Split Squat",
+        "Barbell Back Squat",
+        "Copenhagen Adductor Plank"
+      ],
+      "commonMistakes": [
+        "Letting weighted squats repeatedly collapse into inward knee valgus without hip external rotator control"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded dynamically through aligned lower-body strength work",
+      "reps": "6–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Keep knee aligned cleanly between the second and third toes through the entire squat path"
+      ],
+      "regressions": [
+        "Bodyweight Split Squat with Visual Mirror Check"
+      ],
+      "progressions": [
+        "Bulgarian Split Squat & Tempo Back Squat"
+      ],
+      "alternatives": [
+        "Leg Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "MCL: Medial epicondyle of femur (superficial & deep layers)",
+        "LCL: Lateral epicondyle of femur deep to iliotibial tract"
+      ],
+      "insertion": [
+        "MCL: Medial tibial condyle and superior medial shaft (deep fibers fuse directly to medial meniscus)",
+        "LCL: Lateral aspect of fibular head (usually conjoined distally with biceps femoris tendon)"
+      ],
+      "nerveSupply": "Articular branches of femoral/saphenous/obturator nerves (MCL) and common fibular nerve (LCL)",
+      "bloodSupply": "Inferior and superior medial/lateral genicular arteries",
+      "actions": [
+        "MCL provides primary restraint to valgus opening (inward knee collapse) and external rotation",
+        "LCL provides primary restraint to varus opening (outward knee bowing) and posterolateral instability"
+      ],
+      "clinicalNotes": [
+        "Unlike the extracapsular cord-like LCL, the broad MCL fuses with the joint capsule and medial meniscus — accounting for the classic lateral blow 'unhappy triad' (ACL + MCL + meniscus)."
+      ]
+    }
+  },
+  {
+    "id": "knee-menisci",
+    "name": "Medial & Lateral Menisci",
+    "latinName": "Meniscus medialis et lateralis",
+    "aliases": [
+      "medial & lateral menisci",
+      "meniscus medialis et lateralis"
+    ],
+    "category": "cartilage",
+    "layer": "joints-ligaments",
+    "region": "thigh",
+    "meshPatterns": [
+      "^(Medial|Lateral) meniscus\\.",
+      "^(Anterior|Posterior) meniscotibial ligament \\((Medial|Lateral) meniscus\\)\\.",
+      "^(Meniscopatellar ligament|Transverse ligament of knee)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "leg-extension",
+      "seated-leg-curl"
+    ],
+    "relatedEvidenceIds": [
+      "ev-squat-knee-biomechanics",
+      "ev-squat-depth-hypertrophy"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Meniscus (anatomy)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meniscus_(anatomy)",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "C-shaped fibrocartilage shock pads deepening the shin plateau so the round thigh bone glides smoothly.",
+      "whatItDoes": "Distributes compressive load up to ~50%+ wider across the knee joint, absorbs shock during squats/jumps, and prevents bony edge wear.",
+      "bestExercises": [
+        "Controlled Tempo Squats (gradual depth builds cartilage nutrition)",
+        "Seated Leg Curl",
+        "Quad & Hip Strengthening"
+      ],
+      "commonMistakes": [
+        "Twisting sharply over a planted foot with deep knee bend or spiking jump volume abruptly"
+      ]
+    },
+    "trainer": {
+      "sets": "Nourished by cyclic joint compression & strength progression",
+      "reps": "6–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Pivot the whole foot on turns rather than twisting a planted bent knee; smooth out squat tempo"
+      ],
+      "regressions": [
+        "Partial-to-Full Tempo Squat or Stationary Cycling"
+      ],
+      "progressions": [
+        "Full-ROM Controlled Back Squat"
+      ],
+      "alternatives": [
+        "Leg Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Attached anteriorly and posteriorly to the tibial intercondylar areas via meniscal roots and coronary (meniscotibial) ligaments"
+      ],
+      "insertion": [
+        "C-shaped medial meniscus fuses peripherally to MCL/capsule; rounder C/O-shaped lateral meniscus remains more mobile (grooved for popliteus tendon)"
+      ],
+      "nerveSupply": "Peripheral vascularized outer third receives mechanoreceptors and pain fibers via recurrent peroneal/tibial branches; inner zone aneural",
+      "bloodSupply": "Inferior and middle genicular arteries supply only the outer ~10–30% ('red zone'); inner ~2/3 ('white zone') relies on synovial fluid diffusion",
+      "actions": [
+        "Increases femorotibial congruence, converting rounded condylar contact into broad compressive stress distribution",
+        "Enhances joint lubrication and secondary anteroposterior stability"
+      ],
+      "clinicalNotes": [
+        "Peripheral ('red-red' zone) vertical tears have blood supply and better surgical/conservative healing potential than avascular inner white-zone tears; deep C-shaped medial meniscus tears roughly 2–3× more often than lateral."
+      ]
+    }
+  },
+  {
+    "id": "glenohumeral-capsule-labrum",
+    "name": "Glenohumeral Capsule, Ligaments & Glenoid Labrum",
+    "latinName": "Capsula articularis humeri et labrum glenoidale",
+    "aliases": [
+      "glenohumeral capsule, ligaments & glenoid labrum",
+      "capsula articularis humeri et labrum glenoidale"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "shoulders",
+    "meshPatterns": [
+      "^(Articular capsule of glenohumeral joint|Coracohumeral ligament|Glenoid labrum|(Superior|Middle|Inferior) glenohumeral ligament|Transverse humeral ligament)\\."
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "side-lying-external-rotation",
+      "face-pull",
+      "overhead-barbell-press"
+    ],
+    "relatedEvidenceIds": [
+      "ev-rotator-cuff-exercise"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Glenohumeral ligaments",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Glenohumeral_ligaments",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The fibrocartilage suction ring (labrum) and front/superior capsule straps framing the highly mobile ball-and-socket shoulder.",
+      "whatItDoes": "Deepens the shallow shoulder socket and checks excessive end-range humeral translation while rotator cuff muscles do the active centering.",
+      "bestExercises": [
+        "Side-Lying External Rotation",
+        "Face Pull",
+        "Scapular Push-Up & Landmine Press"
+      ],
+      "commonMistakes": [
+        "Dropping wide-flared elbows deep behind the torso with zero scapular retraction on dips or flat benches (stretches anterior capsule/labrum)"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets rotator cuff & scapular balance work",
+      "reps": "12–20 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Tuck elbows ~30–45° inside the shoulder line on presses instead of flaring straight out to 90°"
+      ],
+      "regressions": [
+        "Neutral-Grip DB Floor Press & Side-Lying ER"
+      ],
+      "progressions": [
+        "Controlled Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Face Pull"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Glenoid rim & supraglenoid tubercle (labrum + SGHL/MGHL/IGHL), base of coracoid process (coracohumeral ligament)"
+      ],
+      "insertion": [
+        "Anatomical neck & lesser/greater tubercles of humerus; transverse humeral ligament bridges intertubercular sulcus"
+      ],
+      "nerveSupply": "Articular branches of axillary and suprascapular nerves (C5–C6)",
+      "bloodSupply": "Anterior and posterior circumflex humeral arteries plus suprascapular arterial branches",
+      "actions": [
+        "Labrum deepens glenoid concavity ~50% while maintaining suction stability",
+        "SGHL/coracohumeral check inferior/posterior droop in adduction; IGHL anterior band resists anterior dislocation in 90° abduction/external rotation"
+      ],
+      "clinicalNotes": [
+        "Anterior dislocations frequently detach the anteroinferior labrum/IGHL ('Bankart lesion'); traction or overhead throwing can peel the superior labrum around the biceps anchor ('SLAP tear')."
+      ]
+    }
+  },
+  {
+    "id": "ac-sc-clavicular-ligaments",
+    "name": "Acromioclavicular & Sternoclavicular Ligaments (Clavicle Stabilizers)",
+    "latinName": "Ligamenta acromioclavicularia et sternoclavicularia",
+    "aliases": [
+      "acromioclavicular & sternoclavicular ligaments (clavicle stabilizers)",
+      "ligamenta acromioclavicularia et sternoclavicularia"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "shoulders",
+    "meshPatterns": [
+      "^(Acromioclavicular ligament|Conoid ligament|Trapezoid ligament|Coraco-acromial ligament|Costoclavicular ligament|Interclavicular ligament|(Anterior|Posterior) sternoclavicular ligament|Articular (capsule|disc) of (acromioclavicular|sternoclavicular) joint)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "scapular-push-up",
+      "overhead-barbell-press",
+      "chest-supported-row"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.1 The Pectoral Girdle",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Acromioclavicular joint",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Acromioclavicular_joint",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Strong medial (sternoclavicular) and lateral (AC + coracoclavicular) ligaments suspending the collarbone and scapula from the trunk.",
+      "whatItDoes": "Holds the collarbone anchored to the breastbone and shoulder blade so pushing and pulling loads transfer cleanly without shoulder separation.",
+      "bestExercises": [
+        "Scapular Push-Up",
+        "Chest-Supported Row",
+        "Controlled Overhead Press with full upward rotation"
+      ],
+      "commonMistakes": [
+        "Pinching heavy high-bar squats or wide jerky dips directly onto painful AC joints without scapular upward rotation"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded gradually via balanced pressing/rowing",
+      "reps": "8–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Let shoulder blades glide smoothly upward and wrap forward cleanly when pressing overhead"
+      ],
+      "regressions": [
+        "Neutral-Grip Incline DB Press"
+      ],
+      "progressions": [
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Scapular Push-Up"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Manubrium & first costal cartilage (SC/costoclavicular), coracoid process (conoid/trapezoid/coracoacromial), acromion (AC)"
+      ],
+      "insertion": [
+        "Medial & lateral ends of clavicle and coracoid-acromial arch"
+      ],
+      "nerveSupply": "Supraclavicular nerves (C3–C4), lateral pectoral, and axillary articular twigs",
+      "bloodSupply": "Thoracoacromial (acromial/clavicular), suprascapular, and internal thoracic arterial branches",
+      "actions": [
+        "Conoid and trapezoid (coracoclavicular) ligaments provide primary vertical restraint against upward clavicle 'shoulder separation'",
+        "SC & costoclavicular ligaments form the strongest anchor uniting the entire upper limb to the axial skeleton"
+      ],
+      "clinicalNotes": [
+        "Direct lateral falls onto the point of the shoulder tear AC first (grades I–II) and then coracoclavicular ligaments (grade III+), producing a visible 'step-off' deformity of the distal clavicle."
+      ]
+    }
+  },
+  {
+    "id": "elbow-ligament-complex",
+    "name": "Elbow Collateral Ligaments & Annular Ligament",
+    "latinName": "Ligamenta cubiti (ulnare, radiale et anulare)",
+    "aliases": [
+      "elbow collateral ligaments & annular ligament",
+      "ligamenta cubiti (ulnare, radiale et anulare)"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "arms",
+    "meshPatterns": [
+      "^(Annular ligament of radius|Articular capsule of elbow joint|Oblique cord|Quadrate ligament|Radial collateral ligament|Ulnar collateral ligament)\\."
+    ],
+    "relatedJointIds": [
+      "elbow-joint"
+    ],
+    "relatedExerciseIds": [
+      "hammer-curl",
+      "barbell-biceps-curl",
+      "cable-triceps-pushdown"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Ulnar collateral ligament of elbow joint",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ulnar_collateral_ligament_of_elbow_joint",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The inner (UCL) and outer (RCL) hinge stabilizers plus the ring-shaped annular collar wrapping the radial head.",
+      "whatItDoes": "Locks the elbow cleanly into a hinge without side wobble while allowing the radius to spin freely for palm-up and palm-down turns.",
+      "bestExercises": [
+        "Hammer Curl",
+        "Cable Triceps Pushdown",
+        "Wrist Curl / Pronation-Supination Control"
+      ],
+      "commonMistakes": [
+        "Slamming into locked hyperextension forcefully or letting heavy overhead throws/pulls wrench the inner elbow into valgus"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets supportive forearm/biceps/triceps balance",
+      "reps": "10–15 smooth reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Control elbow flexion and extension near full lockout without snapping joints abruptly"
+      ],
+      "regressions": [
+        "Cable Curl & Neutral Hammer Curl"
+      ],
+      "progressions": [
+        "Full-ROM Incline DB Curl & Overhead Triceps Extension"
+      ],
+      "alternatives": [
+        "Cable Triceps Pushdown"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Medial humeral epicondyle (UCL), lateral humeral epicondyle (RCL), anterior/posterior radial notch margins of ulna (annular)"
+      ],
+      "insertion": [
+        "Coronoid & olecranon processes of ulna (UCL), annular ligament & radial notch (RCL), encircling neck of radius (annular)"
+      ],
+      "nerveSupply": "Musculocutaneous, median, ulnar, and radial articular twigs",
+      "bloodSupply": "Periarticular elbow anastomosis (brachial profunda, ulnar & radial recurrent arteries)",
+      "actions": [
+        "UCL (especially anterior bundle) resists valgus opening during throwing, overhead carries, and chin-ups",
+        "Annular ligament keeps the radial head snug against the ulna during pronation and supination"
+      ],
+      "clinicalNotes": [
+        "The annular ligament is looser/cone-shaped in young children; sudden longitudinal traction on a child's extended arm can slip the radial head distally ('nursemaid's elbow')."
+      ]
+    }
+  },
+  {
+    "id": "hip-capsule-iliofemoral-labrum",
+    "name": "Hip Capsule, Iliofemoral Ligament & Acetabular Labrum",
+    "latinName": "Capsula coxae, ligamentum iliofemorale et labrum acetabulare",
+    "aliases": [
+      "hip capsule, iliofemoral ligament & acetabular labrum",
+      "capsula coxae, ligamentum iliofemorale et labrum acetabulare"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "hips-glutes",
+    "meshPatterns": [
+      "^(Acetabular labrum|Articular capsule of hip joint|(Descending|Transverse) part of iliofemoral ligament|(Ischiofemoral|Pubofemoral) ligament|Ligament of head of femur|Transverse acetabular ligament|Zona orbicularis)\\."
+    ],
+    "relatedJointIds": [
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "romanian-deadlift",
+      "barbell-hip-thrust"
+    ],
+    "relatedEvidenceIds": [
+      "ev-hip-thrust-vs-squat"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Iliofemoral ligament",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iliofemoral_ligament",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The body's strongest spiral hip capsule (Y-shaped iliofemoral, pubofemoral, ischiofemoral ligaments) and deep fibrocartilage socket rim.",
+      "whatItDoes": "Locks the hip securely when standing upright so muscles don't have to burn energy passively fighting hip hyperextension, while deepening socket contact during squats.",
+      "bestExercises": [
+        "Barbell Back Squat (depth matched to hip bony morphology)",
+        "Romanian Deadlift",
+        "90/90 Controlled Hip Rotation"
+      ],
+      "commonMistakes": [
+        "Forcing ultra-narrow squat stance past hard bony anterior hip impingement (femoral neck pinching labrum)"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded progressively across squat/hinge patterns",
+      "reps": "5–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Choose the stance width and toe-out angle that lets your hips sink cleanly without anterior hip pinching"
+      ],
+      "regressions": [
+        "Box Squat / Elevated Trap-Bar Hinge"
+      ],
+      "progressions": [
+        "Full-Depth Squat matched to hip mobility"
+      ],
+      "alternatives": [
+        "Barbell Hip Thrust"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "AIIS & acetabular rim (iliofemoral), superior pubic ramus (pubofemoral), ischial rim (ischiofemoral), acetabular notch (ligamentum teres)"
+      ],
+      "insertion": [
+        "Intertrochanteric line of femur (iliofemoral Y-bands), posterior capsule/zona orbicularis, and fovea capitis (ligament of femoral head)"
+      ],
+      "nerveSupply": "Articular branches of femoral, obturator, and sciatic/nerve to quadratus femoris nerves",
+      "bloodSupply": "Medial and lateral femoral circumflex arteries plus obturator foveolar artery inside ligamentum teres",
+      "actions": [
+        "Iliofemoral ('Y ligament of Bigelow') prevents excessive hip hyperextension and external rotation in upright stance",
+        "Acetabular labrum deepens the socket beyond a hemisphere, maintaining intra-articular fluid seal"
+      ],
+      "clinicalNotes": [
+        "Iliofemoral ligament is one of the strongest ligaments in the human body (~350+ kg tensile capacity in cadaveric texts). Anterior-superior labral impingement (FAI) is provoked by forced flexion + adduction + internal rotation."
+      ]
+    }
+  },
+  {
+    "id": "ankle-ligaments-syndesmosis",
+    "name": "Ankle Lateral (ATFL/CFL), Deltoid & Syndesmosis Ligaments",
+    "latinName": "Ligamenta talocruralia et syndesmosis tibiofibularis",
+    "aliases": [
+      "ankle lateral (atfl/cfl), deltoid & syndesmosis ligaments",
+      "ligamenta talocruralia et syndesmosis tibiofibularis"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^((Anterior|Posterior) (talofibular|tibiofibular|talocalcaneal) ligament|Calcaneofibular ligament|(Medial|Lateral) talocalcaneal ligament|Posterior tibiotalar ligament|Tibiocalcaneal ligament|Tibionavicular ligament|(Talocalcaneal interosseous|Transverse tibiofibular) ligament)\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "tibialis-raise",
+      "clamshell-band-walk"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Anterior talofibular ligament",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anterior_talofibular_ligament",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The lateral sprain stabilizers (ATFL, CFL, PTFL), thick inner deltoid ligament, and high-ankle tibiofibular syndesmosis.",
+      "whatItDoes": "Holds the tibia and fibula tightly gripped onto the talus bone like a wrench ('mortise') while preventing sudden ankle rolling.",
+      "bestExercises": [
+        "Standing Calf Raise (full controlled bottom stretch)",
+        "Tibialis Raise",
+        "Single-Leg Balance & Hop Stick Drills"
+      ],
+      "commonMistakes": [
+        "Ignoring progressive fibularis & balance rehab after an ankle roll, leaving chronic lateral instability"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets balance & fibular endurance post-warm-up",
+      "reps": "15–20 reps or 30s single-leg balance",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Control ankle inversion/eversion evenly through both the heel and forefoot rather than collapsing off the lateral rim"
+      ],
+      "regressions": [
+        "Bilateral Supported Heel/Toe Rocks"
+      ],
+      "progressions": [
+        "Single-Leg Dynamic Calf Raises & Lateral Hop Sticks"
+      ],
+      "alternatives": [
+        "Tibialis Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Lateral malleolus (ATFL/CFL/PTFL), medial malleolus (deltoid complex), distal tibia/fibula (syndesmosis)"
+      ],
+      "insertion": [
+        "Talus neck/lateral tubercle, lateral/medial calcaneus, navicular tuberosity, and distal fibula/tibia"
+      ],
+      "nerveSupply": "Deep/superficial fibular, sural, and tibial articular branches",
+      "bloodSupply": "Perforating branch of fibular artery and medial/lateral malleolar branches of tibial arteries",
+      "actions": [
+        "ATFL resists inversion especially in plantarflexion (most frequently torn in lateral ankle sprains); CFL braces subtalar & ankle inversion in neutral/dorsiflexion",
+        "Deltoid complex resists eversion; anterior/posterior/transverse tibiofibular ligaments clamp the mortise width tightly"
+      ],
+      "clinicalNotes": [
+        "OpenStax 9.6 notes inversion ankle sprains overwhelmingly injure ATFL first and then CFL, whereas forceful external rotation/dorsiflexion stresses the anterior/posterior tibiofibular syndesmosis ('high ankle sprain')."
+      ]
+    }
+  },
+  {
+    "id": "intervertebral-discs-spinal-ligaments",
+    "name": "Intervertebral Discs & Spinal Longitudinal Ligaments",
+    "latinName": "Disci intervertebrales et ligamenta columnae vertebralis",
+    "aliases": [
+      "intervertebral discs & spinal longitudinal ligaments",
+      "disci intervertebrales et ligamenta columnae vertebralis"
+    ],
+    "category": "cartilage",
+    "layer": "joints-ligaments",
+    "region": "spine-thorax",
+    "meshPatterns": [
+      "^(Anterior|Posterior) longitudinal ligament$",
+      "^(Interspinous|Intertransverse) ligaments(\\.|$)",
+      "^Supraspinous ligament(\\.|$)",
+      "^(Ligamenta flava|Nuchal ligament)(\\.|$)",
+      "^(Intervertebral disc|Nucleus pulposus) [CTL][0-9]+-[CTLS][0-9]+(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "dead-bug",
+      "bird-dog",
+      "romanian-deadlift"
+    ],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.3 The Vertebral Column",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Intervertebral disc",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intervertebral_disc",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Concentric fibrocartilage shock discs (annulus fibrosus + gel nucleus pulposus) braced front and back by continuous spinal ligaments.",
+      "whatItDoes": "Absorbs heavy axial squat and deadlift compression, allows smooth controlled spinal movement, and prevents hyperflexion or hyperextension.",
+      "bestExercises": [
+        "Bird Dog",
+        "Dead Bug",
+        "Romanian Deadlift (hip-hinge spares disc shear via neutral lumbar spine)"
+      ],
+      "commonMistakes": [
+        "Repeated maximal end-range lumbar flexion under fatigue during heavy pulls rather than bracing & hinging at the hips"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded progressively via neutral-spine core & hip hinges",
+      "reps": "5–12 crisp reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Brace your trunk cleanly 360° before un-racking squats or pulling deadlifts so discs load axially"
+      ],
+      "regressions": [
+        "Bird Dog & Elevated Kettlebell RDL"
+      ],
+      "progressions": [
+        "Romanian Deadlift & Barbell Back Squat"
+      ],
+      "alternatives": [
+        "Back Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Vertebral body endplates (discs), C0–sacrum anterior/posterior vertebral bodies (ALL/PLL), laminae (ligamenta flava), spinous/transverse processes"
+      ],
+      "insertion": [
+        "Adjacent vertebral bodies, laminae, and external occipital protuberance (nuchal continuation of supraspinous ligament)"
+      ],
+      "nerveSupply": "Sinuvertebral nerve (annulus outer third, PLL, dura) and medial branches of dorsal rami",
+      "bloodSupply": "Outer annulus receives tenuous segmental lumbar/intercostal twigs; adult nucleus pulposus is avascular and nourished by endplate diffusion",
+      "actions": [
+        "Nucleus pulposus distributes axial load radially against tough crisscross annulus fibrosus lamellae",
+        "ALL resists hyperextension; PLL, ligamentum flavum, interspinous & supraspinous ligaments resist excessive spinal flexion"
+      ],
+      "clinicalNotes": [
+        "OpenStax 7.3 explains the PLL narrows inferiorly and leaves the posterolateral lumbar annulus less reinforced — explaining why disc herniations bulge posterolaterally toward exiting nerve roots."
+      ]
+    }
+  },
+  {
+    "id": "sacroiliac-pelvic-ligaments",
+    "name": "Sacroiliac, Sacrotuberous, Pubic Symphysis & Pelvic Ligaments",
+    "latinName": "Ligamenta pelvis et symphysis pubica",
+    "aliases": [
+      "sacroiliac, sacrotuberous, pubic symphysis & pelvic ligaments",
+      "ligamenta pelvis et symphysis pubica"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "pelvis",
+    "meshPatterns": [
+      "^((Anterior|Posterior|Interosseous) sacro-iliac|Iliolumbar|Sacrospinous|Sacrotuberous|(Superior|Inferior) pubic) ligament(\\.|$)",
+      "^(Interpubic disc|Obturator membrane|Pubic symphysis|Sacrococcygeal symphysis|Triradiate cartilage)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral",
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-hip-thrust",
+      "conventional-deadlift",
+      "copenhagen-adductor-plank"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.3 The Pelvic Girdle and Pelvis",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Sacroiliac joint",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sacroiliac_joint",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Ultra-dense pelvic weight-transferring ligaments uniting the sacrum, hip bones, and midline pubic symphysis.",
+      "whatItDoes": "Forms a rigid, shock-absorbing bony ring transferring upper-body barbell loads cleanly down through the pelvis into both femurs.",
+      "bestExercises": [
+        "Conventional Deadlift (symmetrical load)",
+        "Barbell Hip Thrust",
+        "Split-Stance Anti-Rotation Pallof Press"
+      ],
+      "commonMistakes": [
+        "Progressing single-leg / adductor shear loads abruptly when experiencing acute pubic symphysis or SI irritability"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets balanced pelvis/adductor/glute loading",
+      "reps": "8–15 reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Brace evenly through both hips and avoid letting the pelvis twist unevenly on bilateral pulls"
+      ],
+      "regressions": [
+        "Glute Bridge & Isometric Adductor Ball Squeeze"
+      ],
+      "progressions": [
+        "Barbell Hip Thrust & Conventional Deadlift"
+      ],
+      "alternatives": [
+        "Pallof Press"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Sacral tuberosity/margins/coccyx, L4–L5 transverse processes (iliolumbar), iliac crest, obturator rim, and medial pubic bodies"
+      ],
+      "insertion": [
+        "Iliac tuberosity/PSIS, ischial spine (sacrospinous), ischial tuberosity (sacrotuberous), and interpubic fibrocartilage disc"
+      ],
+      "nerveSupply": "Posterior rami of L4–S3 (SI joint), obturator & pudendal branches",
+      "bloodSupply": "Iliolumbar, lateral sacral, superior/inferior gluteal, and obturator arteries",
+      "actions": [
+        "Locks SI joint nutation/counternutation within ~1–4° of stress-relieving micromotion under weight-bearing",
+        "Sacrotuberous & sacrospinous ligaments resist upward tilting of the lower sacrum and bound the greater/lesser sciatic foramina"
+      ],
+      "clinicalNotes": [
+        "Pubic symphysis and SI ligaments respond to hormonal relaxin softening late in pregnancy; asymmetric shear (e.g. heavy kicking sports) can trigger osteitis pubis or SI soreness."
+      ]
+    }
+  },
+  {
+    "id": "wrist-hand-ligaments-complex",
+    "name": "Wrist, Carpal & Hand Ligaments + Forearm Interosseous Membrane",
+    "latinName": "Ligamenta carpi et membrana interossea antebrachii",
+    "aliases": [
+      "wrist, carpal & hand ligaments + forearm interosseous membrane",
+      "ligamenta carpi et membrana interossea antebrachii"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "hand-foot",
+    "meshPatterns": [
+      "^((Articular capsule|Radial collateral ligament|Ulnar collateral ligament) of (wrist|radiocarpal) joint|Articular capsule of radiocarpal joint|Articular disc of distal radio-ulnar joint|(Dorsal|Palmar) radio-ulnar ligament|Dorsal radiocarpal ligament|Scapholunate interosseous ligament|Ulnocapitate ligament|Ulnolunate ligament|Ulnotriquetral ligament)(\\.|$)",
+      "^(Articular capsules of (distal interphalangeal joints|metacarpophalangeal joints|proximal interphalangeal joints)|Collateral (interphalangeal ligaments of hand|metacarpophalangeal ligaments)|Deep transverse metacarpal ligament|Dorsal (carpometacarpal|intercarpal|metacarpal|scaphotriquetral|ulnocarpal) ligaments?|Interosseous (membrane of forearm|metacarpal ligaments)|(Capitohamate|Lunotriquetral|Trapeziotrapezoidal|Trapezoideocapitate) interosseous ligament|Palmar (capitohamate|carpometacarpal|interphalangeal|lunotriquetral|metacarpal|scaphotriquetral|trapezoideocapitate) ligaments?|Pisohamate ligament|Pisometacarpal ligament|Pisotriquetral ligament|Radiate carpal ligament|Radiocapitate ligament|Radioscaphocapitate ligament|Scaphocapitate ligament|Scaphotrapeziotrapezoidal ligament|Triquetrocapitate ligament|Triquetrohamate ligament|Ulnopisiform ligament)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint",
+      "elbow-joint"
+    ],
+    "relatedExerciseIds": [
+      "wrist-curl",
+      "wrist-extension",
+      "barbell-bench-press"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.2 Bones of the Upper Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Interosseous membrane of forearm",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interosseous_membrane_of_forearm",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The fibrous forearm sheet (interosseous membrane), triangular fibrocartilage complex (TFCC), and interlocking wrist/finger capsular ligaments.",
+      "whatItDoes": "Shifts compressive push-up and bench-press force from radius into ulna, holds carpal rows tight like a brick arch, and prevents finger hyperextension.",
+      "bestExercises": [
+        "Wrist Curl",
+        "Wrist Extension",
+        "Neutral-Wrist Barbell/Dumbbell Pressing"
+      ],
+      "commonMistakes": [
+        "Letting barbell bench load hang backwards over hyperextended wrists instead of stacking over the radius/forearm bone column"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets forearm & grip support",
+      "reps": "12–20 reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Stack bar over the heel of the palm directly above vertical forearm bones so knuckles point slightly upward"
+      ],
+      "regressions": [
+        "Dumbbell Neutral-Wrist Floor Press"
+      ],
+      "progressions": [
+        "Barbell Bench Press & Wrist Extensions"
+      ],
+      "alternatives": [
+        "Hammer Curl"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Interosseous borders of radius/ulna (membrane), distal radius/ulnar styloid (TFCC/radiocarpal), and proximal carpal/metacarpal/phalangeal rims"
+      ],
+      "insertion": [
+        "Adjacent carpal rows, metacarpal bases, volar plates, and phalangeal bases"
+      ],
+      "nerveSupply": "Anterior and posterior interosseous nerves + ulnar/median/radial digital branches",
+      "bloodSupply": "Dorsal and palmar carpal arches + interosseous and digital arteries",
+      "actions": [
+        "Interosseous membrane transfers compressive axial forearm forces obliquely from radius to ulna",
+        "Scapholunate, TFCC, and collateral ligaments unite carpal mechanics and block finger side-buckling"
+      ],
+      "clinicalNotes": [
+        "Falling onto an outstretched hand (FOOSH) can disrupt the scapholunate ligament (widened 'Terry Thomas' gap on X-ray) or compress the ulnar-sided TFCC disc."
+      ]
+    }
+  },
+  {
+    "id": "knee-posterior-tibiofibular-ligaments",
+    "name": "Knee Capsule, Popliteal & Tibiofibular Ligaments + Leg Membrane",
+    "latinName": "Capsula genus, ligamenta poplitea et membrana interossea cruris",
+    "aliases": [
+      "knee capsule, popliteal & tibiofibular ligaments + leg membrane",
+      "capsula genus, ligamenta poplitea et membrana interossea cruris"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^(Arcuate popliteal ligament|Articular capsule of knee joint|Infrapatellar fat pad|Oblique popliteal ligament|Popliteofibular ligament)(\\.|$)",
+      "^((Anterior|Posterior) ligament of fibular head|Articular capsule of superior tibiofibular joint|Interosseous membrane of leg)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "knee-joint",
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "seated-leg-curl",
+      "standing-calf-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Interosseous membrane",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interosseous_membrane",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The posterior knee capsular reinforcements, cushion-like infrapatellar fat pad (Hoffa's pad), proximal tibiofibular joint, and shin interosseous sheet.",
+      "whatItDoes": "Resists knee hyperextension, anchors the lateral corner against posterolateral rotation, and separates/ties the tibia and fibula together down the shin.",
+      "bestExercises": [
+        "Seated Leg Curl",
+        "Barbell Back Squat",
+        "Standing Calf Raise"
+      ],
+      "commonMistakes": [
+        "Snapping violently back into locked knee hyperextension on leg presses or standing poses"
+      ]
+    },
+    "trainer": {
+      "sets": "Protected via hamstring & quadriceps co-contraction",
+      "reps": "8–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Finish knee extension to soft upright alignment without violently snapping backward past neutral"
+      ],
+      "regressions": [
+        "Bodyweight Tempo Squat"
+      ],
+      "progressions": [
+        "Barbell Back Squat & Seated Leg Curl"
+      ],
+      "alternatives": [
+        "Leg Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Posterior femoral condyles, patellar lower margin (Hoffa's pad), tibial/fibular interosseous crests, and fibular head"
+      ],
+      "insertion": [
+        "Posterior tibial condyles/soleal line, semimembranosus expansion (oblique popliteal), fibular head, and opposite tibial/fibular shafts"
+      ],
+      "nerveSupply": "Tibial, common fibular, and saphenous articular/interosseous branches",
+      "bloodSupply": "Genicular anastomosis and anterior/posterior tibial recurrent & fibular arteries",
+      "actions": [
+        "Oblique/arcuate popliteal & popliteofibular ligaments reinforce posterolateral corner and prevent hyperextension",
+        "Leg interosseous membrane resists longitudinal shin separation and provides attachment surface for deep leg muscles"
+      ],
+      "clinicalNotes": [
+        "Popliteofibular ligament + LCL + popliteus tendon form the primary static/dynamic restraint of the posterolateral corner (PLC); Hoffa's fat pad can become impinged/tender below the patellar pole."
+      ]
+    }
+  },
+  {
+    "id": "foot-tarsal-arch-ligaments",
+    "name": "Foot Arch, Spring & Tarsal-Toe Ligaments",
+    "latinName": "Ligamenta tarsi, metatarsi et digitorum pedis",
+    "aliases": [
+      "foot arch, spring & tarsal-toe ligaments",
+      "ligamenta tarsi, metatarsi et digitorum pedis"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "hand-foot",
+    "meshPatterns": [
+      "^((Articular capsules of (distal interphalangeal joints of foot|metatarsophalangeal joints|proximal interphalangeal joints of foot)|Articular capsule of interphalangeal joint of great toe|Collateral (interphalangeal ligaments of foot|metatarsophalangeal ligaments))(\\.|$))",
+      "^((Calcaneocuboid|Calcaneonavicular|Long plantar|Talonavicular) ligament|(Cuneocuboid|Cuneometatarsal|Intercuneiform|Metatarsal) interosseous ligaments?|Deep transverse metatarsal ligament|(Dorsal|Plantar) (calcaneocuboid|calcaneonavicular|cuboideonavicular|cuneocuboid|cuneonavicular|intercuneiform|interphalangeal|metatarsal|metatarsophalangeal|tarsometatarsal) ligaments?|Intersesamoid ligament)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "tibialis-raise",
+      "bulgarian-split-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Plantar fascia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plantar_fascia",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Heavy plantar ligaments (spring ligament, long & short plantar) and midfoot tarsometatarsal straps supporting foot arches.",
+      "whatItDoes": "Holds the keystone tarsal arches rigidly together so calves can launch body weight cleanly forward off the forefoot.",
+      "bestExercises": [
+        "Standing Calf Raise",
+        "Bulgarian Split Squat",
+        "Progressive Barefoot Balance/Short-Foot Drills"
+      ],
+      "commonMistakes": [
+        "Abrupt transition to zero-support minimalist running without gradually loading intrinsic foot and calf strength"
+      ]
+    },
+    "trainer": {
+      "sets": "Loaded systematically via calf raises & upright single-leg drills",
+      "reps": "10–20 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Maintain active foot-arch lift rather than letting arches flatten passively inward during split squats"
+      ],
+      "regressions": [
+        "Seated Calf Raise + Foot Arch Exercises"
+      ],
+      "progressions": [
+        "Standing Calf Raise"
+      ],
+      "alternatives": [
+        "Tibialis Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Calcaneus (sustentaculum tali & plantar tuberosity), talus, navicular, cuboid, cuneiforms, and metatarsal bases"
+      ],
+      "insertion": [
+        "Navicular, cuboid, metatarsal heads/bases, plantar plates, and proximal/distal phalanges"
+      ],
+      "nerveSupply": "Medial/lateral plantar and deep/superficial fibular articular branches",
+      "bloodSupply": "Dorsalis pedis, arcuate, and medial/lateral plantar arterial arches",
+      "actions": [
+        "Plantar calcaneonavicular ('spring') ligament directly cradles the talar head, sustaining the medial longitudinal arch",
+        "Long plantar & dorsal tarsometatarsal (Lisfranc) ligaments lock midfoot levers stiffly for propulsion"
+      ],
+      "clinicalNotes": [
+        "High-energy axial loading onto a plantarflexed forefoot can disrupt the second metatarsal–medial cuneiform (Lisfranc) ligament complex, destabilizing the midfoot arch."
+      ]
+    }
+  },
+  {
+    "id": "thoracic-scapular-rib-ligaments",
+    "name": "Thoracic Rib, Intercostal & Scapular Ligaments",
+    "latinName": "Ligamenta costovertebralia, scapulae et membranae intercostales",
+    "aliases": [
+      "thoracic rib, intercostal & scapular ligaments",
+      "ligamenta costovertebralia, scapulae et membranae intercostales"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "spine-thorax",
+    "meshPatterns": [
+      "^(Costotransverse ligament|(Intra-articular|Radiate) ligament of head of rib|(Internal|External) intercostal membrane|(Superior|Inferior) transverse scapular ligament|Frenula capsulae)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral",
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "chest-supported-row",
+      "diaphragmatic-bracing"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.4 The Thoracic Cage",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Anatomy and Physiology 2e — 8.1 The Pectoral Girdle",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Ligaments fastening each rib head/neck smoothly onto thoracic vertebrae and spanning the scapular notches.",
+      "whatItDoes": "Hinges the ribs cleanly for chest breathing and turns bony scapular notches into protected tunnels for nerves and vessels.",
+      "bestExercises": [
+        "Chest-Supported Row",
+        "Diaphragmatic Bracing (thoracic mobility & breathing)"
+      ],
+      "commonMistakes": [
+        "Ignoring stiff upper-back rib rotation and forced shallow upper-chest breathing"
+      ]
+    },
+    "trainer": {
+      "sets": "Maintained via thoracic mobility & rowing balance",
+      "reps": "8–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Allow smooth thoracic expansion on inhales and controlled scapular gliding on horizontal rows"
+      ],
+      "regressions": [
+        "Quadruped Thoracic Rotation & Wall Slides"
+      ],
+      "progressions": [
+        "Chest-Supported Row"
+      ],
+      "alternatives": [
+        "Face Pull"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Rib heads/necks, thoracic vertebral bodies & transverse processes, and margins of suprascapular/spinoglenoid notches"
+      ],
+      "insertion": [
+        "Adjacent thoracic bodies/discs/transverse processes and scapular notch margins"
+      ],
+      "nerveSupply": "Intercostal, dorsal thoracic rami, and suprascapular articular twigs",
+      "bloodSupply": "Posterior intercostal and suprascapular arteries",
+      "actions": [
+        "Guides costovertebral & costotransverse rib pump-handle and bucket-handle breathing arcs",
+        "Superior transverse scapular ligament roofs the suprascapular notch (nerve runs below, suprascapular artery typically runs above)"
+      ],
+      "clinicalNotes": [
+        "'Army goes over the bridge, Navy runs under the bridge' describes the suprascapular artery passing above and suprascapular nerve passing beneath the superior transverse scapular ligament."
+      ]
+    }
+  },
+  {
+    "id": "tmj-cranial-laryngeal-ligaments",
+    "name": "TMJ (Jaw), Hyoid & Laryngeal Ligaments",
+    "latinName": "Ligamenta temporomandibularia, hyoidea et laryngis",
+    "aliases": [
+      "tmj (jaw), hyoid & laryngeal ligaments",
+      "ligamenta temporomandibularia, hyoidea et laryngis"
+    ],
+    "category": "ligament",
+    "layer": "joints-ligaments",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Articular (capsule|disc) of temporomandibular joint|Lateral temporomandibular ligament|Pterygospinous ligament|Sphenomandibular ligament|Stylomandibular ligament|Stylohyoid ligament)(\\.|$)",
+      "^(Cricopharyngeal ligament|Intercornual ligament|(Lateral|Median) thyrohyoid ligament|Median cricothyroid ligament|Quadrangular membrane)(\\.|$)"
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 7.2 The Skull",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Temporomandibular joint",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Temporomandibular_joint",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The jaw's internal fibrocartilage gliding disc & stabilizing ligaments, plus fibroelastic membranes supporting the hyoid and voice box.",
+      "whatItDoes": "Splits the jaw joint into smooth hinge/gliding compartments and suspends the larynx safely beneath the hyoid bone.",
+      "bestExercises": [
+        "Not resistance-trained; keep jaw relaxed slightly open/resting without clenching during strenuous lifts"
+      ],
+      "commonMistakes": [
+        "Grinding teeth forcefully on heavy max attempts, stressing the TMJ disc and lateral ligament"
+      ]
+    },
+    "trainer": {
+      "sets": "Not resistance-trained",
+      "reps": "Jaw relaxation checks between heavy sets",
+      "frequency": "Ongoing lifting habit",
+      "formCues": [
+        "Keep teeth lightly apart with relaxed cheeks unless biting an approved athletic mouthguard cleanly"
+      ],
+      "regressions": [
+        "Gentle Jaw Relaxation & Chin Tuck"
+      ],
+      "progressions": [
+        "Neutral Neck Alignment under barbell loads"
+      ],
+      "alternatives": [
+        "Cervical Chin Tuck"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Temporal mandibular fossa/zygoma, sphenoid spine, styloid process, hyoid bone, thyroid/cricoid/arytenoid cartilages"
+      ],
+      "insertion": [
+        "Mandibular condyle/neck/lingula/angle, lesser horn of hyoid, and adjacent laryngeal cartilages"
+      ],
+      "nerveSupply": "Auriculotemporal & masseteric branches (CN V3) for TMJ; internal/recurrent laryngeal nerves (CN X) for larynx",
+      "bloodSupply": "Superficial temporal, maxillary, and superior/inferior laryngeal/thyroid arteries",
+      "actions": [
+        "TMJ articular disc divides rotation (lower compartment) from anterior gliding (upper compartment) during wide opening",
+        "Quadrangular membrane & cricothyroid ligament frame airway elasticity and vocal fold support"
+      ],
+      "clinicalNotes": [
+        "Anterior disc displacement often produces an audible TMJ opening/closing click; median cricothyroid ligament lies just subcutaneously between thyroid and cricoid cartilages as an airway landmark."
+      ]
+    }
+  },
+  {
+    "id": "calcaneal-achilles-tendon",
+    "name": "Calcaneal (Achilles) Tendon",
+    "latinName": "Tendo calcaneus",
+    "aliases": [
+      "calcaneal (achilles) tendon",
+      "tendo calcaneus"
+    ],
+    "category": "tendon",
+    "layer": "tendons-fascia",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^Calcaneal tendon\\."
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "seated-calf-raise"
+    ],
+    "relatedEvidenceIds": [
+      "ev-standing-vs-seated-calf",
+      "ev-longer-muscle-length"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Achilles tendon",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Achilles_tendon",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The thickest, strongest tendon in the human body uniting gastrocnemius, soleus, and plantaris onto the heel bone.",
+      "whatItDoes": "Stores and recoils huge amounts of elastic spring energy with every walking, running, and jumping stride.",
+      "bestExercises": [
+        "Standing Calf Raise (slow 2–3s eccentric/pause at stretch)",
+        "Seated Calf Raise",
+        "Heavy Isometric Calf Holds (mid-range when irritated)"
+      ],
+      "commonMistakes": [
+        "Bouncing explosively through deep heel drops without Achilles tendon conditioning or spiking sprint volume overnight"
+      ]
+    },
+    "trainer": {
+      "sets": "3–4 sets progressive heavy slow resistance",
+      "reps": "8–15 controlled reps (or 30–45s isometrics)",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Lower over a controlled 2–3 seconds to full ankle dorsiflexion and pause briefly before driving upward"
+      ],
+      "regressions": [
+        "Bilateral Bent/Straight-Knee Isometric Hold or Seated Calf Raise"
+      ],
+      "progressions": [
+        "Single-Leg Heavy Standing Calf Raise"
+      ],
+      "alternatives": [
+        "Seated Calf Raise"
+      ],
+      "programmingNote": "Slow heavy loading stimulates tendon collagen remodeling cleanly; avoid sudden high-plyometric volume jumps."
+    },
+    "medical": {
+      "origin": [
+        "Confluent aponeuroses of medial/lateral gastrocnemius, soleus (triceps surae), and plantaris"
+      ],
+      "insertion": [
+        "Posterior surface of calcaneal tuberosity (middle facet)"
+      ],
+      "nerveSupply": "Tibial nerve and sural nerve peritendinous branches",
+      "bloodSupply": "Posterior tibial and fibular arteries (notably sparse vascular watershed zone ~2–6 cm proximal to calcaneal insertion)",
+      "actions": [
+        "Transmits combined ankle plantarflexion torque from gastrocnemius and soleus (high-force elastic energy storage and release)"
+      ],
+      "clinicalNotes": [
+        "The hypovascular watershed zone ~2–6 cm above the heel insertion is the classic site of both mid-portion Achilles tendinopathy and acute ruptures during sudden explosive push-offs."
+      ]
+    }
+  },
+  {
+    "id": "iliotibial-band",
+    "name": "Iliotibial Tract (IT Band) & Fascia Lata",
+    "latinName": "Tractus iliotibialis et fascia lata",
+    "aliases": [
+      "iliotibial tract (it band) & fascia lata",
+      "tractus iliotibialis et fascia lata"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "thigh",
+    "meshPatterns": [
+      "^(Iliotibial tract|Fascia lata)\\."
+    ],
+    "relatedJointIds": [
+      "hip-joint",
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "clamshell-band-walk",
+      "bulgarian-split-squat",
+      "barbell-hip-thrust"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Iliotibial tract",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iliotibial_tract",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "A dense lateral thigh fibrous band continuous with the deep fascia lata, driven distally by gluteus maximus and tensor fasciae latae.",
+      "whatItDoes": "Acts like an external lateral tension cable compressing the thigh muscles and steadying the pelvis & knee when balancing on one leg.",
+      "bestExercises": [
+        "Clamshell & Monster Band Walk (strengthen gluteus medius/maximus)",
+        "Bulgarian Split Squat",
+        "Side-Plank Hip Abduction"
+      ],
+      "commonMistakes": [
+        "Trying to 'stretch' the inextensible fibrous band itself aggressively instead of strengthening glutes and managing running load"
+      ]
+    },
+    "trainer": {
+      "sets": "2–4 sets lateral hip stability work",
+      "reps": "10–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Keep torso upright and hips level on single-leg work so glute medius prevents excess lateral pelvic drop"
+      ],
+      "regressions": [
+        "Side-Lying Clamshell & Hip Abduction"
+      ],
+      "progressions": [
+        "Bulgarian Split Squat & Weighted Step-Up"
+      ],
+      "alternatives": [
+        "Barbell Hip Thrust"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Iliac crest and outer thigh stocking fascia (fascia lata), receiving ~3/4 of gluteus maximus + TFL posteriorly/anteriorly"
+      ],
+      "insertion": [
+        "Gerdy's tubercle on the anterolateral proximal tibia (with expansions to patella & lateral femoral intermuscular septum)"
+      ],
+      "nerveSupply": "Tensor fasciae latae & gluteus maximus muscular tension (superior & inferior gluteal nerves); lateral femoral cutaneous sensory overlap",
+      "bloodSupply": "Lateral femoral circumflex and superior lateral genicular arterial perforators",
+      "actions": [
+        "Counteracts medial femur bowing tension during single-leg stance (reduces femoral shaft bending stresses)",
+        "Provides lateral dynamic knee stability during stance and mild flexion/extension"
+      ],
+      "clinicalNotes": [
+        "Because the IT band is firmly tethered along the entire femoral shaft via the lateral intermuscular septum, lateral knee irritation (~30° knee flexion in runners) involves compression of innervated adipose tissue rather than true IT-band 'tightness'."
+      ]
+    }
+  },
+  {
+    "id": "linea-alba",
+    "name": "Linea Alba & Abdominal Fascial Sheaths",
+    "latinName": "Linea alba et fascia abdominalis",
+    "aliases": [
+      "linea alba & abdominal fascial sheaths",
+      "linea alba et fascia abdominalis"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "core",
+    "meshPatterns": [
+      "^(Linea alba|Investing abdominal fascia|Transversalis fascia)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral"
+    ],
+    "relatedExerciseIds": [
+      "diaphragmatic-bracing",
+      "dead-bug",
+      "pallof-press"
+    ],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Linea alba (abdomen)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linea_alba_(abdomen)",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The white fibrous midline seam weaving left and right abdominal aponeuroses together from sternum to pubic symphysis.",
+      "whatItDoes": "Transfers tension smoothly from your right obliques/transversus abdominis across to your left side so your torso braces as one unified cylinder.",
+      "bestExercises": [
+        "Dead Bug",
+        "Pallof Press",
+        "Diaphragmatic Bracing"
+      ],
+      "commonMistakes": [
+        "Letting your midline belly push upward in a sharp ridge ('coning/doming') under deep ab fatigue or post-partum strain"
+      ]
+    },
+    "trainer": {
+      "sets": "2–4 sets controlled core bracing",
+      "reps": "8–12 crisp reps per side",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Draw abdominal tension smoothly inward and wider—not pushing a pointed ridge out along the midline"
+      ],
+      "regressions": [
+        "Heel-Slide Dead Bug with exhale coordination"
+      ],
+      "progressions": [
+        "Pallof Press & Ab Wheel Rollout (strict no-coning control)"
+      ],
+      "alternatives": [
+        "Diaphragmatic Bracing"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Xiphoid process of sternum above; fuses interwoven fibers of external oblique, internal oblique, and transversus abdominis aponeuroses"
+      ],
+      "insertion": [
+        "Pubic crest and pubic symphysis below (reinforced by deep transversalis fascia lining abdominal wall)"
+      ],
+      "nerveSupply": "Thoracoabdominal nerves (T7–T11) and subcostal/iliohypogastric branches along rectus sheath",
+      "bloodSupply": "Superior and inferior epigastric vessels (linea alba midline itself is relatively hypovascular)",
+      "actions": [
+        "Anchors rectus abdominis sheath medially and transmits bilateral hoop tension from transversus abdominis and obliques"
+      ],
+      "clinicalNotes": [
+        "Widening/thinning of the linea alba (> ~2–3 cm inter-recti distance) creates diastasis recti, commonly physiological during pregnancy; its relatively avascular midline makes it a clean surgical entry line."
+      ]
+    }
+  },
+  {
+    "id": "thoracolumbar-fascia",
+    "name": "Thoracolumbar Fascia (Anterior, Middle & Posterior Layers)",
+    "latinName": "Fascia thoracolumbalis",
+    "aliases": [
+      "thoracolumbar fascia (anterior, middle & posterior layers)",
+      "fascia thoracolumbalis"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "spine-thorax",
+    "meshPatterns": [
+      "^(Anterior|Middle|Posterior) layer of thoracolumbar fascia(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "spine-vertebral",
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "conventional-deadlift",
+      "romanian-deadlift",
+      "diaphragmatic-bracing"
+    ],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Thoracolumbar fascia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thoracolumbar_fascia",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "A diamond-shaped three-layer myofascial corset uniting the lats, gluteus maximus, spinal erectors, and deep abs across the low back.",
+      "whatItDoes": "Locks the low back and pelvis tightly together like a hydraulic belt when deep abs pull laterally while lats and glutes pull diagonally.",
+      "bestExercises": [
+        "Conventional Deadlift",
+        "Romanian Deadlift",
+        "Bird Dog (cross-body lat-glute diagonal link)"
+      ],
+      "commonMistakes": [
+        "Letting abdominal pressure collapse while heavy barbell loads dangle far forward in front of the shins"
+      ]
+    },
+    "trainer": {
+      "sets": "Activated together in squats, hinges, carries & rows",
+      "reps": "5–12 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Screw lats down toward back pockets AND press belly gently outward into your belt before breaking the bar off the floor"
+      ],
+      "regressions": [
+        "Bird Dog & Kettlebell RDL"
+      ],
+      "progressions": [
+        "Conventional Deadlift & Weighted Suitcase Carry"
+      ],
+      "alternatives": [
+        "Back Extension"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Thoracic/lumbar spinous & transverse processes, iliac crest, and sacrum (posterior, middle, anterior laminae)"
+      ],
+      "insertion": [
+        "Blends laterally with transversus abdominis & internal oblique aponeuroses (lateral raphe) and bridges lats diagonally to opposite gluteus maximus"
+      ],
+      "nerveSupply": "Richly innervated with nociceptors and proprioceptors from dorsal spinal rami (L1–L5)",
+      "bloodSupply": "Segmental lumbar arteries and posterior intercostal perforators",
+      "actions": [
+        "Creates a 'hydraulic amplifier' around erector spinae when transversus abdominis tensions its lateral raphe",
+        "Transmits cross-body diagonal forces linking latissimus dorsi to the contralateral gluteus maximus ('posterior oblique sling')"
+      ],
+      "clinicalNotes": [
+        "Dense free nerve endings inside the posterior layer of the thoracolumbar fascia make it an increasingly recognized peripheral contributor alongside discs/facets in non-specific low-back pain."
+      ]
+    }
+  },
+  {
+    "id": "inguinal-ligament-pelvic-fascia",
+    "name": "Inguinal Ligament & Deep Pelvic Fascia",
+    "latinName": "Ligamentum inguinale et fascia pelvis",
+    "aliases": [
+      "inguinal ligament & deep pelvic fascia",
+      "ligamentum inguinale et fascia pelvis"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "pelvis",
+    "meshPatterns": [
+      "^(Inguinal ligament|Iliopectineal arch|Iliopsoas fascia|Piriformis fascia|Tendinous arch of levator ani)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "hip-joint"
+    ],
+    "relatedExerciseIds": [
+      "dead-bug",
+      "diaphragmatic-bracing"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Inguinal ligament",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Inguinal_ligament",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The folded lower rim of the external oblique aponeurosis running diagonally across the groin crease, plus pelvic floor/hip fascial sheets.",
+      "whatItDoes": "Floors the inguinal canal, separates neurovascular bundles entering the front thigh, and anchors the deep hip/pelvic floor slings.",
+      "bestExercises": [
+        "Diaphragmatic Bracing",
+        "Dead Bug",
+        "Controlled Squat & Lunge Hip Flexion"
+      ],
+      "commonMistakes": [
+        "Sudden unconditioned ballistic twisting or maximal straining without abdominal wall integrity"
+      ]
+    },
+    "trainer": {
+      "sets": "Supported via progressive core & hip-flexor control",
+      "reps": "8–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Brace trunk evenly rather than jamming breath strictly downward into the groin"
+      ],
+      "regressions": [
+        "Dead Bug"
+      ],
+      "progressions": [
+        "Hanging Knee Raises & Squats"
+      ],
+      "alternatives": [
+        "Pallof Press"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Anterior superior iliac spine (inguinal/iliopectineal), obturator fascia (tendinous arch of levator ani), and iliac fossa/sacrum"
+      ],
+      "insertion": [
+        "Pubic tubercle (inguinal ligament), iliopubic eminence, blends into fascia lata and pelvic wall"
+      ],
+      "nerveSupply": "Ilioinguinal, iliohypogastric, and genitofemoral nerve proximity; obturator/lumbosacral plexus behind pelvic fascia",
+      "bloodSupply": "Inferior epigastric, deep circumflex iliac, and femoral neurovascular compartment beneath inguinal ligament",
+      "actions": [
+        "Supports pelvic floor and anterior abdominal wall integrity; bridges iliacus/psoas and femoral neurovascular compartments"
+      ],
+      "clinicalNotes": [
+        "Important anatomical boundary: indirect and direct inguinal hernias emerge above the inguinal ligament, whereas femoral hernias bulge below it (medial to femoral vein)."
+      ]
+    }
+  },
+  {
+    "id": "palmar-plantar-aponeuroses",
+    "name": "Palmar & Plantar Aponeuroses",
+    "latinName": "Aponeurosis palmaris et plantaris",
+    "aliases": [
+      "palmar & plantar aponeuroses",
+      "aponeurosis palmaris et plantaris"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "hand-foot",
+    "meshPatterns": [
+      "^((Palmar|Plantar) aponeurosis|Superficial transverse (metacarpal|metatarsal) ligament)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "ankle-joint",
+      "radiocarpal-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "bulgarian-split-squat",
+      "wrist-curl"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 8.4 Bones of the Lower Limb",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Plantar fascia",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plantar_fascia",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Thick fibrous sheets stabilizing the skin and arches across the center of the palm and sole of the foot.",
+      "whatItDoes": "Plantar aponeurosis acts as the tension tie-rod under the foot arch ('windlass mechanism' as toes extend); palmar aponeurosis shields hand tendons & nerves while anchoring grip.",
+      "bestExercises": [
+        "Standing Calf Raise (strengthens calf & loads plantar fascia smoothly)",
+        "Short-Foot Arch Exercises",
+        "Grip Strength Holds"
+      ],
+      "commonMistakes": [
+        "Barefoot maximal plyometric volume spikes on hard floors without building calf and plantar-arch tolerance first"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets foot/calf progressive capacity",
+      "reps": "10–15 slow calf/toe-raise reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Allow big toe to extend cleanly through calf-raise push-offs to engage natural arch stiffening"
+      ],
+      "regressions": [
+        "Seated Calf Raise + Gentle Rolled-Towel Toe Extension Calf Raise"
+      ],
+      "progressions": [
+        "Slow Heavy Standing Calf Raise"
+      ],
+      "alternatives": [
+        "Bulgarian Split Squat"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Calcaneal medial tubercle (plantar); flexor retinaculum & palmaris longus tendon (palmar)"
+      ],
+      "insertion": [
+        "Splits into five digital bands fusing with flexor tendon sheaths, plantar plates, and dermis across metatarsal/metacarpal heads"
+      ],
+      "nerveSupply": "Medial calcaneal & medial/lateral plantar branches (foot); palmar cutaneous median/ulnar branches (hand)",
+      "bloodSupply": "Medial/lateral plantar arteries and superficial palmar arterial arch",
+      "actions": [
+        "Plantar windlass effect tightens as toes dorsiflex at push-off, elevating the medial longitudinal arch without muscle energy expenditure",
+        "Palmar aponeurosis resists skin shear during heavy gripping and covers median/ulnar palmar neurovascular structures"
+      ],
+      "clinicalNotes": [
+        "Proximal heel-origin overload presents as plantar fasciopathy (morning first-step heel pain); fibromatosis thickening of the palmar aponeurosis causes progressive Dupuytren contracture (commonly 4th/5th digits)."
+      ]
+    }
+  },
+  {
+    "id": "patellar-retinacula-popliteal-fascia",
+    "name": "Patellar Retinacula, Popliteal Fascia & Crural Fascia",
+    "latinName": "Retinacula patellae et fascia cruris",
+    "aliases": [
+      "patellar retinacula, popliteal fascia & crural fascia",
+      "retinacula patellae et fascia cruris"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^((Medial|Lateral) patellar retinaculum|Popliteal fascia|Crural fascia|(Anterior|Posterior|Transverse) intermuscular septum of leg)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "knee-joint"
+    ],
+    "relatedExerciseIds": [
+      "barbell-back-squat",
+      "leg-extension",
+      "bulgarian-split-squat"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Retinaculum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retinaculum",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Medial and lateral fibrous expansions centering the kneecap plus the tough deep stocking fascia & septa dividing shin compartments.",
+      "whatItDoes": "Helps guide the kneecap smoothly down the femoral groove alongside the quads and contains shin muscle pressures inside firm compartments.",
+      "bestExercises": [
+        "Leg Extension (Vastus Medialis & Quads tracking)",
+        "Bulgarian Split Squat",
+        "Barbell Back Squat"
+      ],
+      "commonMistakes": [
+        "Sudden unconditioned jumping/sprinting spikes or severe knee valgus pulling patellar tracking outward"
+      ]
+    },
+    "trainer": {
+      "sets": "Supported via balanced quad & hip strengthening",
+      "reps": "8–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Track kneecap steadily over mid-foot rather than letting hips drop inward"
+      ],
+      "regressions": [
+        "Step-Up & Isometric Quad Sets"
+      ],
+      "progressions": [
+        "Full-ROM Leg Extension & Bulgarian Split Squat"
+      ],
+      "alternatives": [
+        "Barbell Back Squat"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Expansions of vastus medialis/lateralis & IT band (retinacula); continuation of fascia lata around leg compartments (crural/popliteal fascia)"
+      ],
+      "insertion": [
+        "Patella borders, tibial condyles/tuberosity, and tibial/fibular borders via crural intermuscular septa"
+      ],
+      "nerveSupply": "Saphenous, lateral cutaneous sural, and fibular sensory branches",
+      "bloodSupply": "Genicular anastomosis and tibial/fibular fascial perforators",
+      "actions": [
+        "Patellar retinacula stabilize medial-lateral kneecap tracking and transmit quad force even if partial extensor fibers tear",
+        "Crural fascia & septa partition anterior, lateral, superficial/deep posterior leg compartments cleanly"
+      ],
+      "clinicalNotes": [
+        "Tight lateral retinaculum + weak hip control/rapid training jumps associate with patellofemoral pain; rigid crural fascial compartments limit swelling expansion in acute exertional or traumatic compartment syndrome."
+      ]
+    }
+  },
+  {
+    "id": "upper-limb-fascia-retinaculae-sheaths",
+    "name": "Upper-Limb Fasciae, Wrist Retinacula & Tendon Sheaths",
+    "latinName": "Fasciae et retinacula membri superioris",
+    "aliases": [
+      "upper-limb fasciae, wrist retinacula & tendon sheaths",
+      "fasciae et retinacula membri superioris"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "arms",
+    "meshPatterns": [
+      "^(Antebrachial fascia|Brachial fascia|Clavipectoral fascia|Deltoid fascia|Dorsal fascia of hand|Pectoral fascia|(Lateral|Medial) intermuscular septum of arm)(\\.|$)",
+      "^((Extensor|Flexor) retinaculum of wrist|Common flexor tendon sheath|Cruciform part of fibrous sheath of digit of hand|Intertubercular tendon sheath|Synovial sheaths of digits of hand|Tendon sheath.*(abd\\. pollicis|extensor carpi|extensor digiti minimi manus|extensor digitorum and extensor indicis|extensor pollicis|extensors carpi radialis|flexor carpi radialis|flexor pollicis longus).*(\\.|$))"
+    ],
+    "relatedJointIds": [
+      "radiocarpal-joint",
+      "elbow-joint",
+      "glenohumeral-joint"
+    ],
+    "relatedExerciseIds": [
+      "wrist-curl",
+      "wrist-extension",
+      "pull-up"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "needs_review",
+    "reviewNote": "Regional group overview verified against OpenStax 9.4 (bursae/tendon sheaths) & 11.5; covers multi-structure upper-limb fascia & pulley sheaths concisely.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.4 Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Retinaculum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retinaculum",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Deep arm/forearm stocking fasciae, wrist pulley bands (flexor & extensor retinacula), and synovial gliding tendon tunnels.",
+      "whatItDoes": "Holds forearm and finger tendons flush against the wrist bones when flexing or extending so tendons glide effortlessly instead of 'bowstringing' out.",
+      "bestExercises": [
+        "Wrist Curl",
+        "Wrist Extension",
+        "Progressive Hang & Grip Volume"
+      ],
+      "commonMistakes": [
+        "Progressing aggressive finger-board crimp loads faster than annular/cruciform finger pulley sheaths can adapt"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets forearm balance & gradual grip scaling",
+      "reps": "10–20 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Build grip & forearm pulling capacity gradually week by week to protect finger pulley and wrist tendon sheaths"
+      ],
+      "regressions": [
+        "Neutral-Grip Farmer Carry & Open-Hand Rows"
+      ],
+      "progressions": [
+        "Pull-Up & Heavy Wrist Curls/Extensions"
+      ],
+      "alternatives": [
+        "Hammer Curl"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Pectoral/clavicular periosteum, humeral epicondyles & septa, and carpal/phalangeal osseous attachments"
+      ],
+      "insertion": [
+        "Continuous brachial/antebrachial sleeves, flexor retinaculum (scaphoid/trapezium to pisiform/hamate), extensor retinaculum, and digital flexor sheaths"
+      ],
+      "nerveSupply": "Median nerve travels directly inside carpal tunnel beneath flexor retinaculum; ulnar, radial, and cutaneous forearm nerves",
+      "bloodSupply": "Brachial, radial, and ulnar perforators + digital vincula vascularizing gliding tendons",
+      "actions": [
+        "Prevents bowstringing of extrinsic finger/wrist tendons across the radiocarpal and digital joints",
+        "Synovial tendon sheaths secrete lubricating fluid eliminating friction along tight osseofibrous tunnels"
+      ],
+      "clinicalNotes": [
+        "Flexor retinaculum (transverse carpal ligament) roofs the carpal tunnel; thickening/synovial crowding compresses the median nerve (carpal tunnel syndrome), while first dorsal compartment sheath stenosis causes De Quervain tenosynovitis."
+      ]
+    }
+  },
+  {
+    "id": "ankle-foot-retinaculae-sheaths",
+    "name": "Ankle Retinacula, Foot Tendon Sheaths & Thigh Septa",
+    "latinName": "Retinacula et vaginae tendinum membri inferioris",
+    "aliases": [
+      "ankle retinacula, foot tendon sheaths & thigh septa",
+      "retinacula et vaginae tendinum membri inferioris"
+    ],
+    "category": "tendon",
+    "layer": "tendons-fascia",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^((Lateral|Medial) femoral intermuscular septum)(\\.|$)",
+      "^((Inferior|Superior) (extensor retinaculum of ankle|fibular retinaculum)|Flexor retinaculum of ankle)(\\.|$)",
+      "^(Common tendon sheath of fibularis muscles|Plantar tendon sheath of fibularis longus muscle|Tendon of extensor digitorum longus|Tendon sheath of (extensor digitorum longus|extensor hallucis longus|flexor digitorum longus|flexor hallucis longus|tibialis anterior|tibialis posterior muscle))(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "standing-calf-raise",
+      "tibialis-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "needs_review",
+    "reviewNote": "Group overview verified against OpenStax 9.4 (tendon sheaths) and Retinaculum overview; covers ankle retinacula and foot gliding sheaths collectively.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.4 Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Retinaculum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retinaculum",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Tough ankle strap bands and lubricated synovial tunnels strapping shin tendons snugly around the ankle bend and malleoli.",
+      "whatItDoes": "Turns sharp corners behind the medial/lateral ankle bones and front crease so calf, shin, and toe tendons pull cleanly without popping forward.",
+      "bestExercises": [
+        "Tibialis Raise",
+        "Standing Calf Raise",
+        "Gradual Walk/Run Progression"
+      ],
+      "commonMistakes": [
+        "Lacing high-top boots painfully tight right across the anterior extensor retinaculum and tibialis anterior tendon sheath"
+      ]
+    },
+    "trainer": {
+      "sets": "2–3 sets progressive ankle loading",
+      "reps": "12–20 reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Leave tiny comfortable breathing room across top boot laces so anterior tendons glide smoothly"
+      ],
+      "regressions": [
+        "Gentle Ankle Circles & Toe Lifts"
+      ],
+      "progressions": [
+        "Standing Calf Raise & Tibialis Raise"
+      ],
+      "alternatives": [
+        "Seated Calf Raise"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Distal tibia, fibula, calcaneus, and femur linea aspera (femoral septa)"
+      ],
+      "insertion": [
+        "Continuous tarsal tunnels, calcaneal tuberosity margins, and toe extensor tendons"
+      ],
+      "nerveSupply": "Tibial nerve (inside tarsal tunnel under flexor retinaculum), deep/superficial fibular, and femoral/sciatic septa",
+      "bloodSupply": "Anterior/posterior tibial and fibular malleolar branches",
+      "actions": [
+        "Fibular retinacula restrain fibularis longus/brevis behind lateral malleolus; flexor retinaculum roofs the medial tarsal tunnel",
+        "Extensor retinacula hold tibialis anterior, EHL, and EDL tendons close against the ankle joint axis"
+      ],
+      "clinicalNotes": [
+        "Compressing the tibial nerve inside the tarsal tunnel beneath the flexor retinaculum produces plantar tingling ('tarsal tunnel syndrome'); tearing the superior fibular retinaculum allows fibular tendons to snap/sublux."
+      ]
+    }
+  },
+  {
+    "id": "upper-body-synovial-bursae",
+    "name": "Upper-Body Synovial Bursae (Shoulder & Elbow Cushions)",
+    "latinName": "Bursae synoviales membri superioris",
+    "aliases": [
+      "upper-body synovial bursae (shoulder & elbow cushions)",
+      "bursae synoviales membri superioris"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "shoulders",
+    "meshPatterns": [
+      "^(Bicipitoradial bursa|Coracobrachial bursa|Subacromial bursa|Subdeltoid bursa|Subcutaneous acromial bursa|Subtendinous bursa of (infraspinatus|teres major|trapezius|triceps brachii) muscle)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "glenohumeral-joint",
+      "elbow-joint"
+    ],
+    "relatedExerciseIds": [
+      "face-pull",
+      "side-lying-external-rotation",
+      "overhead-barbell-press"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.4 Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Synovial bursa",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Synovial_bursa",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Fluid-filled friction cushions placed wherever shoulder or elbow tendons cross sharply over bone points.",
+      "whatItDoes": "Secrete thin synovial lubricating film so rotator cuff, triceps, and biceps tendons slide smoothly over acromion and olecranon bones.",
+      "bestExercises": [
+        "Face Pull",
+        "Side-Lying External Rotation",
+        "Scapular Push-Up"
+      ],
+      "commonMistakes": [
+        "Forcing heavy overhead presses with rounded forward shoulders (compresses subacromial/rotator cuff space) or resting elbows on hard floors"
+      ]
+    },
+    "trainer": {
+      "sets": "Protected via scapular upward rotation & cuff strength",
+      "reps": "12–20 pain-free reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Raise chest slightly and let shoulder blades rotate cleanly upward when pressing weights overhead"
+      ],
+      "regressions": [
+        "Neutral-Grip Landmine Press"
+      ],
+      "progressions": [
+        "Overhead Barbell Press"
+      ],
+      "alternatives": [
+        "Face Pull"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Synovial membrane pouches situated beneath acromion, coracobrachialis, rotator cuff/trapezius tendons, radial tuberosity, and olecranon"
+      ],
+      "insertion": [
+        "Closed or joint-communicating antifriction cushions lining osseotendinous interfaces"
+      ],
+      "nerveSupply": "Richly innervated by axillary, suprascapular, radial, and musculocutaneous articular twigs",
+      "bloodSupply": "Thoracoacromial, circumflex humeral, and elbow periarticular arterial networks",
+      "actions": [
+        "Drastically cuts shear friction between high-load shoulder/elbow tendons, bony prominences, and overlying skin"
+      ],
+      "clinicalNotes": [
+        "Subacromial/subdeltoid and olecranon ('student's elbow') bursae swell noticeably when irritated by repetitive compression, trauma, or tendonitis."
+      ]
+    }
+  },
+  {
+    "id": "lower-body-synovial-bursae",
+    "name": "Lower-Body Synovial Bursae (Hip, Knee & Heel Cushions)",
+    "latinName": "Bursae synoviales membri inferioris",
+    "aliases": [
+      "lower-body synovial bursae (hip, knee & heel cushions)",
+      "bursae synoviales membri inferioris"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "lower-leg",
+    "meshPatterns": [
+      "^(\\(?Iliopectineal bursa\\)?|Anserine bursa|Bursa of piriformis muscle|(Deep|Subcutaneous) infrapatellar bursa|Intermuscular gluteal bursae|(Lateral|Medial) subtendinous bursa of gastrocnemius muscle|Sciatic bursa of (gluteus maximus muscle|obturator internus)|Semimembranosus bursa|Subcutaneous (bursa of (lateral malleolus|medial malleolus|tuberosity of tibia)|calcaneal bursa|prepatellar bursa|trochanteric bursa)|(Subfacial|Subtendinous) prepatellar bursa|Subtendinous (bursa of (iliacus|obturator internus|sartorius)( muscle)?|bursa of tibialis anterior|calcaneal bursa)|Superior bursa of biceps femoris muscle|Inferior subtendinous bursa of biceps femoris muscle|Suprapatellar bursa|Trochanteric bursa of gluteus (maximus|medius|minimus) muscle)(\\.|$)"
+    ],
+    "relatedJointIds": [
+      "hip-joint",
+      "knee-joint",
+      "ankle-joint"
+    ],
+    "relatedExerciseIds": [
+      "clamshell-band-walk",
+      "barbell-back-squat",
+      "standing-calf-raise"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "AI-checked against cited OpenStax and Wikipedia anatomy sources; not clinician-reviewed.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.4 Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Synovial bursa",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Synovial_bursa",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "Key friction-reducing synovial sacs over the greater trochanter, kneecap, medial tibial pes anserinus, and Achilles heel bone.",
+      "whatItDoes": "Buffers tendons, IT band, hip flexors, and skin against sharp hip, knee, and heel bone edges during thousands of daily strides and squats.",
+      "bestExercises": [
+        "Clamshell & Monster Band Walk (reduces lateral trochanteric compression)",
+        "Controlled Squat Mechanics",
+        "Balanced Calf/Quad Loading"
+      ],
+      "commonMistakes": [
+        "Hanging passively onto one hip at desk/standing work or resting bare kneecaps abruptly on hard concrete during floor drills"
+      ]
+    },
+    "trainer": {
+      "sets": "Manage load cleanly + strengthen surrounding hip/knee muscles",
+      "reps": "10–15 controlled reps",
+      "frequency": "2–3× / week",
+      "formCues": [
+        "Use padded mats for kneeling drills and avoid sagging into one hip while standing between sets"
+      ],
+      "regressions": [
+        "Side-Lying Hip Bridges on soft pad"
+      ],
+      "progressions": [
+        "Bulgarian Split Squat"
+      ],
+      "alternatives": [
+        "Barbell Hip Thrust"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Peritendinous and subcutaneous locations over femur greater trochanter, iliopectineal eminence, patella, pes anserinus, and calcaneal bone"
+      ],
+      "insertion": [
+        "Closed antifriction cushions (suprapatellar bursa directly communicates with the knee joint cavity)"
+      ],
+      "nerveSupply": "Femoral, obturator, gluteal, sciatic, saphenous, and tibial sensory twigs",
+      "bloodSupply": "Femoral circumflex, genicular, and posterior tibial anastomoses",
+      "actions": [
+        "Facilitates frictionless gliding across bony pulleys (e.g., pes anserinus, greater trochanter, Achilles-calcaneus interface)"
+      ],
+      "clinicalNotes": [
+        "Key sports clinics: trochanteric pain syndrome (glute medius tendon + trochanteric bursa), 'housemaid's knee' (prepatellar bursitis), pes anserinus bursitis (medial proximal tibia), and retrocalcaneal bursitis behind the Achilles."
+      ]
+    }
+  },
+  {
+    "id": "head-neck-fascia-tendons",
+    "name": "Scalp Aponeurosis, Cervical & Orbital Fasciae/Tendons",
+    "latinName": "Fasciae et tendines capitis et colli",
+    "aliases": [
+      "scalp aponeurosis, cervical & orbital fasciae/tendons",
+      "fasciae et tendines capitis et colli"
+    ],
+    "category": "fascia",
+    "layer": "tendons-fascia",
+    "region": "head-neck",
+    "meshPatterns": [
+      "^(Common tendinous ring|Diaphragmatic fascia|Epicranial aponeurosis|(Inferior|Superior) tarsus|Intermediate tendon of digastric muscle|Masseteric fascia|Superficial investing cervical fascia|Superficial layer of temporal fascia|Trochlea of superior oblique muscle)(\\.|$)"
+    ],
+    "relatedJointIds": [],
+    "relatedExerciseIds": [
+      "cervical-chin-tuck",
+      "diaphragmatic-bracing"
+    ],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "group-overview",
+    "reviewStatus": "needs_review",
+    "reviewNote": "Regional overview verified against OpenStax 11.3 & skull/fascia anatomy; combines orbital pulleys, cranial aponeurosis, and cervical/diaphragmatic investing sheets.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.3 Axial Muscles of the Head, Neck, and Back",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Retinaculum",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retinaculum",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The fibrous scalp helmet (galea/epicranial aponeurosis), cervical fascial sleeve, jaw/temporal covers, and extraocular tendon pulleys.",
+      "whatItDoes": "Unites forehead and back-of-head muscles across the skull roof, compartmentalizes neck layers cleanly, and redirects the eye's superior oblique tendon.",
+      "bestExercises": [
+        "Cervical Chin Tuck",
+        "Diaphragmatic Bracing (smooth breathing with relaxed throat/jaw)"
+      ],
+      "commonMistakes": [
+        "Tensing scalp, jaw, and superficial neck fascia hard during lifts when trunk bracing alone should stabilize the barbell"
+      ]
+    },
+    "trainer": {
+      "sets": "Not directly resistance-trained",
+      "reps": "Relaxed neck/scalp check between sets",
+      "frequency": "Daily posture awareness",
+      "formCues": [
+        "Keep neck long, jaw soft, and breathing full and diaphragmatic"
+      ],
+      "regressions": [
+        "Gentle Cervical Chin Tuck"
+      ],
+      "progressions": [
+        "Neutral Neck Overhead & Hinge Lifts"
+      ],
+      "alternatives": [
+        "Diaphragmatic Bracing"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Occipital external protuberance/nuchal line (galea), hyoid fibrous loop (digastric tendon), orbital apex (common tendinous ring), sternum/clavicle/scapula (investing cervical fascia)"
+      ],
+      "insertion": [
+        "Frontalis muscle/skin, temporal/masseteric bone borders, eyelid margins (tarsi), and diaphragmatic surface"
+      ],
+      "nerveSupply": "Trigeminal, facial, greater occipital, and cervical plexus cutaneous nerves",
+      "bloodSupply": "Superficial temporal, occipital, facial, and cervical perforators",
+      "actions": [
+        "Epicranial aponeurosis glides over loose subaponeurotic tissue enabling scalp mobility",
+        "Trochlea acts as a fibrous pulley reversing superior oblique pull onto the eye; investing cervical fascia wraps SCM & trapezius cleanly"
+      ],
+      "clinicalNotes": [
+        "Deep to the epicranial aponeurosis lies the loose subaponeurotic 'danger space' of the scalp where scalp hematomas or infections can spread broadly beneath forehead and orbital tissues."
+      ]
+    }
+  }
+]
