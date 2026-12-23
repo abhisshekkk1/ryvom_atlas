@@ -1,50 +1,50 @@
 {
   "version": "Z-Anatomy 1.0 (derived from BodyParts3D 4.0)",
   "license": "CC BY-SA 4.0",
-  "generatedAt": "2026-12-23T11:35:29.383Z",
-  "totalBytes": 11777980,
+  "generatedAt": "2026-12-23T11:41:33.726Z",
+  "totalBytes": 11888288,
   "totalTriangles": 1709631,
   "totalMeshes": 2078,
   "layers": {
     "muscles-superficial": {
       "id": "muscles-superficial",
       "url": "/models/muscles-superficial.glb",
-      "bytes": 1728220,
+      "bytes": 1736252,
       "meshCount": 152,
       "triangles": 275782
     },
     "muscles-deep": {
       "id": "muscles-deep",
       "url": "/models/muscles-deep.glb",
-      "bytes": 1890900,
+      "bytes": 1907036,
       "meshCount": 308,
       "triangles": 428984
     },
     "bones": {
       "id": "bones",
       "url": "/models/bones.glb",
-      "bytes": 2176080,
+      "bytes": 2189216,
       "meshCount": 277,
       "triangles": 337504
     },
     "joints-ligaments": {
       "id": "joints-ligaments",
       "url": "/models/joints-ligaments.glb",
-      "bytes": 2032664,
+      "bytes": 2055888,
       "meshCount": 413,
       "triangles": 206258
     },
     "tendons-fascia": {
       "id": "tendons-fascia",
       "url": "/models/tendons-fascia.glb",
-      "bytes": 1018920,
+      "bytes": 1031900,
       "meshCount": 223,
       "triangles": 154677
     },
     "attachments": {
       "id": "attachments",
       "url": "/models/attachments.glb",
-      "bytes": 2931196,
+      "bytes": 2967996,
       "meshCount": 705,
       "triangles": 306426
     }

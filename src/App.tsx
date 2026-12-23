@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Activity,
+  FlaskConical,
   Info,
   Languages,
   Layers,
@@ -15,6 +16,7 @@ import { SceneCanvas } from './components/SceneCanvas';
 import { LayersDrawer } from './components/LayersDrawer';
 import { DetailPanel } from './components/DetailPanel';
 import { CreditsModal } from './components/CreditsModal';
+import { EvidenceModal } from './components/EvidenceModal';
 import { UI_STRINGS, type LangCode } from './i18n/strings';
 import { AtlasViewer } from './engine/AtlasViewer';
 import {
@@ -57,6 +59,8 @@ export function App() {
   const [layersOpen, setLayersOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [creditsOpen, setCreditsOpen] = useState(false);
+  const [evidenceOpen, setEvidenceOpen] = useState(false);
+  const [activeEvidenceId, setActiveEvidenceId] = useState<string | null>(null);
   const [query, setQuery] = useState('');
 
   const [selection, setSelection] = useState<SelectionTarget | null>(null);
@@ -165,11 +169,24 @@ export function App() {
     return findMatchingNodeNames(selection.structure.meshPatterns, manifest, [selection.structure.layer]);
   }, [manifest, selection]);
 
-  const highlightedAttachments = useMemo(() => {
-    if (!showAttachments || !manifest || selection?.kind !== 'structure') return [];
-    const patterns = selection.structure.attachmentPatterns ?? [];
-    if (patterns.length === 0) return [];
-    return findMatchingNodeNames(patterns, manifest, ['attachments']);
+  const { highlightedOriginAttachments, highlightedInsertionAttachments } = useMemo(() => {
+    if (!showAttachments || !manifest || selection?.kind !== 'structure') {
+      return { highlightedOriginAttachments: [] as string[], highlightedInsertionAttachments: [] as string[] };
+    }
+    const origPats = selection.structure.originAttachmentPatterns ?? [];
+    const insPats = selection.structure.insertionAttachmentPatterns ?? [];
+    const legacyPats = selection.structure.attachmentPatterns ?? [];
+
+    const orig = origPats.length > 0 ? findMatchingNodeNames(origPats, manifest, ['attachments']) : [];
+    const ins = insPats.length > 0 ? findMatchingNodeNames(insPats, manifest, ['attachments']) : [];
+    if (orig.length === 0 && ins.length === 0 && legacyPats.length > 0) {
+      const legacy = findMatchingNodeNames(legacyPats, manifest, ['attachments']);
+      return {
+        highlightedOriginAttachments: legacy.filter((n) => /\.[o][0-9]*[rl]?$/i.test(n)),
+        highlightedInsertionAttachments: legacy.filter((n) => /\.[e][0-9]*[rl]?$/i.test(n))
+      };
+    }
+    return { highlightedOriginAttachments: orig, highlightedInsertionAttachments: ins };
   }, [manifest, selection, showAttachments]);
 
   const handleReset = useCallback(() => {
@@ -206,6 +223,7 @@ export function App() {
       } else if (e.key === 'Escape') {
         setSearchOpen(false);
         setCreditsOpen(false);
+        setEvidenceOpen(false);
         setLayersOpen(false);
       } else if (!inInput && e.key.toLowerCase() === 'r') {
         handleReset();
@@ -240,7 +258,8 @@ export function App() {
           state={{
             layers,
             selectedNodes,
-            highlightedAttachments,
+            highlightedOriginAttachments,
+            highlightedInsertionAttachments,
             hiddenNodes,
             isolate,
             ghostSkeleton,
@@ -294,6 +313,19 @@ export function App() {
             <Search size={17} />
             <span>Search</span>
             <kbd>/</kbd>
+          </button>
+
+          <button
+            type="button"
+            className={`nav-pill ${evidenceOpen ? 'is-active' : ''}`}
+            onClick={() => {
+              setActiveEvidenceId(null);
+              setEvidenceOpen(true);
+            }}
+            aria-label={t.evidenceBtn}
+          >
+            <FlaskConical size={17} />
+            <span>{t.evidenceBtn}</span>
           </button>
 
           <button
@@ -407,7 +439,10 @@ export function App() {
         }}
         onSelectStructureById={handleSelectStructureId}
         onSelectJointById={handleSelectJointId}
-        onOpenEvidenceId={() => {}}
+        onOpenEvidenceId={(cid) => {
+          setActiveEvidenceId(cid);
+          setEvidenceOpen(true);
+        }}
         onCopyShareLink={handleCopyShareLink}
       />
 
@@ -480,6 +515,14 @@ export function App() {
         open={creditsOpen}
         manifest={manifest}
         onClose={() => setCreditsOpen(false)}
+      />
+
+      <EvidenceModal
+        open={evidenceOpen}
+        evidence={evidence}
+        activeEvidenceId={activeEvidenceId}
+        onClose={() => setEvidenceOpen(false)}
+        onSelectStructureById={handleSelectStructureId}
       />
     </div>
   );

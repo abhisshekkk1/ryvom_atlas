@@ -316,6 +316,7 @@ async function buildLayer(sourceDoc, layerName, predicate, simplifyOpts) {
     }
     totalTris += tris;
     const name = node.getName();
+    node.setExtras({ nodeName: name });
     const side = name.endsWith('.l') || /\.[oe][0-9]*l$/i.test(name) ? 'left' : name.endsWith('.r') || /\.[oe][0-9]*r$/i.test(name) ? 'right' : 'midline';
     manifestEntries.push({
       nodeName: name,

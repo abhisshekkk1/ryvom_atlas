@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "id": "glenohumeral-joint",
+    "name": "Shoulder (Glenohumeral Joint)",
+    "latinName": "Articulatio humeri / Articulatio glenohumeralis",
+    "jointType": "Ball-and-socket synovial joint",
+    "classification": "Multiaxial diarthrosis (3 degrees of freedom)",
+    "region": "shoulders",
+    "anchor": [0.165, 1.385, -0.025],
+    "bones": ["Scapula (glenoid cavity)", "Humerus (humeral head)"],
+    "keyLigaments": [
+      "Glenoid labrum",
+      "Superior, middle, and inferior glenohumeral ligaments",
+      "Coracohumeral ligament",
+      "Transverse humeral ligament"
+    ],
+    "meshPatterns": [
+      "glenohumeral",
+      "glenoid labrum",
+      "coracohumeral",
+      "transverse humeral ligament",
+      "subacromial bursa",
+      "subdeltoid bursa"
+    ],
+    "generalSummary": "The body's most mobile joint, connecting the upper arm bone (humerus) to the shallow socket (glenoid) of the shoulder blade. Because it sacrifices bony depth for huge range of motion, it relies heavily on the rotator cuff, labrum, and chest/back muscles for stability.",
+    "rangeOfMotion": [
+      { "movement": "Flexion", "degrees": "0–180°" },
+      { "movement": "Extension", "degrees": "0–60°" },
+      { "movement": "Abduction", "degrees": "0–180°" },
+      { "movement": "Horizontal Adduction", "degrees": "0–130°" },
+      { "movement": "Internal Rotation", "degrees": "0–70°" },
+      { "movement": "External Rotation", "degrees": "0–90°" }
+    ],
+    "movements": [
+      {
+        "name": "Horizontal Adduction & Flexion",
+        "plane": "Transverse / Sagittal",
+        "primaryMuscles": [
+          { "name": "Pectoralis major", "structureId": "pectoralis-major" }
+        ],
+        "secondaryMuscles": ["Anterior deltoid", "Coracobrachialis", "Biceps brachii (short head)"]
+      },
+      {
+        "name": "Scapular Protraction & Upward Rotation (Scapulothoracic companion)",
+        "plane": "Thoracic glide",
+        "primaryMuscles": [
+          { "name": "Serratus anterior", "structureId": "serratus-anterior" },
+          { "name": "Pectoralis minor", "structureId": "pectoralis-minor" }
+        ],
+        "secondaryMuscles": ["Trapezius (upper & lower)", "Levator scapulae"]
+      }
+    ],
+    "liftForm": [
+      {
+        "liftName": "Barbell Bench Press",
+        "exerciseId": "barbell-bench-press",
+        "jointPositionCues": [
+          "Keep shoulder blades tucked slightly down and back on the bench to center the humeral head in the glenoid",
+          "Tuck upper arms ~45–60° from the torso at chest touch rather than flaring to 90°",
+          "Stack wrists directly above elbows throughout the press"
+        ],
+        "commonFaults": [
+          "90° elbow flare increasing anterior capsule stress",
+          "Allowing shoulders to roll forward (protract) off the bench at lockout or touch"
+        ]
+      }
+    ],
+    "clinicalNotes": [
+      "The glenoid fossa covers only ~25–30% of the humeral head surface; the fibrocartilaginous glenoid labrum deepens the socket by ~50%.",
+      "Anterior instability/dislocation typically stresses the anteroinferior glenohumeral ligament and labrum (Bankart lesion) in abducted, externally rotated positions.",
+      "Healthy overhead motion requires coordinated scapulothoracic upward rotation via serratus anterior and trapezius."
+    ],
+    "relatedEvidenceIds": ["ev-bench-vs-fly", "ev-full-rom-hypertrophy"],
+    "reviewStatus": "ai-checked",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 9.6 Anatomy of Selected Synovial Joints",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Shoulder joint — Anatomy & ligaments",
+        "publisher": "Wikipedia (citing Gray's Anatomy)",
+        "url": "https://en.wikipedia.org/wiki/Shoulder_joint",
+        "accessed": "2026-12-23"
+      }
+    ]
+  }
+]

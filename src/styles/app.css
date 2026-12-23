@@ -975,6 +975,123 @@ input:focus-visible {
   color: var(--ink-muted);
 }
 
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-pills .preset-chip.is-selected {
+  background: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+
+.evidence-card {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.evidence-card.is-highlighted {
+  border-color: var(--accent);
+  background: #f0f9ff;
+}
+
+.evidence-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.evidence-topic {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.strength-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.strength-badge.is-strong {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.strength-badge.is-moderate {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.strength-badge.is-mixed,
+.strength-badge.is-emerging {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.evidence-card h3 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.evidence-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.evidence-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.evidence-foot a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+
+.evidence-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mini-link-btn {
+  min-height: 36px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
 @media (max-width: 767px) {
   .desktop-only {
     display: none !important;
@@ -1025,10 +1142,14 @@ input:focus-visible {
     top: auto;
     left: 8px;
     right: 8px;
-    bottom: 72px;
+    bottom: 66px;
     width: auto;
-    max-height: 55dvh;
+    max-height: 50dvh;
     z-index: 32;
+  }
+
+  .detail-drawer.is-isolated {
+    max-height: 44dvh;
   }
 
   .camera-bar {
@@ -1042,6 +1163,11 @@ input:focus-visible {
     min-width: 36px;
     padding: 0 5px;
     font-size: 12px;
+  }
+
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 6px;
   }
 
   .nav-pill {

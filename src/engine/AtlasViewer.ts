@@ -29,7 +29,8 @@ export interface ViewerCallbacks {
 export interface ViewerStateInput {
   layers: LayerToggleState;
   selectedNodes: string[];
-  highlightedAttachments: string[];
+  highlightedOriginAttachments: string[];
+  highlightedInsertionAttachments: string[];
   hiddenNodes: string[];
   isolate: boolean;
   ghostSkeleton: boolean;
@@ -88,6 +89,7 @@ export class AtlasViewer {
   private lastView = '';
   private lastReset = -1;
   private lastFocus = -1;
+  private lastIsolate = false;
   private currentState: ViewerStateInput | null = null;
 
   private targetCamPos = new THREE.Vector3();
@@ -195,11 +197,11 @@ export class AtlasViewer {
     });
 
     this.ghostBoneMat = new THREE.MeshStandardMaterial({
-      color: 0xd6d3c9,
-      roughness: 0.7,
-      metalness: 0.02,
+      color: 0x94a3b8,
+      roughness: 0.72,
+      metalness: 0.04,
       transparent: true,
-      opacity: 0.16,
+      opacity: 0.28,
       depthWrite: false,
       side: THREE.DoubleSide
     });
@@ -207,16 +209,22 @@ export class AtlasViewer {
     this.originHighlightMat = new THREE.MeshStandardMaterial({
       color: 0x0284c7,
       emissive: 0x0ea5e9,
-      emissiveIntensity: 0.65,
+      emissiveIntensity: 0.72,
       roughness: 0.35,
+      polygonOffset: true,
+      polygonOffsetFactor: -3,
+      polygonOffsetUnits: -3,
       side: THREE.DoubleSide
     });
 
     this.insertionHighlightMat = new THREE.MeshStandardMaterial({
       color: 0xea580c,
       emissive: 0xf97316,
-      emissiveIntensity: 0.65,
+      emissiveIntensity: 0.72,
       roughness: 0.35,
+      polygonOffset: true,
+      polygonOffsetFactor: -3,
+      polygonOffsetUnits: -3,
       side: THREE.DoubleSide
     });
 
@@ -425,7 +433,9 @@ export class AtlasViewer {
 
             group.traverse((obj) => {
               if (!(obj instanceof THREE.Mesh)) return;
-              const nodeName = obj.name || obj.parent?.name || '';
+              const ownExtra = obj.userData?.nodeName as string | undefined;
+              const parentExtra = obj.parent?.userData?.nodeName as string | undefined;
+              const nodeName = ownExtra || parentExtra || obj.name.replace(/_\d+$/, '') || obj.parent?.name || '';
               const mNode = this.nodeMeta.get(nodeName);
               const subLayer = mNode?.subLayer ?? (layerId as ManifestNode['subLayer']);
               const toggleKey = subLayerToToggleKey(layerId, subLayer);
@@ -484,14 +494,19 @@ export class AtlasViewer {
     if (state.isolate && state.ghostSkeleton) {
       neededLayers.add('bones');
     }
-    if (state.highlightedAttachments.length > 0) {
+    if (
+      state.highlightedOriginAttachments.length > 0 ||
+      state.highlightedInsertionAttachments.length > 0
+    ) {
       neededLayers.add('attachments');
     }
     void this.ensureLayersLoaded([...neededLayers]);
 
     const selectedSet = new Set(state.selectedNodes);
     const hiddenSet = new Set(state.hiddenNodes);
-    const attachSet = new Set(state.highlightedAttachments);
+    const originSet = new Set(state.highlightedOriginAttachments);
+    const insertionSet = new Set(state.highlightedInsertionAttachments);
+    const attachCount = originSet.size + insertionSet.size;
 
     this.jointPinsGroup.visible = state.layers.jointPins && !state.isolate;
 
@@ -507,7 +522,7 @@ export class AtlasViewer {
                 ? state.layers['joints-capsules'] || state.layers.ligaments
                 : layerId === 'tendons-fascia'
                   ? state.layers.tendons || state.layers.fascia
-                  : state.layers.attachments || attachSet.size > 0;
+                  : state.layers.attachments || attachCount > 0;
 
       group.visible = layerHasAnyToggle || state.isolate;
 
@@ -517,7 +532,9 @@ export class AtlasViewer {
         if (!meta?.nodeName) return;
 
         const isSelected = selectedSet.has(meta.nodeName);
-        const isAttachHighlighted = attachSet.has(meta.nodeName);
+        const isOrigin = originSet.has(meta.nodeName);
+        const isInsertion = insertionSet.has(meta.nodeName);
+        const isAttachHighlighted = isOrigin || isInsertion;
         const isHidden = hiddenSet.has(meta.nodeName);
 
         let visible = !isHidden && Boolean(state.layers[meta.toggleKey]);
@@ -534,7 +551,7 @@ export class AtlasViewer {
           }
         } else if (meta.layer === 'attachments') {
           visible =
-            attachSet.size > 0
+            attachCount > 0
               ? isAttachHighlighted
               : Boolean(state.layers.attachments);
         }
@@ -545,10 +562,10 @@ export class AtlasViewer {
         // Material highlight / ghosting
         if (useGhostBone) {
           obj.material = this.ghostBoneMat;
-        } else if (isAttachHighlighted) {
-          obj.material = /\.[e][0-9]*[rl]?$/i.test(meta.nodeName)
-            ? this.insertionHighlightMat
-            : this.originHighlightMat;
+        } else if (isInsertion) {
+          obj.material = this.insertionHighlightMat;
+        } else if (isOrigin) {
+          obj.material = this.originHighlightMat;
         } else if (isSelected) {
           obj.material = this.highlightMat;
         } else {
@@ -581,14 +598,22 @@ export class AtlasViewer {
     }
 
     if (state.view !== this.lastView || state.resetCounter !== this.lastReset) {
+      this.camera.clearViewOffset();
       this.setCameraPreset(state.view, state.resetCounter !== this.lastReset);
       this.lastView = state.view;
       this.lastReset = state.resetCounter;
     }
 
-    if (state.focusCounter !== this.lastFocus && state.selectedNodes.length > 0) {
-      this.frameNodes(state.selectedNodes);
+    if (
+      (state.focusCounter !== this.lastFocus || state.isolate !== this.lastIsolate) &&
+      state.selectedNodes.length > 0
+    ) {
+      this.frameNodes(state.selectedNodes, state.inspectorOpen);
       this.lastFocus = state.focusCounter;
+      this.lastIsolate = state.isolate;
+    } else if (!state.inspectorOpen) {
+      this.camera.clearViewOffset();
+      this.lastIsolate = state.isolate;
     }
 
     this.controls.autoRotate = state.autoRotate && !state.isolate;
@@ -624,7 +649,7 @@ export class AtlasViewer {
     this.dirty = true;
   }
 
-  public frameNodes(nodeNames: string[]): void {
+  public frameNodes(nodeNames: string[], inspectorOpen = true): void {
     const box = new THREE.Box3();
     for (const name of nodeNames) {
       const m = this.nodeMeta.get(name);
@@ -635,11 +660,19 @@ export class AtlasViewer {
     }
     if (box.isEmpty()) return;
 
+    const w = Math.max(1, this.container.clientWidth);
+    const h = Math.max(1, this.container.clientHeight);
+    if (inspectorOpen && w < 768) {
+      this.camera.setViewOffset(w, h, 0, Math.round(h * 0.25), w, h);
+    } else {
+      this.camera.clearViewOffset();
+    }
+
     const center = box.getCenter(new THREE.Vector3());
     const size = box.getSize(new THREE.Vector3());
     const maxDim = Math.max(size.x, size.y, size.z, 0.12);
     const fovRad = THREE.MathUtils.degToRad(this.camera.fov);
-    const distance = Math.max(0.45, Math.min(3.2, (maxDim / (2 * Math.tan(fovRad / 2))) * 2.15));
+    const distance = Math.max(0.45, Math.min(3.2, (maxDim / (2 * Math.tan(fovRad / 2))) * (w < 768 ? 2.65 : 2.15)));
 
     const currentDir = this.camera.position.clone().sub(this.controls.target);
     if (currentDir.lengthSq() < 0.001) currentDir.set(0.3, 0.15, 1);

@@ -38,6 +38,14 @@
       "type": "array",
       "items": { "type": "string" }
     },
+    "originAttachmentPatterns": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "insertionAttachmentPatterns": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
     "relatedJointIds": { "type": "array", "items": { "type": "string" } },
     "relatedExerciseIds": { "type": "array", "items": { "type": "string" } },
     "relatedEvidenceIds": { "type": "array", "items": { "type": "string" } },

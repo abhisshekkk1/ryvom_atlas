@@ -162,7 +162,9 @@ export function DetailPanel({
         </button>
 
         {selection.kind === 'structure' &&
-          (selection.structure.attachmentPatterns?.length ?? 0) > 0 && (
+          ((selection.structure.originAttachmentPatterns?.length ?? 0) > 0 ||
+            (selection.structure.insertionAttachmentPatterns?.length ?? 0) > 0 ||
+            (selection.structure.attachmentPatterns?.length ?? 0) > 0) && (
             <button
               type="button"
               className={`action-chip ${showAttachments ? 'is-active' : ''}`}

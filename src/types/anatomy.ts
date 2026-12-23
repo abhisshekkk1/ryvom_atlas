@@ -53,6 +53,8 @@ export interface StructureRecord {
   region: RegionId;
   meshPatterns: string[];
   attachmentPatterns?: string[];
+  originAttachmentPatterns?: string[];
+  insertionAttachmentPatterns?: string[];
   relatedJointIds?: string[];
   relatedExerciseIds?: string[];
   relatedEvidenceIds?: string[];

@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "id": "ev-bench-vs-fly",
+    "topic": "Chest Hypertrophy",
+    "question": "Does a compound press (dumbbell bench press) build more chest muscle than an isolation fly (dumbbell fly)?",
+    "shortAnswer": "In a 10-week randomized trial of 26 resistance-trained men, dumbbell bench press and dumbbell fly produced statistically similar increases in pectoralis major muscle thickness across medial, middle, and lateral regions when weekly set volume was matched.",
+    "evidenceStrength": "Moderate",
+    "studyType": "10-Week Randomized Training Trial",
+    "whoWasStudied": "26 young resistance-trained men (mean 3.3 ± 3.1 years training experience), training 2×/week for 10 weeks with ultrasound muscle thickness measured at 30%, 50%, and 70% sites.",
+    "limits": "Single 10-week trial in young trained males only; measures muscle thickness via ultrasound rather than whole-muscle MRI volume, and results may differ in beginners or across barbell vs machine variations.",
+    "citation": {
+      "title": "Dumbbell Bench Press and Dumbbell Fly Elicit Similar Pectoralis Major Muscle Hypertrophy in Recreationally Trained Men.",
+      "authors": "Dell'Avanzi FG, Enes A, Alves-Marques F, Costa-Rodrigues J, Bello G, Schoenfeld BJ, Souza-Junior TP, et al.",
+      "journal": "Journal of Strength and Conditioning Research",
+      "year": 2026,
+      "doi": "10.1519/JSC.0000000000005739",
+      "pmid": "43044059",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044059/",
+      "verifiedOpened": true
+    },
+    "linkedStructureIds": ["pectoralis-major"],
+    "linkedExerciseIds": ["barbell-bench-press", "dumbbell-chest-fly"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "ev-full-rom-hypertrophy",
+    "topic": "Range of Motion",
+    "question": "Does training through a full range of motion outperform partial reps for strength and muscle growth?",
+    "shortAnswer": "Across 16 studies pooled in a PROSPERO-registered meta-analysis, full ROM training produced significantly greater strength gains (ES = 0.56) and lower-limb hypertrophy (ES = 0.88) than partial ROM, with a positive trend for functional performance.",
+    "evidenceStrength": "Strong",
+    "studyType": "Systematic Review & Meta-Analysis (16 studies)",
+    "whoWasStudied": "Pooled healthy adult participants across 16 longitudinal full- vs partial-ROM resistance training studies evaluated with RoB 2 and GRADE.",
+    "limits": "Most included hypertrophy trials studied lower-limb muscles; upper-body and specific stretched-partial comparisons were sparse in the 2021 literature.",
+    "citation": {
+      "title": "Effects of range of motion on resistance training adaptations: A systematic review and meta-analysis.",
+      "authors": "Pallarés JG, Hernández-Belmonte A, Martínez-Cava A, Vetrovsky T, Steffl M, Courel-Ibáñez J.",
+      "journal": "Scandinavian Journal of Medicine & Science in Sports",
+      "year": 2021,
+      "doi": "10.1111/sms.14006",
+      "pmid": "34170576",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34170576/",
+      "verifiedOpened": true
+    },
+    "linkedStructureIds": ["pectoralis-major"],
+    "linkedExerciseIds": ["barbell-bench-press", "push-up"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "ev-longer-muscle-length",
+    "topic": "Stretched-Position Training",
+    "question": "Does emphasizing the stretched (longer muscle length) portion of a lift increase hypertrophy?",
+    "shortAnswer": "A 2026 systematic review of 8 training trials (n = 120 adults) found that training at longer muscle lengths may produce greater muscle growth and fascicle length increases than shorter muscle lengths, though overall evidence remains mixed.",
+    "evidenceStrength": "Mixed",
+    "studyType": "Systematic Review (8 trials, n = 120)",
+    "whoWasStudied": "120 healthy adults aged ≥18 across 8 resistance training interventions ≥4 weeks comparing longer- vs shorter-muscle-length training.",
+    "limits": "Small total sample size (n = 120), no direct serial sarcomere number measurements, and 7 of 8 trials estimated fascicle length via linear extrapolation.",
+    "citation": {
+      "title": "Does longer-muscle length resistance training cause greater longitudinal growth in humans? A systematic review.",
+      "authors": "Wolf M, Korakakis PA, Roberts MD, Plotkin DL, Franchi MV, et al.",
+      "journal": "Sports Medicine and Health Science",
+      "year": 2026,
+      "doi": "10.1016/j.smhs.2025.03.001",
+      "pmid": "41646176",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41646176/",
+      "verifiedOpened": true
+    },
+    "linkedStructureIds": ["pectoralis-major"],
+    "linkedExerciseIds": ["incline-dumbbell-press", "dumbbell-chest-fly"],
+    "reviewStatus": "ai-checked"
+  }
+]

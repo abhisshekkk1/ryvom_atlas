@@ -1,1 +1,157 @@
-[]
+[
+  {
+    "id": "barbell-bench-press",
+    "name": "Barbell Bench Press",
+    "pattern": "Horizontal Push",
+    "equipment": "Barbell + Flat Bench",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["pectoralis-major"],
+    "secondaryMuscleIds": ["serratus-anterior"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Foundational bilateral horizontal press targeting the sternocostal and clavicular pectoralis major, anterior deltoids, and triceps.",
+    "cues": [
+      "Plant feet firmly and maintain a natural, stable upper-back arch with shoulder blades retracted/depressed",
+      "Grip slightly wider than shoulder width so forearms stay vertical at the chest",
+      "Lower bar under control to the lower sternum/nipple line with elbows ~45–60° from the ribs"
+    ],
+    "commonMistakes": [
+      "Bouncing the bar off the sternum or cutting reps short inches above the chest",
+      "Flaring elbows out to 90° and letting shoulders roll forward"
+    ],
+    "regressions": ["Dumbbell Floor Press", "Machine Chest Press", "Incline Push-Up"],
+    "progressions": ["Competition-Paused Bench Press", "Tempo 3-1-0 Bench Press"],
+    "alternatives": ["Dumbbell Bench Press", "Weighted Push-Up", "Converging Chest Press Machine"],
+    "programming": {
+      "sets": "3–5 sets",
+      "reps": "5–10 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-1 tempo · RPE 7–9 (1–3 reps in reserve)"
+    },
+    "evidenceIds": ["ev-full-rom-hypertrophy"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "incline-dumbbell-press",
+    "name": "Low-Incline Dumbbell Press (15–30°)",
+    "pattern": "Incline Horizontal/Diagonal Push",
+    "equipment": "Dumbbells + Adjustable Bench",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["pectoralis-major"],
+    "secondaryMuscleIds": ["serratus-anterior"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Pressing on a modest 15–30° bench angle increases clavicular (upper) pectoralis major alignment while allowing a deep, shoulder-friendly dumbbell arc.",
+    "cues": [
+      "Set bench to 15–30° (steep 45–60° benches shift more work onto anterior deltoids)",
+      "Allow dumbbells to lower smoothly alongside the upper chest for a full pec stretch",
+      "Press slightly up and inward without clanking weights together"
+    ],
+    "commonMistakes": [
+      "Setting the bench angle too steep (>45°), turning it into a front-delt press",
+      "Dropping elbows below bench plane while shrugging shoulders toward ears"
+    ],
+    "regressions": ["15° Smith Machine Incline Press", "Incline Machine Press"],
+    "progressions": ["Paused 30° Incline Dumbbell Press", "Slow-Eccentric Dumbbell Press"],
+    "alternatives": ["Low-to-High Cable Press", "Incline Barbell Bench Press"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–12 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "2-1-1 tempo · RPE 7–9"
+    },
+    "evidenceIds": ["ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "push-up",
+    "name": "Push-Up (Full Scapular Motion)",
+    "pattern": "Horizontal Push (Closed-Chain)",
+    "equipment": "Bodyweight (optional bands/plates)",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["pectoralis-major"],
+    "secondaryMuscleIds": ["serratus-anterior", "pectoralis-minor"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Closed-chain horizontal push that trains the pectoralis major while letting the shoulder blades glide freely via the serratus anterior.",
+    "cues": [
+      "Brace glutes and abs so head, ribcage, and hips move as one straight plank",
+      "Point fingers slightly outward and screw palms gently into the floor, elbows ~45° back",
+      "Lower chest lightly to floor/target, then press all the way up until shoulder blades wrap forward"
+    ],
+    "commonMistakes": [
+      "Sagging the lower back or letting the head drop ahead of the chest",
+      "Stopping short of full protraction at the top or flaring elbows to 90°"
+    ],
+    "regressions": ["Wall Push-Up", "Hands-Elevated Bench Push-Up"],
+    "progressions": ["Deficit Push-Up (parallettes/blocks)", "Ring Push-Up", "Weighted Push-Up"],
+    "alternatives": ["Dumbbell Bench Press", "Chest Press Machine"],
+    "programming": {
+      "sets": "3–4 sets",
+      "reps": "8–20 reps (near failure or 1–2 RIR)",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-0-1 tempo · RPE 7–9"
+    },
+    "evidenceIds": ["ev-full-rom-hypertrophy"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "dumbbell-chest-fly",
+    "name": "Dumbbell Chest Fly",
+    "pattern": "Horizontal Shoulder Adduction",
+    "equipment": "Dumbbells + Flat or Low-Incline Bench",
+    "difficulty": "Intermediate",
+    "primaryMuscleIds": ["pectoralis-major"],
+    "secondaryMuscleIds": [],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Single-joint horizontal adduction exercise emphasizing maximal pectoralis major stretch in the bottom half of the arc.",
+    "cues": [
+      "Maintain a fixed soft bend (15–25°) at the elbows throughout — do not turn it into a press",
+      "Open arms smoothly until you feel a comfortable deep stretch across the chest",
+      "Arc hands back together until tension begins to drop near the top three-quarters"
+    ],
+    "commonMistakes": [
+      "Using excessive weight that forces elbows to collapse into a bent press",
+      "Overstretching into painful anterior shoulder capsule tightness"
+    ],
+    "regressions": ["Pec-Deck Machine Fly", "Seated Cable Fly"],
+    "progressions": ["Low-Incline Paused Dumbbell Fly", "Cambered / Deep-Stretch Cable Fly"],
+    "alternatives": ["Seated Cable Fly", "Machine Pec Deck"],
+    "programming": {
+      "sets": "2–4 sets",
+      "reps": "10–15 reps",
+      "frequency": "1–2× / week",
+      "tempoOrRpe": "3-1-1 tempo · RPE 7–9"
+    },
+    "evidenceIds": ["ev-bench-vs-fly", "ev-longer-muscle-length"],
+    "reviewStatus": "ai-checked"
+  },
+  {
+    "id": "scapular-push-up",
+    "name": "Scapular Push-Up (Push-Up Plus)",
+    "pattern": "Scapular Protraction",
+    "equipment": "Bodyweight",
+    "difficulty": "Beginner",
+    "primaryMuscleIds": ["serratus-anterior"],
+    "secondaryMuscleIds": ["pectoralis-minor"],
+    "jointIds": ["glenohumeral-joint"],
+    "generalSummary": "Targeted scapular protraction drill keeping elbows locked while gliding the shoulder blades smoothly around the rib cage.",
+    "cues": [
+      "Start in a high plank with straight elbows and braced core",
+      "Allow shoulder blades to glide gently together (retraction) without bending elbows or sagging hips",
+      "Push floor firmly away to separate shoulder blades as wide as possible (protraction)"
+    ],
+    "commonMistakes": [
+      "Flexing the thoracic spine like a cat-cow instead of gliding the scapulae",
+      "Bending the elbows or letting the pelvis drop toward the floor"
+    ],
+    "regressions": ["Wall Scapular Push-Up", "Quadruped Scapular Push-Up"],
+    "progressions": ["Plank Push-Up Plus", "Forearm Plank Plus", "Banded Serratus Push-Up Plus"],
+    "alternatives": ["Foam Roller Serratus Wall Slide", "Supine Dumbbell Serratus Punch"],
+    "programming": {
+      "sets": "2–3 sets",
+      "reps": "12–18 slow reps",
+      "frequency": "2–3× / week",
+      "tempoOrRpe": "2-1-2 control · RPE 7–8"
+    },
+    "evidenceIds": [],
+    "reviewStatus": "ai-checked"
+  }
+]

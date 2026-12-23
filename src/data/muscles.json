@@ -1,1 +1,293 @@
-[]
+[
+  {
+    "id": "pectoralis-major",
+    "name": "Pectoralis major",
+    "latinName": "Musculus pectoralis major",
+    "aliases": ["pecs", "chest", "clavicular head", "sternocostal head", "upper chest", "lower chest"],
+    "category": "muscle",
+    "layer": "muscles-superficial",
+    "region": "chest",
+    "meshPatterns": [
+      "Clavicular head of pectoralis major",
+      "Sternocostal head of pectoralis major",
+      "Abdominal part of pectoralis major"
+    ],
+    "originAttachmentPatterns": [
+      "Pectoralis major muscle\\.o[rl]",
+      "Sternocostal head of pectoralis major muscle\\.e",
+      "Abdominal part of pectoralis major muscle.*\\.o[rl]"
+    ],
+    "insertionAttachmentPatterns": [
+      "Pectoralis major muscle\\.e[rl]"
+    ],
+    "relatedJointIds": ["glenohumeral-joint"],
+    "relatedExerciseIds": [
+      "barbell-bench-press",
+      "incline-dumbbell-press",
+      "push-up",
+      "dumbbell-chest-fly"
+    ],
+    "relatedEvidenceIds": [
+      "ev-bench-vs-fly",
+      "ev-full-rom-hypertrophy",
+      "ev-longer-muscle-length"
+    ],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Facts cross-checked against OpenStax A&P 2e (11.5), StatPearls NBK525991, and Wikipedia anatomy.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Anatomy, Thorax, Pectoralis Major (NBK525991)",
+        "publisher": "NCBI StatPearls / Wikipedia Anatomy (Gray's 20th ed.)",
+        "url": "https://en.wikipedia.org/wiki/Pectoralis_major",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The large, fan-shaped muscle covering the front of the upper chest. Its clavicular (upper) and sternocostal (mid/lower) fibers pull the upper arm across the chest, forward, and inward.",
+      "whatItDoes": "Powers pushing movements like push-ups and bench presses, hugs or brings the arms together in front of your torso, and rotates the upper arm inward.",
+      "bestExercises": [
+        "Barbell or Dumbbell Bench Press (overall chest strength & mass)",
+        "Low-Incline Dumbbell Press at 15–30° (upper/clavicular fibers)",
+        "Push-Ups or Weighted Push-Ups (joint-friendly bodyweight pressing)",
+        "Cable or Dumbbell Fly (horizontal adduction under deep stretch)"
+      ],
+      "commonMistakes": [
+        "Flaring elbows out to 90° on bench presses, crowding the front shoulder",
+        "Cutting off the bottom half of reps and skipping the stretched chest position",
+        "Letting shoulders roll forward off the bench instead of keeping shoulder blades tucked down and back"
+      ]
+    },
+    "trainer": {
+      "sets": "8–16 hard sets / week",
+      "reps": "6–15 reps (mix heavy 6–10 & hypertrophy 10–15)",
+      "frequency": "2× per week (e.g., 4–8 sets per session)",
+      "programmingNote": "Pair one flat or slight-incline horizontal press with one incline press or fly variation across the week, prioritizing controlled eccentric stretch near the chest.",
+      "formCues": [
+        "Set scapulae slightly depressed and retracted against the bench before unracking",
+        "Tuck elbows roughly 45–60° relative to the torso rather than flaring straight out at 90°",
+        "Control a 2-second descent to a full chest stretch with a brief pause before driving up",
+        "Think of pushing your biceps together toward the midline, not just locking out elbows"
+      ],
+      "regressions": [
+        "Incline Hands-Elevated Push-Up (hands on bench or wall)",
+        "Floor Dumbbell Press (limits bottom shoulder extension if anterior shoulder is irritable)",
+        "Seated Chest Press Machine (external stability for beginners)"
+      ],
+      "progressions": [
+        "Paused Flat Barbell Bench Press",
+        "30° Incline Dumbbell Press with deep bottom stretch",
+        "Ring Push-Ups or Deficit Push-Ups",
+        "Weighted Chest Dips (slight forward torso lean)"
+      ],
+      "alternatives": [
+        "Machine Chest Press",
+        "Seated Cable Press",
+        "Pec-Deck Fly Machine"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Clavicular head: anterior surface of medial half of clavicle",
+        "Sternocostal head: anterior sternum and costal cartilages of ribs 1–6 (occasionally 7)",
+        "Abdominal part: aponeurosis of external abdominal oblique muscle"
+      ],
+      "insertion": [
+        "Lateral lip of intertubercular sulcus (bicipital groove) of the humerus via a bilaminar twisted tendon (~5 cm wide)"
+      ],
+      "nerveSupply": "Dual innervation: Lateral pectoral nerve (C5–C6/C7, lateral cord) primarily to clavicular head; Medial pectoral nerve (C8–T1, medial cord) piercing pectoralis minor to sternocostal head",
+      "bloodSupply": "Pectoral branch of thoracoacromial artery (axillary artery branch) and perforating branches of internal thoracic artery",
+      "actions": [
+        "Horizontal adduction and adduction of the humerus at the glenohumeral joint",
+        "Medial (internal) rotation of the humerus",
+        "Clavicular head: flexion of the extended humerus",
+        "Sternocostal head: extension of the flexed humerus back toward anatomical position"
+      ],
+      "jointTypeContext": "Crosses the glenohumeral joint (ball-and-socket synovial) and acts indirectly across the sternoclavicular/acromioclavicular girdle",
+      "rangeOfMotionContext": "Maximal sarcomere stretch occurs in combined horizontal abduction and slight shoulder extension/external rotation",
+      "clinicalNotes": [
+        "Ruptures occur most often at the distal musculotendinous junction or humeral avulsion during heavy eccentric bench pressing; acute surgical repair typically outperforms delayed reconstruction.",
+        "Poland syndrome involves congenital unilateral absence or hypoplasia of the sternocostal pectoralis major, often alongside ipsilateral hand anomalies.",
+        "Shortened/hypertonic pectoralis fibers paired with weak scapular retractors can contribute to anterior shoulder protraction."
+      ]
+    }
+  },
+  {
+    "id": "pectoralis-minor",
+    "name": "Pectoralis minor",
+    "latinName": "Musculus pectoralis minor",
+    "aliases": ["pec minor", "deep chest"],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "chest",
+    "meshPatterns": ["Pectoralis minor muscle"],
+    "originAttachmentPatterns": ["Pectoralis minor muscle\\.e"],
+    "insertionAttachmentPatterns": ["Pectoralis minor muscle\\.o[rl]"],
+    "relatedJointIds": ["glenohumeral-joint"],
+    "relatedExerciseIds": ["scapular-push-up", "push-up"],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Anatomy (Gray's 20th ed.).",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Pectoralis minor muscle",
+        "publisher": "Wikipedia (citing Gray's Anatomy 20th ed.)",
+        "url": "https://en.wikipedia.org/wiki/Pectoralis_minor",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "A thin, triangular muscle sitting directly underneath the pectoralis major. Instead of attaching to your arm bone, it pulls the front of your shoulder blade forward and downward.",
+      "whatItDoes": "Helps tilt and pull the shoulder blade forward around the rib cage during reaching or dipping motions, and lifts the upper ribs slightly during deep breathing.",
+      "bestExercises": [
+        "Trained indirectly during Dips, Push-Up Plus, and Pressing movements",
+        "Controlled Scapular Depression on Dip Bars (support holds)"
+      ],
+      "commonMistakes": [
+        "Letting tight pec minor muscles pull the shoulders slumped forward during desk work",
+        "Confusing pec minor tightness with general chest weakness — most lifters need mobility and lower-trap/serratus balance rather than isolated pec minor hypertrophy"
+      ]
+    },
+    "trainer": {
+      "sets": "2–4 accessory sets / week (or indirect via dips/push-ups)",
+      "reps": "10–15 controlled scapular reps or 20–30s support holds",
+      "frequency": "1–2× per week as scapular control work",
+      "programmingNote": "Rarely trained for hypertrophy directly; focus on balanced scapular depression/upward rotation and thoracic extension mobility.",
+      "formCues": [
+        "Keep ribs stacked over pelvis instead of flaring the lower ribcage",
+        "Push shoulders cleanly away from ears during dip support holds"
+      ],
+      "regressions": ["Wall Push-Up Plus", "Seated Dip Machine Depression"],
+      "progressions": ["Parallel Bar Scapular Dips", "Ring Support Holds"],
+      "alternatives": ["Serratus anterior wall slides", "Lower-trap Y-raises for antagonistic balance"]
+    },
+    "medical": {
+      "origin": [
+        "Upper margins and outer surfaces of ribs 3, 4, and 5 near their costal cartilages (and aponeuroses over intercostal spaces)"
+      ],
+      "insertion": [
+        "Medial border and superior surface of the coracoid process of the scapula"
+      ],
+      "nerveSupply": "Medial pectoral nerve (C8, T1), which pierces pectoralis minor to enter pectoralis major",
+      "bloodSupply": "Pectoral branch of thoracoacromial artery and lateral thoracic / superior thoracic branches",
+      "actions": [
+        "Scapular protraction (abduction), depression, and anterior tilting of the scapula",
+        "Accessory muscle of inspiration: elevates ribs 3–5 when the scapula is fixed"
+      ],
+      "jointTypeContext": "Acts across the scapulothoracic functional articulation (no direct glenohumeral attachment)",
+      "rangeOfMotionContext": "Shortening limits scapular posterior tilt and upward rotation during overhead elevation",
+      "clinicalNotes": [
+        "Key anatomical landmark: divides the axillary artery into 3 surgical parts (1st medial, 2nd posterior/deep, 3rd lateral) and defines axillary lymph node Levels I–III.",
+        "Adaptive shortening or spasm can compress the brachial plexus cords and subclavian/axillary vessels beneath the coracoid (pectoralis minor syndrome / neurogenic thoracic outlet syndrome).",
+        "Excessive anterior scapular tilt from pec minor stiffness narrows the subacromial space during overhead elevation."
+      ]
+    }
+  },
+  {
+    "id": "serratus-anterior",
+    "name": "Serratus anterior",
+    "latinName": "Musculus serratus anterior",
+    "aliases": ["boxer's muscle", "serratus", "winging stabilizer"],
+    "category": "muscle",
+    "layer": "muscles-deep",
+    "region": "chest",
+    "meshPatterns": ["Serratus anterior muscle"],
+    "originAttachmentPatterns": ["Serratus anterior muscle\\.e"],
+    "insertionAttachmentPatterns": ["Serratus anterior muscle\\.o[rl]"],
+    "relatedJointIds": ["glenohumeral-joint"],
+    "relatedExerciseIds": ["scapular-push-up", "push-up", "incline-dumbbell-press"],
+    "relatedEvidenceIds": [],
+    "coverageLevel": "full",
+    "reviewStatus": "ai-checked",
+    "reviewNote": "Verified against OpenStax A&P 2e (11.5), Wikipedia Anatomy, and StatPearls NBK531457.",
+    "sources": [
+      {
+        "title": "Anatomy and Physiology 2e — 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+        "accessed": "2026-12-23"
+      },
+      {
+        "title": "Serratus anterior muscle (citing StatPearls & Gray's Anatomy)",
+        "publisher": "Wikipedia / NCBI StatPearls NBK531457",
+        "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+        "accessed": "2026-12-23"
+      }
+    ],
+    "general": {
+      "summary": "The saw-toothed muscle wrapping along the side of your rib cage underneath your armpit. Often called the 'boxer's muscle,' it hugs your shoulder blade smoothly against your ribs and helps raise your arm overhead.",
+      "whatItDoes": "Pushes your shoulder blade forward when punching or finishing a push-up, and teams up with your trapezius to rotate the shoulder blade upward so you can press weights safely overhead.",
+      "bestExercises": [
+        "Scapular Push-Ups (Push-Up Plus)",
+        "Serratus Wall Slides with Foam Roller",
+        "Landmine Single-Arm Press",
+        "Full-ROM Push-Ups (allowing natural scapular protraction at the top)"
+      ],
+      "commonMistakes": [
+        "Pinning shoulder blades together on push-ups and overhead presses instead of letting them glide forward/upward",
+        "Shrugging the upper traps to compensate when pressing overhead",
+        "Bending the lumbar spine instead of moving the shoulder blades around the ribcage"
+      ]
+    },
+    "trainer": {
+      "sets": "3–6 direct sets / week",
+      "reps": "10–20 controlled reps (emphasizing end-range protraction/upward rotation)",
+      "frequency": "2–3× per week (great warm-up or shoulder health finisher)",
+      "programmingNote": "Unlike bench press (where scapulae stay anchored to the bench), closed-chain push-ups and overhead/landmine presses let serratus anterior move naturally.",
+      "formCues": [
+        "At the top of a push-up, actively push the floor away until the upper back rounds slightly without sagging your hips",
+        "On wall slides, reach elbows forward and upward at a ~30° scapular plane angle",
+        "Keep neck relaxed so upper trapezius does not take over"
+      ],
+      "regressions": [
+        "Wall Scapular Push-Up",
+        "Forearm Wall Slide",
+        "Supine Dumbbell Scapular Punch"
+      ],
+      "progressions": [
+        "Plank Push-Up Plus",
+        "Banded Serratus Punch + Overhead Reach",
+        "Single-Arm Half-Kneeling Landmine Press"
+      ],
+      "alternatives": [
+        "TRX / Ring Push-Up Plus",
+        "Bear Crawl Holds",
+        "Kettlebell Arm-Bar / Overhead Carry"
+      ]
+    },
+    "medical": {
+      "origin": [
+        "Outer surfaces and superior borders of ribs 1–8 or 1–9 via muscular slips (typically 10 slips; two from rib 2)"
+      ],
+      "insertion": [
+        "Anterior (costal) surface of the entire medial border of the scapula, concentrating at the superior and especially inferior angles"
+      ],
+      "nerveSupply": "Long thoracic nerve (C5, C6, C7) traveling superficially along the outer surface of the muscle",
+      "bloodSupply": "Lateral thoracic artery (upper/middle portions) and thoracodorsal artery (lower portion); superior thoracic artery to upper slips",
+      "actions": [
+        "Protraction (abduction) of the scapula around the thoracic wall",
+        "Upward (lateral) rotation of the scapula (inferior fibers pair with upper and lower trapezius) enabling >90° overhead humeral elevation",
+        "Holds medial scapular border flush against the thoracic wall; accessory inspiratory rib elevator when scapula is fixed"
+      ],
+      "jointTypeContext": "Stabilizes and rotates the scapulothoracic gliding plane, enabling full glenohumeral overhead elevation",
+      "rangeOfMotionContext": "Essential for the scapulohumeral rhythm (~2:1 GH to ST motion) needed to reach 170–180° shoulder flexion/abduction",
+      "clinicalNotes": [
+        "Injury to the long thoracic nerve (axillary lymph node dissection, heavy backpack palsy, trauma, or viral neuritis) causes classic medial scapular winging, accentuated when pushing forward against a wall.",
+        "Weakness or delayed activation impairs scapular upward rotation and posterior tilt, strongly linked to subacromial impingement symptoms."
+      ]
+    }
+  }
+]
