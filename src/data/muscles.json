@@ -39,7 +39,9 @@
     "relatedEvidenceIds": [
       "ev-bench-vs-fly",
       "ev-full-rom-hypertrophy",
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-training-volume-dose",
+      "ev-load-magnitude"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -371,7 +373,11 @@
       "face-pull",
       "barbell-bench-press"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-lat-pulldown-grips",
+      "ev-training-frequency",
+      "ev-load-magnitude"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Deltoid muscle.",
@@ -476,7 +482,9 @@
       "overhead-barbell-press",
       "face-pull"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-rotator-cuff-exercise"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Supraspinatus muscle.",
@@ -577,7 +585,9 @@
       "face-pull",
       "chest-supported-row"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-rotator-cuff-exercise"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Infraspinatus muscle.",
@@ -678,7 +688,9 @@
       "side-lying-external-rotation",
       "face-pull"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-rotator-cuff-exercise"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Teres minor muscle.",
@@ -777,7 +789,9 @@
       "push-up",
       "pull-up"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-rotator-cuff-exercise"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Subscapularis muscle.",
@@ -980,7 +994,9 @@
       "overhead-barbell-press",
       "conventional-deadlift"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-lat-pulldown-grips"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.3) and Wikipedia Trapezius (Z-Anatomy ascending/descending .e/.o reversal verified in 3D).",
@@ -1087,7 +1103,10 @@
       "barbell-bent-over-row",
       "conventional-deadlift"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-lat-pulldown-grips",
+      "ev-training-volume-dose"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.5) and Wikipedia Latissimus dorsi muscle.",
@@ -1486,7 +1505,9 @@
       "barbell-back-squat",
       "barbell-bent-over-row"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.3) and Wikipedia Erector spinae/Iliocostalis/Longissimus/Spinalis.",
@@ -1585,7 +1606,9 @@
       "back-extension",
       "conventional-deadlift"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "needs_review",
     "reviewNote": "Origin, insertion, posterior-ramus nerve supply, actions, and clinical significance verified via OpenStax A&P 2e (11.3) and Wikipedia Multifidus muscle; specific segmental arterial branch details were omitted in Wikipedia infobox and marked needs_review.",
@@ -2071,7 +2094,9 @@
       "pull-up"
     ],
     "relatedEvidenceIds": [
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-training-frequency",
+      "ev-load-magnitude"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -2374,7 +2399,8 @@
       "push-up"
     ],
     "relatedEvidenceIds": [
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-training-frequency"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -3616,7 +3642,9 @@
       "diaphragmatic-bracing",
       "barbell-back-squat"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.4) and Wikipedia Rectus abdominis muscle (Z-Anatomy .e/.o reversal verified in 3D coords).",
@@ -3920,7 +3948,9 @@
       "bird-dog",
       "pallof-press"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-core-low-back"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.4) and Wikipedia Transverse abdominal muscle.",
@@ -4124,7 +4154,11 @@
       "romanian-deadlift",
       "conventional-deadlift"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-squat-depth-hypertrophy",
+      "ev-hip-thrust-vs-squat",
+      "ev-training-volume-dose"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.6) and Wikipedia Gluteus maximus.",
@@ -4717,7 +4751,8 @@
     ],
     "relatedEvidenceIds": [
       "ev-full-rom-hypertrophy",
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-squat-depth-hypertrophy"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -4820,7 +4855,12 @@
       "conventional-deadlift"
     ],
     "relatedEvidenceIds": [
-      "ev-full-rom-hypertrophy"
+      "ev-full-rom-hypertrophy",
+      "ev-squat-depth-hypertrophy",
+      "ev-squat-knee-biomechanics",
+      "ev-hip-thrust-vs-squat",
+      "ev-training-volume-dose",
+      "ev-load-magnitude"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -4921,7 +4961,9 @@
       "bulgarian-split-squat"
     ],
     "relatedEvidenceIds": [
-      "ev-full-rom-hypertrophy"
+      "ev-full-rom-hypertrophy",
+      "ev-squat-depth-hypertrophy",
+      "ev-squat-knee-biomechanics"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -5214,7 +5256,9 @@
       "back-extension"
     ],
     "relatedEvidenceIds": [
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-squat-knee-biomechanics",
+      "ev-seated-vs-prone-leg-curl"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -5321,7 +5365,8 @@
       "conventional-deadlift"
     ],
     "relatedEvidenceIds": [
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-seated-vs-prone-leg-curl"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -5422,7 +5467,9 @@
       "seated-leg-curl",
       "conventional-deadlift"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-seated-vs-prone-leg-curl"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.6) and Wikipedia Semimembranosus muscle.",
@@ -5521,7 +5568,10 @@
       "conventional-deadlift",
       "copenhagen-adductor-plank"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-squat-depth-hypertrophy",
+      "ev-hip-thrust-vs-squat"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.6) and Wikipedia Adductor magnus muscle.",
@@ -5998,7 +6048,9 @@
       "seated-leg-curl"
     ],
     "relatedEvidenceIds": [
-      "ev-longer-muscle-length"
+      "ev-longer-muscle-length",
+      "ev-standing-vs-seated-calf",
+      "ev-training-frequency"
     ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
@@ -6102,7 +6154,9 @@
       "standing-calf-raise",
       "barbell-back-squat"
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-standing-vs-seated-calf"
+    ],
     "coverageLevel": "full",
     "reviewStatus": "ai-checked",
     "reviewNote": "Verified against OpenStax A&P 2e (11.6) and Wikipedia Soleus muscle (note: present in Z-Anatomy muscles-superficial layer because it occupies superficial-to-deep posterior fascial boundary distally).",

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import musclesJson from '../data/muscles.json';
 import jointsJson from '../data/joints.json';
+import evidenceJson from '../data/evidence.json';
+import exercisesJson from '../data/exercises.json';
 import manifestJson from '../../public/models/manifest.json';
 import {
   buildPatternIndex,
@@ -111,6 +113,19 @@ describe('structureLookup', () => {
     for (const { record, regexes } of indexed) {
       const matched = selectable.filter((n) => regexes.some((rx) => rx.test(n.nodeName)));
       expect(matched.length, `Expected >= 1 joint/ligament mesh for ${record.id}`).toBeGreaterThan(0);
+    }
+  });
+
+  it('verifies every evidence card has verifiedOpened PubMed citations and valid links', () => {
+    const muscleIds = new Set((musclesJson as unknown as StructureRecord[]).map((m) => m.id));
+    const exerciseIds = new Set((exercisesJson as Array<{ id: string }>).map((e) => e.id));
+    expect(evidenceJson.length).toBeGreaterThanOrEqual(12);
+    for (const ev of evidenceJson) {
+      expect(ev.citation.verifiedOpened).toBe(true);
+      expect(ev.citation.pmid).toMatch(/^\d+$/);
+      expect(ev.citation.url).toBe(`https://pubmed.ncbi.nlm.nih.gov/${ev.citation.pmid}/`);
+      for (const sid of ev.linkedStructureIds) expect(muscleIds.has(sid)).toBe(true);
+      for (const eid of ev.linkedExerciseIds) expect(exerciseIds.has(eid)).toBe(true);
     }
   });
 });

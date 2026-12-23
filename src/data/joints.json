@@ -6,8 +6,16 @@
     "jointType": "Ball-and-socket synovial joint",
     "classification": "Multiaxial diarthrosis (3 degrees of freedom)",
     "region": "shoulders",
-    "anchor": [0.163, 1.379, -0.028],
-    "bones": ["Scapula (glenoid cavity)", "Humerus (humeral head)", "Companion AC & SC girdle articulations"],
+    "anchor": [
+      0.163,
+      1.379,
+      -0.028
+    ],
+    "bones": [
+      "Scapula (glenoid cavity)",
+      "Humerus (humeral head)",
+      "Companion AC & SC girdle articulations"
+    ],
     "keyLigaments": [
       "Glenoid labrum (fibrocartilage socket rim)",
       "Superior, middle, and inferior glenohumeral ligaments",
@@ -24,53 +32,121 @@
     ],
     "generalSummary": "The body's most mobile joint, pairing a large spherical humeral head against a shallow glenoid socket roughly one-third its size. Mobility relies on loose capsular ligaments and dynamic 'living ligaments' — the four rotator cuff muscles — coordinated with scapular gliding.",
     "rangeOfMotion": [
-      { "movement": "Flexion", "degrees": "0–180°" },
-      { "movement": "Extension", "degrees": "0–60°" },
-      { "movement": "Abduction (combined GH + scapulothoracic)", "degrees": "0–180°" },
-      { "movement": "Horizontal Adduction", "degrees": "0–130°" },
-      { "movement": "Internal Rotation", "degrees": "0–70°" },
-      { "movement": "External Rotation", "degrees": "0–90°" }
+      {
+        "movement": "Flexion",
+        "degrees": "0–180°"
+      },
+      {
+        "movement": "Extension",
+        "degrees": "0–60°"
+      },
+      {
+        "movement": "Abduction (combined GH + scapulothoracic)",
+        "degrees": "0–180°"
+      },
+      {
+        "movement": "Horizontal Adduction",
+        "degrees": "0–130°"
+      },
+      {
+        "movement": "Internal Rotation",
+        "degrees": "0–70°"
+      },
+      {
+        "movement": "External Rotation",
+        "degrees": "0–90°"
+      }
     ],
     "movements": [
       {
         "name": "Horizontal Adduction & Flexion",
         "plane": "Transverse / Sagittal",
         "primaryMuscles": [
-          { "name": "Pectoralis major", "structureId": "pectoralis-major" },
-          { "name": "Deltoid (clavicular/anterior fibers)", "structureId": "deltoid" }
+          {
+            "name": "Pectoralis major",
+            "structureId": "pectoralis-major"
+          },
+          {
+            "name": "Deltoid (clavicular/anterior fibers)",
+            "structureId": "deltoid"
+          }
         ],
-        "secondaryMuscles": ["Coracobrachialis", "Biceps brachii (short head)"]
+        "secondaryMuscles": [
+          "Coracobrachialis",
+          "Biceps brachii (short head)"
+        ]
       },
       {
         "name": "Abduction & External Rotation",
         "plane": "Coronal / Transverse",
         "primaryMuscles": [
-          { "name": "Deltoid", "structureId": "deltoid" },
-          { "name": "Supraspinatus", "structureId": "supraspinatus" },
-          { "name": "Infraspinatus", "structureId": "infraspinatus" },
-          { "name": "Teres minor", "structureId": "teres-minor" }
+          {
+            "name": "Deltoid",
+            "structureId": "deltoid"
+          },
+          {
+            "name": "Supraspinatus",
+            "structureId": "supraspinatus"
+          },
+          {
+            "name": "Infraspinatus",
+            "structureId": "infraspinatus"
+          },
+          {
+            "name": "Teres minor",
+            "structureId": "teres-minor"
+          }
         ],
-        "secondaryMuscles": ["Upper & lower trapezius", "Serratus anterior"]
+        "secondaryMuscles": [
+          "Upper & lower trapezius",
+          "Serratus anterior"
+        ]
       },
       {
         "name": "Extension, Adduction & Internal Rotation",
         "plane": "Sagittal / Coronal",
         "primaryMuscles": [
-          { "name": "Latissimus dorsi", "structureId": "latissimus-dorsi" },
-          { "name": "Teres major", "structureId": "teres-major" },
-          { "name": "Subscapularis", "structureId": "subscapularis" }
+          {
+            "name": "Latissimus dorsi",
+            "structureId": "latissimus-dorsi"
+          },
+          {
+            "name": "Teres major",
+            "structureId": "teres-major"
+          },
+          {
+            "name": "Subscapularis",
+            "structureId": "subscapularis"
+          }
         ],
-        "secondaryMuscles": ["Posterior deltoid", "Triceps brachii (long head)", "Pectoralis major (sternocostal)"]
+        "secondaryMuscles": [
+          "Posterior deltoid",
+          "Triceps brachii (long head)",
+          "Pectoralis major (sternocostal)"
+        ]
       },
       {
         "name": "Scapular Protraction & Upward Rotation (Scapulothoracic companion)",
         "plane": "Thoracic glide",
         "primaryMuscles": [
-          { "name": "Serratus anterior", "structureId": "serratus-anterior" },
-          { "name": "Trapezius", "structureId": "trapezius" },
-          { "name": "Pectoralis minor", "structureId": "pectoralis-minor" }
+          {
+            "name": "Serratus anterior",
+            "structureId": "serratus-anterior"
+          },
+          {
+            "name": "Trapezius",
+            "structureId": "trapezius"
+          },
+          {
+            "name": "Pectoralis minor",
+            "structureId": "pectoralis-minor"
+          }
         ],
-        "secondaryMuscles": ["Rhomboid major", "Rhomboid minor", "Levator scapulae"]
+        "secondaryMuscles": [
+          "Rhomboid major",
+          "Rhomboid minor",
+          "Levator scapulae"
+        ]
       }
     ],
     "liftForm": [
@@ -117,7 +193,11 @@
       "Subacromial and subdeltoid bursae reduce tendon friction beneath the coracoacromial arch; rotator cuff tendons fuse into anterior/superior/posterior capsular walls while inferior dislocations occur most often in full abduction.",
       "Inflammation after trauma or surgery can scar the loose capsule folds, causing adhesive capsulitis ('frozen shoulder')."
     ],
-    "relatedEvidenceIds": ["ev-bench-vs-fly", "ev-full-rom-hypertrophy"],
+    "relatedEvidenceIds": [
+      "ev-bench-vs-fly",
+      "ev-full-rom-hypertrophy",
+      "ev-rotator-cuff-exercise"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
@@ -141,8 +221,16 @@
     "jointType": "Uniaxial synovial hinge + proximal radioulnar pivot within one capsule",
     "classification": "Composite synovial diarthrosis (flexion/extension + pronation/supination)",
     "region": "arms",
-    "anchor": [0.220, 1.107, -0.037],
-    "bones": ["Humerus (trochlea & capitulum)", "Ulna (trochlear & radial notches)", "Radius (radial head)"],
+    "anchor": [
+      0.22,
+      1.107,
+      -0.037
+    ],
+    "bones": [
+      "Humerus (trochlea & capitulum)",
+      "Ulna (trochlear & radial notches)",
+      "Radius (radial head)"
+    ],
     "keyLigaments": [
       "Ulnar (medial) collateral ligament (anterior bundle strongest)",
       "Radial (lateral) collateral ligament",
@@ -159,39 +247,78 @@
     ],
     "generalSummary": "Houses three joints inside one capsule: the bony trochlea-ulna hinge for bending/straightening and the ringed radial head pivot that flips your forearm palm-up or palm-down.",
     "rangeOfMotion": [
-      { "movement": "Flexion", "degrees": "0–145° (up to ~150°)" },
-      { "movement": "Extension", "degrees": "0° (to −5° slight carry hyperextension)" },
-      { "movement": "Pronation (radioulnar)", "degrees": "0–80°" },
-      { "movement": "Supination (radioulnar)", "degrees": "0–85°" }
+      {
+        "movement": "Flexion",
+        "degrees": "0–145° (up to ~150°)"
+      },
+      {
+        "movement": "Extension",
+        "degrees": "0° (to −5° slight carry hyperextension)"
+      },
+      {
+        "movement": "Pronation (radioulnar)",
+        "degrees": "0–80°"
+      },
+      {
+        "movement": "Supination (radioulnar)",
+        "degrees": "0–85°"
+      }
     ],
     "movements": [
       {
         "name": "Elbow Flexion",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Brachialis", "structureId": "brachialis" },
-          { "name": "Biceps brachii", "structureId": "biceps-brachii" },
-          { "name": "Brachioradialis", "structureId": "brachioradialis" }
+          {
+            "name": "Brachialis",
+            "structureId": "brachialis"
+          },
+          {
+            "name": "Biceps brachii",
+            "structureId": "biceps-brachii"
+          },
+          {
+            "name": "Brachioradialis",
+            "structureId": "brachioradialis"
+          }
         ],
-        "secondaryMuscles": ["Pronator teres"]
+        "secondaryMuscles": [
+          "Pronator teres"
+        ]
       },
       {
         "name": "Elbow Extension",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Triceps brachii", "structureId": "triceps-brachii" }
+          {
+            "name": "Triceps brachii",
+            "structureId": "triceps-brachii"
+          }
         ],
-        "secondaryMuscles": ["Anconeus"]
+        "secondaryMuscles": [
+          "Anconeus"
+        ]
       },
       {
         "name": "Forearm Supination & Pronation (Proximal Radioulnar)",
         "plane": "Transverse (longitudinal forearm axis)",
         "primaryMuscles": [
-          { "name": "Supinator", "structureId": "supinator" },
-          { "name": "Biceps brachii", "structureId": "biceps-brachii" },
-          { "name": "Pronator teres", "structureId": "pronator-teres" }
+          {
+            "name": "Supinator",
+            "structureId": "supinator"
+          },
+          {
+            "name": "Biceps brachii",
+            "structureId": "biceps-brachii"
+          },
+          {
+            "name": "Pronator teres",
+            "structureId": "pronator-teres"
+          }
         ],
-        "secondaryMuscles": ["Brachioradialis"]
+        "secondaryMuscles": [
+          "Brachioradialis"
+        ]
       }
     ],
     "liftForm": [
@@ -234,7 +361,10 @@
       "The anterior bundle of the ulnar (medial) collateral ligament resists violent valgus torque in overhead throwing; tears may undergo Tommy John UCL reconstruction (often using palmaris longus graft).",
       "Common flexor (medial epicondyle) and ECRB/common extensor (lateral epicondyle) tendon overload manifest as golfer's elbow and tennis elbow."
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-longer-muscle-length",
+      "ev-load-magnitude"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
@@ -258,8 +388,18 @@
     "jointType": "Ellipsoid (condyloid) synovial joint",
     "classification": "Biaxial diarthrosis (flexion/extension & radial/ulnar deviation)",
     "region": "forearms",
-    "anchor": [0.266, 0.852, 0.021],
-    "bones": ["Radius (distal facet)", "Articular disc (TFCC)", "Scaphoid", "Lunate", "Triquetrum"],
+    "anchor": [
+      0.266,
+      0.852,
+      0.021
+    ],
+    "bones": [
+      "Radius (distal facet)",
+      "Articular disc (TFCC)",
+      "Scaphoid",
+      "Lunate",
+      "Triquetrum"
+    ],
     "keyLigaments": [
       "Dorsal & palmar radiocarpal ligaments",
       "Radial & ulnar collateral ligaments of wrist",
@@ -278,31 +418,65 @@
     ],
     "generalSummary": "Connects the forearm radius and fibrocartilage cushion to the proximal carpal row (scaphoid, lunate, triquetrum), transmitting every pressing and gripping force cleanly between hand and forearm.",
     "rangeOfMotion": [
-      { "movement": "Flexion (palmar flexion)", "degrees": "0–80°" },
-      { "movement": "Extension (dorsiflexion)", "degrees": "0–70°" },
-      { "movement": "Radial Deviation (abduction)", "degrees": "0–20°" },
-      { "movement": "Ulnar Deviation (adduction)", "degrees": "0–30°" }
+      {
+        "movement": "Flexion (palmar flexion)",
+        "degrees": "0–80°"
+      },
+      {
+        "movement": "Extension (dorsiflexion)",
+        "degrees": "0–70°"
+      },
+      {
+        "movement": "Radial Deviation (abduction)",
+        "degrees": "0–20°"
+      },
+      {
+        "movement": "Ulnar Deviation (adduction)",
+        "degrees": "0–30°"
+      }
     ],
     "movements": [
       {
         "name": "Wrist Flexion & Radial/Ulnar Balance",
         "plane": "Sagittal / Coronal",
         "primaryMuscles": [
-          { "name": "Flexor carpi radialis", "structureId": "flexor-carpi-radialis" },
-          { "name": "Flexor carpi ulnaris", "structureId": "flexor-carpi-ulnaris" },
-          { "name": "Flexor digitorum superficialis", "structureId": "flexor-digitorum-superficialis" }
+          {
+            "name": "Flexor carpi radialis",
+            "structureId": "flexor-carpi-radialis"
+          },
+          {
+            "name": "Flexor carpi ulnaris",
+            "structureId": "flexor-carpi-ulnaris"
+          },
+          {
+            "name": "Flexor digitorum superficialis",
+            "structureId": "flexor-digitorum-superficialis"
+          }
         ],
-        "secondaryMuscles": ["Palmaris longus"]
+        "secondaryMuscles": [
+          "Palmaris longus"
+        ]
       },
       {
         "name": "Wrist Extension",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Extensor carpi radialis longus", "structureId": "extensor-carpi-radialis-longus" },
-          { "name": "Extensor carpi ulnaris", "structureId": "extensor-carpi-ulnaris" },
-          { "name": "Extensor digitorum", "structureId": "extensor-digitorum" }
+          {
+            "name": "Extensor carpi radialis longus",
+            "structureId": "extensor-carpi-radialis-longus"
+          },
+          {
+            "name": "Extensor carpi ulnaris",
+            "structureId": "extensor-carpi-ulnaris"
+          },
+          {
+            "name": "Extensor digitorum",
+            "structureId": "extensor-digitorum"
+          }
         ],
-        "secondaryMuscles": ["Extensor carpi radialis brevis"]
+        "secondaryMuscles": [
+          "Extensor carpi radialis brevis"
+        ]
       }
     ],
     "liftForm": [
@@ -343,7 +517,9 @@
       "Tearing of the scapholunate interosseous ligament disrupts proximal carpal row mechanics and leads to dorsal intercalated segment instability (DISI).",
       "Median nerve compression under the flexor retinaculum causes carpal tunnel syndrome (often tested via sustained wrist flexion — Phalen maneuver)."
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-load-magnitude"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
@@ -367,8 +543,17 @@
     "jointType": "Cartilaginous symphyses (intervertebral discs) & plane synovial zygapophyseal (facet) joints",
     "classification": "Multi-segmental mobile column + specialized atlanto-occipital/atlantoaxial head joints",
     "region": "spine-thorax",
-    "anchor": [0.000, 1.030, -0.005],
-    "bones": ["Cervical (C1–C7)", "Thoracic (T1–T12)", "Lumbar (L1–L5)", "Sacrum (S1–S5 fused)"],
+    "anchor": [
+      0.0,
+      1.03,
+      -0.005
+    ],
+    "bones": [
+      "Cervical (C1–C7)",
+      "Thoracic (T1–T12)",
+      "Lumbar (L1–L5)",
+      "Sacrum (S1–S5 fused)"
+    ],
     "keyLigaments": [
       "Intervertebral discs (annulus fibrosus & nucleus pulposus)",
       "Anterior & posterior longitudinal ligaments",
@@ -388,41 +573,87 @@
     ],
     "generalSummary": "Twenty-four articulating vertebrae cushioned by shock-absorbing discs and steered by paired rear facet joints. Cervical facets allow broad multi-directional motion, thoracic facets allow rotation while ribs brace stiffness, and lumbar facets favor bending forward/back while resisting twisting.",
     "rangeOfMotion": [
-      { "movement": "Combined Trunk Flexion", "degrees": "0–80°" },
-      { "movement": "Combined Trunk Extension", "degrees": "0–30°" },
-      { "movement": "Lateral Flexion (Side-Bend)", "degrees": "0–35° per side" },
-      { "movement": "Cervical + Thoracic Axial Rotation", "degrees": "0–75° combined / side (lumbar facets largely block twist)" }
+      {
+        "movement": "Combined Trunk Flexion",
+        "degrees": "0–80°"
+      },
+      {
+        "movement": "Combined Trunk Extension",
+        "degrees": "0–30°"
+      },
+      {
+        "movement": "Lateral Flexion (Side-Bend)",
+        "degrees": "0–35° per side"
+      },
+      {
+        "movement": "Cervical + Thoracic Axial Rotation",
+        "degrees": "0–75° combined / side (lumbar facets largely block twist)"
+      }
     ],
     "movements": [
       {
         "name": "Spinal Extension & Anti-Flexion Bracing",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Erector spinae", "structureId": "erector-spinae" },
-          { "name": "Multifidus", "structureId": "multifidus" }
+          {
+            "name": "Erector spinae",
+            "structureId": "erector-spinae"
+          },
+          {
+            "name": "Multifidus",
+            "structureId": "multifidus"
+          }
         ],
-        "secondaryMuscles": ["Quadratus lumborum"]
+        "secondaryMuscles": [
+          "Quadratus lumborum"
+        ]
       },
       {
         "name": "Anterior/Lateral Bracing, Flexion & Rotation",
         "plane": "Sagittal / Frontal / Transverse",
         "primaryMuscles": [
-          { "name": "Rectus abdominis", "structureId": "rectus-abdominis" },
-          { "name": "External abdominal oblique", "structureId": "external-oblique" },
-          { "name": "Internal abdominal oblique", "structureId": "internal-oblique" },
-          { "name": "Transversus abdominis", "structureId": "transversus-abdominis" }
+          {
+            "name": "Rectus abdominis",
+            "structureId": "rectus-abdominis"
+          },
+          {
+            "name": "External abdominal oblique",
+            "structureId": "external-oblique"
+          },
+          {
+            "name": "Internal abdominal oblique",
+            "structureId": "internal-oblique"
+          },
+          {
+            "name": "Transversus abdominis",
+            "structureId": "transversus-abdominis"
+          }
         ],
-        "secondaryMuscles": ["Thoracic Diaphragm"]
+        "secondaryMuscles": [
+          "Thoracic Diaphragm"
+        ]
       },
       {
         "name": "Cervical Head/Neck Motion & Alignment",
         "plane": "Multiplanar",
         "primaryMuscles": [
-          { "name": "Sternocleidomastoid", "structureId": "sternocleidomastoid" },
-          { "name": "Scalenes", "structureId": "scalenes" },
-          { "name": "Splenius capitis", "structureId": "splenius-capitis" }
+          {
+            "name": "Sternocleidomastoid",
+            "structureId": "sternocleidomastoid"
+          },
+          {
+            "name": "Scalenes",
+            "structureId": "scalenes"
+          },
+          {
+            "name": "Splenius capitis",
+            "structureId": "splenius-capitis"
+          }
         ],
-        "secondaryMuscles": ["Trapezius (upper)", "Levator scapulae"]
+        "secondaryMuscles": [
+          "Trapezius (upper)",
+          "Levator scapulae"
+        ]
       }
     ],
     "liftForm": [
@@ -466,7 +697,10 @@
       "Tearing of outer annulus fibrosus layers allows central gel-like nucleus pulposus protrusion (disc herniation), most commonly posterolaterally where posterior longitudinal ligament narrows, irritating exiting lumbar nerve roots.",
       "360° co-activation of diaphragm, obliques, transversus abdominis, and multifidus creates pressurized trunk stiffness supporting loaded lifts."
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-core-low-back",
+      "ev-training-volume-dose"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
@@ -490,8 +724,15 @@
     "jointType": "Ball-and-socket synovial joint",
     "classification": "Multiaxial diarthrosis (deep congruent weight-bearing socket)",
     "region": "hips-glutes",
-    "anchor": [0.093, 0.850, -0.006],
-    "bones": ["Pelvis (acetabulum)", "Femur (femoral head)"],
+    "anchor": [
+      0.093,
+      0.85,
+      -0.006
+    ],
+    "bones": [
+      "Pelvis (acetabulum)",
+      "Femur (femoral head)"
+    ],
     "keyLigaments": [
       "Iliofemoral ligament (Y-ligament of Bigelow)",
       "Pubofemoral ligament & ischiofemoral ligament",
@@ -511,54 +752,123 @@
     ],
     "generalSummary": "Unlike the shallow shoulder socket, the hip sits deep inside the pelvic acetabulum ringed by fibrocartilage labrum and three spiraling ligaments that wind tight when you stand upright — sacrificing extreme range for rock-solid force transfer.",
     "rangeOfMotion": [
-      { "movement": "Flexion (knee flexed / straight)", "degrees": "0–120° / 0–90°" },
-      { "movement": "Extension", "degrees": "0–20°" },
-      { "movement": "Abduction", "degrees": "0–45°" },
-      { "movement": "Adduction", "degrees": "0–30°" },
-      { "movement": "Internal / External Rotation", "degrees": "0–35° / 0–45°" }
+      {
+        "movement": "Flexion (knee flexed / straight)",
+        "degrees": "0–120° / 0–90°"
+      },
+      {
+        "movement": "Extension",
+        "degrees": "0–20°"
+      },
+      {
+        "movement": "Abduction",
+        "degrees": "0–45°"
+      },
+      {
+        "movement": "Adduction",
+        "degrees": "0–30°"
+      },
+      {
+        "movement": "Internal / External Rotation",
+        "degrees": "0–35° / 0–45°"
+      }
     ],
     "movements": [
       {
         "name": "Hip Extension",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Gluteus maximus", "structureId": "gluteus-maximus" },
-          { "name": "Adductor magnus", "structureId": "adductor-magnus" },
-          { "name": "Biceps femoris", "structureId": "biceps-femoris" },
-          { "name": "Semitendinosus", "structureId": "semitendinosus" },
-          { "name": "Semimembranosus", "structureId": "semimembranosus" }
+          {
+            "name": "Gluteus maximus",
+            "structureId": "gluteus-maximus"
+          },
+          {
+            "name": "Adductor magnus",
+            "structureId": "adductor-magnus"
+          },
+          {
+            "name": "Biceps femoris",
+            "structureId": "biceps-femoris"
+          },
+          {
+            "name": "Semitendinosus",
+            "structureId": "semitendinosus"
+          },
+          {
+            "name": "Semimembranosus",
+            "structureId": "semimembranosus"
+          }
         ],
-        "secondaryMuscles": ["Gluteus medius (posterior fibers)"]
+        "secondaryMuscles": [
+          "Gluteus medius (posterior fibers)"
+        ]
       },
       {
         "name": "Hip Abduction & Frontal Pelvic Stability",
         "plane": "Coronal",
         "primaryMuscles": [
-          { "name": "Gluteus medius", "structureId": "gluteus-medius" },
-          { "name": "Gluteus minimus", "structureId": "gluteus-minimus" },
-          { "name": "Tensor fasciae latae", "structureId": "tensor-fasciae-latae" }
+          {
+            "name": "Gluteus medius",
+            "structureId": "gluteus-medius"
+          },
+          {
+            "name": "Gluteus minimus",
+            "structureId": "gluteus-minimus"
+          },
+          {
+            "name": "Tensor fasciae latae",
+            "structureId": "tensor-fasciae-latae"
+          }
         ],
-        "secondaryMuscles": ["Piriformis", "Sartorius"]
+        "secondaryMuscles": [
+          "Piriformis",
+          "Sartorius"
+        ]
       },
       {
         "name": "Hip Flexion",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Iliopsoas", "structureId": "iliopsoas" },
-          { "name": "Rectus femoris", "structureId": "rectus-femoris" }
+          {
+            "name": "Iliopsoas",
+            "structureId": "iliopsoas"
+          },
+          {
+            "name": "Rectus femoris",
+            "structureId": "rectus-femoris"
+          }
         ],
-        "secondaryMuscles": ["Sartorius", "Pectineus", "Tensor fasciae latae"]
+        "secondaryMuscles": [
+          "Sartorius",
+          "Pectineus",
+          "Tensor fasciae latae"
+        ]
       },
       {
         "name": "Hip Adduction & Deep External Rotation",
         "plane": "Coronal / Transverse",
         "primaryMuscles": [
-          { "name": "Adductor longus", "structureId": "adductor-longus" },
-          { "name": "Adductor brevis", "structureId": "adductor-brevis" },
-          { "name": "Gracilis", "structureId": "gracilis" },
-          { "name": "Piriformis", "structureId": "piriformis" }
+          {
+            "name": "Adductor longus",
+            "structureId": "adductor-longus"
+          },
+          {
+            "name": "Adductor brevis",
+            "structureId": "adductor-brevis"
+          },
+          {
+            "name": "Gracilis",
+            "structureId": "gracilis"
+          },
+          {
+            "name": "Piriformis",
+            "structureId": "piriformis"
+          }
         ],
-        "secondaryMuscles": ["Adductor magnus", "Pectineus"]
+        "secondaryMuscles": [
+          "Adductor magnus",
+          "Pectineus"
+        ]
       }
     ],
     "liftForm": [
@@ -599,7 +909,10 @@
       "Intracapsular ligament of the head of the femur (ligamentum teres) carries a small artery to the femoral head (vital clinically during intracapsular femoral neck fractures, which disrupt retinacular vessels and risk avascular necrosis).",
       "Structural variation in femoral head-neck offset (cam) or excessive acetabular socket depth (pincer) underlies femoroacetabular impingement (FAI) and anterior labral wear."
     ],
-    "relatedEvidenceIds": [],
+    "relatedEvidenceIds": [
+      "ev-squat-depth-hypertrophy",
+      "ev-hip-thrust-vs-squat"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
@@ -623,8 +936,16 @@
     "jointType": "Compound modified synovial hinge (rolling + gliding + flexion rotation)",
     "classification": "Biaxial modified diarthrosis (tibiofemoral + femoropatellar articulations)",
     "region": "thigh",
-    "anchor": [0.077, 0.440, -0.028],
-    "bones": ["Femur (medial & lateral condyles)", "Tibia (tibial plateau)", "Patella (sesamoid pulley)"],
+    "anchor": [
+      0.077,
+      0.44,
+      -0.028
+    ],
+    "bones": [
+      "Femur (medial & lateral condyles)",
+      "Tibia (tibial plateau)",
+      "Patella (sesamoid pulley)"
+    ],
     "keyLigaments": [
       "Anterior cruciate ligament (ACL — prevents hyperextension & anterior tibial shift)",
       "Posterior cruciate ligament (PCL — supports flexed weight-bearing knee)",
@@ -650,19 +971,40 @@
     ],
     "generalSummary": "The largest joint in your body, linking femur, tibia, and patella inside one shared capsule. Its thigh condyles roll and glide atop C-shaped meniscal shock pads guided by internal X-crossed ACL/PCL ligaments and side collaterals.",
     "rangeOfMotion": [
-      { "movement": "Flexion", "degrees": "0–140° (up to ~150° heel-to-glute)" },
-      { "movement": "Extension", "degrees": "0° (to −5°)" },
-      { "movement": "Axial Rotation (when flexed ~90°)", "degrees": "~30° external / 10° internal" }
+      {
+        "movement": "Flexion",
+        "degrees": "0–140° (up to ~150° heel-to-glute)"
+      },
+      {
+        "movement": "Extension",
+        "degrees": "0° (to −5°)"
+      },
+      {
+        "movement": "Axial Rotation (when flexed ~90°)",
+        "degrees": "~30° external / 10° internal"
+      }
     ],
     "movements": [
       {
         "name": "Knee Extension",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Rectus femoris", "structureId": "rectus-femoris" },
-          { "name": "Vastus lateralis", "structureId": "vastus-lateralis" },
-          { "name": "Vastus medialis", "structureId": "vastus-medialis" },
-          { "name": "Vastus intermedius", "structureId": "vastus-intermedius" }
+          {
+            "name": "Rectus femoris",
+            "structureId": "rectus-femoris"
+          },
+          {
+            "name": "Vastus lateralis",
+            "structureId": "vastus-lateralis"
+          },
+          {
+            "name": "Vastus medialis",
+            "structureId": "vastus-medialis"
+          },
+          {
+            "name": "Vastus intermedius",
+            "structureId": "vastus-intermedius"
+          }
         ],
         "secondaryMuscles": []
       },
@@ -670,11 +1012,26 @@
         "name": "Knee Flexion & Rotational Control",
         "plane": "Sagittal / Transverse (flexed)",
         "primaryMuscles": [
-          { "name": "Biceps femoris", "structureId": "biceps-femoris" },
-          { "name": "Semitendinosus", "structureId": "semitendinosus" },
-          { "name": "Semimembranosus", "structureId": "semimembranosus" }
+          {
+            "name": "Biceps femoris",
+            "structureId": "biceps-femoris"
+          },
+          {
+            "name": "Semitendinosus",
+            "structureId": "semitendinosus"
+          },
+          {
+            "name": "Semimembranosus",
+            "structureId": "semimembranosus"
+          }
         ],
-        "secondaryMuscles": ["Gastrocnemius", "Sartorius", "Gracilis", "Popliteus", "Plantaris"]
+        "secondaryMuscles": [
+          "Gastrocnemius",
+          "Sartorius",
+          "Gracilis",
+          "Popliteus",
+          "Plantaris"
+        ]
       }
     ],
     "liftForm": [
@@ -717,7 +1074,12 @@
       "Because the medial (tibial) collateral ligament fuses firmly into the capsule and medial meniscus, medial meniscus tears are far more common than lateral meniscus tears, and forceful valgus + planted rotation can produce the 'terrible triad' (MCL + medial meniscus + ACL).",
       "Cruciate ligaments resist anteroposterior displacement: PCL stabilizes the weight-bearing flexed knee (e.g. descending stairs), while ACL tightens toward extension to stop anterior tibial shift and hyperextension."
     ],
-    "relatedEvidenceIds": ["ev-full-rom-hypertrophy"],
+    "relatedEvidenceIds": [
+      "ev-full-rom-hypertrophy",
+      "ev-squat-depth-hypertrophy",
+      "ev-squat-knee-biomechanics",
+      "ev-seated-vs-prone-leg-curl"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
@@ -741,8 +1103,16 @@
     "jointType": "Uniaxial synovial hinge (talocrural mortise) + plane subtalar companion",
     "classification": "Uniaxial hinge diarthrosis (dorsiflexion/plantarflexion) paired with subtalar inversion/eversion",
     "region": "lower-leg",
-    "anchor": [0.080, 0.068, -0.042],
-    "bones": ["Tibia (medial malleolus & plafond)", "Fibula (lateral malleolus)", "Talus (trochlea)"],
+    "anchor": [
+      0.08,
+      0.068,
+      -0.042
+    ],
+    "bones": [
+      "Tibia (medial malleolus & plafond)",
+      "Fibula (lateral malleolus)",
+      "Talus (trochlea)"
+    ],
     "keyLigaments": [
       "Anterior & posterior talofibular ligaments (ATFL, PTFL)",
       "Calcaneofibular ligament (CFL)",
@@ -760,25 +1130,48 @@
     ],
     "generalSummary": "The talus sits snugly trapped inside the mortise wrench formed by your medial tibial and lateral fibular ankle bones — gliding smoothly up/down in dorsiflexion and plantarflexion while the subtalar joint right underneath tilts your foot inward and outward.",
     "rangeOfMotion": [
-      { "movement": "Dorsiflexion (toes up / knee forward)", "degrees": "0–20° (weight-bearing knee-to-wall often ~30–40° with subtalar contribute)" },
-      { "movement": "Plantarflexion (tiptoe)", "degrees": "0–50°" },
-      { "movement": "Inversion / Eversion (subtalar & intertarsal)", "degrees": "~30–35° / ~15–20°" }
+      {
+        "movement": "Dorsiflexion (toes up / knee forward)",
+        "degrees": "0–20° (weight-bearing knee-to-wall often ~30–40° with subtalar contribute)"
+      },
+      {
+        "movement": "Plantarflexion (tiptoe)",
+        "degrees": "0–50°"
+      },
+      {
+        "movement": "Inversion / Eversion (subtalar & intertarsal)",
+        "degrees": "~30–35° / ~15–20°"
+      }
     ],
     "movements": [
       {
         "name": "Plantarflexion",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Gastrocnemius", "structureId": "gastrocnemius" },
-          { "name": "Soleus", "structureId": "soleus" }
+          {
+            "name": "Gastrocnemius",
+            "structureId": "gastrocnemius"
+          },
+          {
+            "name": "Soleus",
+            "structureId": "soleus"
+          }
         ],
-        "secondaryMuscles": ["Tibialis posterior", "Fibularis longus", "Fibularis brevis", "Plantaris"]
+        "secondaryMuscles": [
+          "Tibialis posterior",
+          "Fibularis longus",
+          "Fibularis brevis",
+          "Plantaris"
+        ]
       },
       {
         "name": "Dorsiflexion",
         "plane": "Sagittal",
         "primaryMuscles": [
-          { "name": "Tibialis anterior", "structureId": "tibialis-anterior" }
+          {
+            "name": "Tibialis anterior",
+            "structureId": "tibialis-anterior"
+          }
         ],
         "secondaryMuscles": []
       },
@@ -786,10 +1179,22 @@
         "name": "Subtalar Eversion & Inversion Control",
         "plane": "Coronal / Triplanar",
         "primaryMuscles": [
-          { "name": "Fibularis longus", "structureId": "fibularis-longus" },
-          { "name": "Fibularis brevis", "structureId": "fibularis-brevis" },
-          { "name": "Tibialis posterior", "structureId": "tibialis-posterior" },
-          { "name": "Tibialis anterior", "structureId": "tibialis-anterior" }
+          {
+            "name": "Fibularis longus",
+            "structureId": "fibularis-longus"
+          },
+          {
+            "name": "Fibularis brevis",
+            "structureId": "fibularis-brevis"
+          },
+          {
+            "name": "Tibialis posterior",
+            "structureId": "tibialis-posterior"
+          },
+          {
+            "name": "Tibialis anterior",
+            "structureId": "tibialis-anterior"
+          }
         ],
         "secondaryMuscles": []
       }
@@ -833,7 +1238,10 @@
       "Medial deltoid ligament is extraordinarily thick — violent eversion trauma (e.g., Pott fracture-dislocation) more often avulses the medial malleolus before tearing the deltoid ligament itself.",
       "External rotation twisting on a planted dorsiflexed foot tears the distal tibiofibular syndesmosis ('high ankle sprain')."
     ],
-    "relatedEvidenceIds": ["ev-longer-muscle-length"],
+    "relatedEvidenceIds": [
+      "ev-standing-vs-seated-calf",
+      "ev-longer-muscle-length"
+    ],
     "reviewStatus": "ai-checked",
     "sources": [
       {
